@@ -1,0 +1,27 @@
+{
+  "city": "City",
+  "state": "ST",
+  "stateName": "State",
+  "citySlug": "city-slug",
+  "lastUpdated": "YYYY-MM-DD",
+  "metaDescription": "One sentence for search results.",
+  "intro": "Two or three sentences on how the rental car center works at this airport.",
+  "listings": [
+    {
+      "name": "Company — airport rental center",
+      "website": "https://company location page",
+      "address": { "street": "", "locality": "", "region": "ST", "postalCode": "" },
+      "phone": "",
+      "hours": "Only if the page states it",
+      "facts": [
+        { "label": "Location", "value": "Rental car center or terminal" },
+        { "label": "Shuttle", "value": "Only if the airport page states it" }
+      ],
+      "notes": "",
+      "sources": [{ "label": "Location page", "url": "https://..." }],
+      "lastChecked": "YYYY-MM-DD"
+    }
+  ],
+  "tips": [],
+  "faqs": [{ "q": "", "a": "" }]
+}

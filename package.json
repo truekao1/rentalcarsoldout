@@ -1,0 +1,15 @@
+{
+  "name": "rentalcarsoldout",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "RentalCarSoldOut: what to do when airport rental cars are sold out, with counter hours from official pages.",
+  "scripts": {
+    "build": "eleventy",
+    "start": "eleventy --serve",
+    "check": "node scripts/check.mjs"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.2"
+  }
+}

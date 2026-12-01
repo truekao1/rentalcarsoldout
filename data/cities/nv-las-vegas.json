@@ -1,0 +1,292 @@
+{
+ "city": "Las Vegas",
+ "state": "NV",
+ "stateName": "Nevada",
+ "citySlug": "las-vegas",
+ "lastUpdated": "2026-12-01",
+ "metaDescription": "Las Vegas airport (LAS) rental cars: the ten companies at the Harry Reid Rent-A-Car Center, the counter hours each publishes, and what to do when cars are sold out.",
+ "intro": "All on-airport rental companies at Harry Reid International share the Rent-A-Car Center at 7135 Gilespie Street, about three miles south of the terminals, reached by a free shuttle. The airport warned on its rental-car page (checked December 1, 2026) that tunnel maintenance has cut shuttle traffic to one lane, so allow extra time both ways.",
+ "listings": [
+  {
+   "name": "Avis — Harry Reid Rent-A-Car Center",
+   "website": "https://www.avis.com/en/locations/nam/us/nv/las-vegas/las",
+   "address": {
+    "street": "7135 Gilespie St",
+    "locality": "Las Vegas",
+    "region": "NV",
+    "postalCode": "89119"
+   },
+   "phone": "702-531-1500",
+   "hours": "Open 24 hours, Sunday–Saturday (per Avis location page); 24-hour drop-off",
+   "facts": [
+    {
+     "label": "Location",
+     "value": "Harry Reid Rent-A-Car Center (shuttle from Terminal 1 and Terminal 3)"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Harry Reid International Airport rental cars page",
+     "url": "https://www.harryreidairport.com/rental-cars"
+    },
+    {
+     "label": "Avis LAS location page",
+     "url": "https://www.avis.com/en/locations/nam/us/nv/las-vegas/las"
+    }
+   ],
+   "lastChecked": "2026-12-01"
+  },
+  {
+   "name": "Budget — Harry Reid Rent-A-Car Center",
+   "website": "https://www.budget.com/en/locations/us/nv/las-vegas/las",
+   "address": {
+    "street": "7135 Gilespie St",
+    "locality": "Las Vegas",
+    "region": "NV",
+    "postalCode": "89119"
+   },
+   "phone": "702-736-1212",
+   "hours": "Open 24 hours, Sunday–Saturday (per Budget location page); after-hours returns open 24 hours",
+   "facts": [
+    {
+     "label": "Location",
+     "value": "Harry Reid Rent-A-Car Center (shuttle from Terminal 1 and Terminal 3)"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Harry Reid International Airport rental cars page",
+     "url": "https://www.harryreidairport.com/rental-cars"
+    },
+    {
+     "label": "Budget LAS location page",
+     "url": "https://www.budget.com/en/locations/us/nv/las-vegas/las"
+    }
+   ],
+   "lastChecked": "2026-12-01"
+  },
+  {
+   "name": "Payless — Harry Reid Rent-A-Car Center",
+   "website": "https://www.paylesscar.com/en/locations/us/nv/las-vegas/las",
+   "address": {
+    "street": "7135 Gilespie St",
+    "locality": "Las Vegas",
+    "region": "NV",
+    "postalCode": "89119"
+   },
+   "phone": "702-531-1569",
+   "hours": "5:00 a.m.–2:00 a.m., Sunday–Saturday (per Payless location page)",
+   "facts": [
+    {
+     "label": "Location",
+     "value": "Harry Reid Rent-A-Car Center (shuttle from Terminal 1 and Terminal 3)"
+    }
+   ],
+   "notes": "The Payless page says customers proceed to the Avis counter.",
+   "sources": [
+    {
+     "label": "Harry Reid International Airport rental cars page",
+     "url": "https://www.harryreidairport.com/rental-cars"
+    },
+    {
+     "label": "Payless LAS location page",
+     "url": "https://www.paylesscar.com/en/locations/us/nv/las-vegas/las"
+    }
+   ],
+   "lastChecked": "2026-12-01"
+  },
+  {
+   "name": "SIXT — Harry Reid Rent-A-Car Center",
+   "website": "https://www.sixt.com/car-rental/usa/las-vegas/las-vegas-mccarran-airport/",
+   "address": {
+    "street": "7135 Gilespie St",
+    "locality": "Las Vegas",
+    "region": "NV",
+    "postalCode": "89119"
+   },
+   "phone": "1-888-749-8227",
+   "hours": "7:00 a.m.–1:00 a.m., Monday–Sunday (per SIXT branch page); 24-hour return",
+   "facts": [
+    {
+     "label": "Location",
+     "value": "Harry Reid Rent-A-Car Center (shuttle from Terminal 1 and Terminal 3)"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Harry Reid International Airport rental cars page",
+     "url": "https://www.harryreidairport.com/rental-cars"
+    },
+    {
+     "label": "SIXT LAS branch page",
+     "url": "https://www.sixt.com/car-rental/usa/las-vegas/las-vegas-mccarran-airport/"
+    }
+   ],
+   "lastChecked": "2026-12-01"
+  },
+  {
+   "name": "Alamo — Harry Reid Rent-A-Car Center",
+   "website": "https://www.alamo.com/",
+   "address": {
+    "street": "7135 Gilespie St",
+    "locality": "Las Vegas",
+    "region": "NV",
+    "postalCode": "89119"
+   },
+   "phone": "1-800-462-5266",
+   "facts": [
+    {
+     "label": "Location",
+     "value": "Harry Reid Rent-A-Car Center (shuttle from Terminal 1 and Terminal 3)"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Harry Reid International Airport rental cars page",
+     "url": "https://www.harryreidairport.com/rental-cars"
+    }
+   ],
+   "lastChecked": "2026-12-01",
+   "notes": "Listed by the airport as operating at the Rent-A-Car Center. Counter hours were not confirmed on a company page we could read; check the company's LAS location page or call."
+  },
+  {
+   "name": "Dollar — Harry Reid Rent-A-Car Center",
+   "website": "https://www.dollar.com/",
+   "address": {
+    "street": "7135 Gilespie St",
+    "locality": "Las Vegas",
+    "region": "NV",
+    "postalCode": "89119"
+   },
+   "phone": "1-800-800-4000",
+   "facts": [
+    {
+     "label": "Location",
+     "value": "Harry Reid Rent-A-Car Center (shuttle from Terminal 1 and Terminal 3)"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Harry Reid International Airport rental cars page",
+     "url": "https://www.harryreidairport.com/rental-cars"
+    }
+   ],
+   "lastChecked": "2026-12-01",
+   "notes": "Listed by the airport as operating at the Rent-A-Car Center. Counter hours were not confirmed on a company page we could read; check the company's LAS location page or call."
+  },
+  {
+   "name": "Enterprise — Harry Reid Rent-A-Car Center",
+   "website": "https://www.enterprise.com/",
+   "address": {
+    "street": "7135 Gilespie St",
+    "locality": "Las Vegas",
+    "region": "NV",
+    "postalCode": "89119"
+   },
+   "facts": [
+    {
+     "label": "Location",
+     "value": "Harry Reid Rent-A-Car Center (shuttle from Terminal 1 and Terminal 3)"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Harry Reid International Airport rental cars page",
+     "url": "https://www.harryreidairport.com/rental-cars"
+    }
+   ],
+   "lastChecked": "2026-12-01",
+   "notes": "Listed by the airport as operating at the Rent-A-Car Center. Counter hours were not confirmed on a company page we could read; check the company's LAS location page or call."
+  },
+  {
+   "name": "Hertz — Harry Reid Rent-A-Car Center",
+   "website": "https://www.hertz.com/",
+   "address": {
+    "street": "7135 Gilespie St",
+    "locality": "Las Vegas",
+    "region": "NV",
+    "postalCode": "89119"
+   },
+   "phone": "1-800-654-3131",
+   "facts": [
+    {
+     "label": "Location",
+     "value": "Harry Reid Rent-A-Car Center (shuttle from Terminal 1 and Terminal 3)"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Harry Reid International Airport rental cars page",
+     "url": "https://www.harryreidairport.com/rental-cars"
+    }
+   ],
+   "lastChecked": "2026-12-01",
+   "notes": "Listed by the airport as operating at the Rent-A-Car Center. Counter hours were not confirmed on a company page we could read; check the company's LAS location page or call."
+  },
+  {
+   "name": "National — Harry Reid Rent-A-Car Center",
+   "website": "https://www.nationalcar.com/",
+   "address": {
+    "street": "7135 Gilespie St",
+    "locality": "Las Vegas",
+    "region": "NV",
+    "postalCode": "89119"
+   },
+   "phone": "1-800-227-7368",
+   "facts": [
+    {
+     "label": "Location",
+     "value": "Harry Reid Rent-A-Car Center (shuttle from Terminal 1 and Terminal 3)"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Harry Reid International Airport rental cars page",
+     "url": "https://www.harryreidairport.com/rental-cars"
+    }
+   ],
+   "lastChecked": "2026-12-01",
+   "notes": "Listed by the airport as operating at the Rent-A-Car Center. Counter hours were not confirmed on a company page we could read; check the company's LAS location page or call."
+  },
+  {
+   "name": "Thrifty — Harry Reid Rent-A-Car Center",
+   "website": "https://www.thrifty.com/",
+   "address": {
+    "street": "7135 Gilespie St",
+    "locality": "Las Vegas",
+    "region": "NV",
+    "postalCode": "89119"
+   },
+   "phone": "1-800-367-2277",
+   "facts": [
+    {
+     "label": "Location",
+     "value": "Harry Reid Rent-A-Car Center (shuttle from Terminal 1 and Terminal 3)"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Harry Reid International Airport rental cars page",
+     "url": "https://www.harryreidairport.com/rental-cars"
+    }
+   ],
+   "lastChecked": "2026-12-01",
+   "notes": "Listed by the airport as operating at the Rent-A-Car Center. Counter hours were not confirmed on a company page we could read; check the company's LAS location page or call."
+  }
+ ],
+ "tips": [
+  "Arriving after 1 a.m.? Of the companies whose hours we could confirm, Avis and Budget publish 24-hour counters; Payless publishes 5 a.m.–2 a.m. and SIXT 7 a.m.–1 a.m.",
+  "The airport page says companies not listed there operate off-site with their own pickup; contact them directly.",
+  "Big conventions and fight weekends are when the center sells out. Compare all brands before paying a walk-up rate."
+ ],
+ "faqs": [
+  {
+   "q": "Which rental car companies are at Las Vegas airport?",
+   "a": "The airport lists Alamo, Avis, Budget, Dollar, Enterprise, Hertz, National, Payless, SIXT and Thrifty at the Rent-A-Car Center, 7135 Gilespie Street."
+  },
+  {
+   "q": "Is any rental counter at LAS open 24 hours?",
+   "a": "Avis and Budget publish 24-hour hours for their LAS locations on their own pages (checked December 1, 2026). Confirm with the location for your arrival time."
+  }
+ ]
+}

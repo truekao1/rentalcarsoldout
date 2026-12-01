@@ -1,0 +1,141 @@
+{
+ "city": "New Orleans",
+ "state": "LA",
+ "stateName": "Louisiana",
+ "citySlug": "new-orleans",
+ "lastUpdated": "2026-12-01",
+ "metaDescription": "New Orleans airport (MSY) rental cars: the Rental Car Center in Kenner, counter hours published by each company, and what to do when cars are sold out.",
+ "intro": "The airport says ten rental car companies operate at Louis Armstrong New Orleans International, all from the Rental Car Center at 600 Rental Boulevard in Kenner, reached by the rental car lot shuttle. Holiday and festival weekends sell the center out; on Thanksgiving Day 2026 a traveler posted on X that an airport counter had no cars despite a reservation made two months earlier.",
+ "listings": [
+  {
+   "name": "Avis — MSY Rental Car Center",
+   "website": "https://www.avis.com/en/locations/nam/us/la/new-orleans/msy",
+   "address": {
+    "street": "600 Rental Blvd",
+    "locality": "Kenner",
+    "region": "LA",
+    "postalCode": "70062"
+   },
+   "phone": "504-464-9511",
+   "hours": "5:00 a.m.–2:00 a.m., Sunday–Saturday (per Avis location page); 24-hour drop-off",
+   "facts": [
+    {
+     "label": "Location",
+     "value": "MSY Rental Car Center (rental car lot shuttle in front of the Long Term Parking Garage; exit Level 1 Baggage Claim)"
+    }
+   ],
+   "sources": [
+    {
+     "label": "New Orleans airport (MSY) car rentals page",
+     "url": "https://flymsy.com/passengers/car-rentals/"
+    },
+    {
+     "label": "Avis MSY location page",
+     "url": "https://www.avis.com/en/locations/nam/us/la/new-orleans/msy"
+    }
+   ],
+   "lastChecked": "2026-12-01"
+  },
+  {
+   "name": "Budget — MSY Rental Car Center",
+   "website": "https://www.budget.com/en/locations/us/la/kenner/msy",
+   "address": {
+    "street": "600 Rental Blvd",
+    "locality": "Kenner",
+    "region": "LA",
+    "postalCode": "70062"
+   },
+   "phone": "504-467-1296",
+   "hours": "5:00 a.m.–2:00 a.m., Sunday–Saturday (per Budget location page)",
+   "facts": [
+    {
+     "label": "Location",
+     "value": "MSY Rental Car Center (rental car lot shuttle in front of the Long Term Parking Garage; exit Level 1 Baggage Claim)"
+    }
+   ],
+   "sources": [
+    {
+     "label": "New Orleans airport (MSY) car rentals page",
+     "url": "https://flymsy.com/passengers/car-rentals/"
+    },
+    {
+     "label": "Budget MSY location page",
+     "url": "https://www.budget.com/en/locations/us/la/kenner/msy"
+    }
+   ],
+   "lastChecked": "2026-12-01"
+  },
+  {
+   "name": "Payless — MSY Rental Car Center",
+   "website": "https://www.paylesscar.com/en/locations/us/la/kenner/msy",
+   "address": {
+    "street": "600 Rental Blvd",
+    "locality": "Kenner",
+    "region": "LA",
+    "postalCode": "70062"
+   },
+   "phone": "504-472-0138",
+   "hours": "5:00 a.m.–2:00 a.m., Sunday–Saturday (per Payless location page)",
+   "facts": [
+    {
+     "label": "Location",
+     "value": "MSY Rental Car Center (rental car lot shuttle in front of the Long Term Parking Garage; exit Level 1 Baggage Claim)"
+    }
+   ],
+   "sources": [
+    {
+     "label": "New Orleans airport (MSY) car rentals page",
+     "url": "https://flymsy.com/passengers/car-rentals/"
+    },
+    {
+     "label": "Payless MSY location page",
+     "url": "https://www.paylesscar.com/en/locations/us/la/kenner/msy"
+    }
+   ],
+   "lastChecked": "2026-12-01"
+  },
+  {
+   "name": "SIXT — MSY Rental Car Center",
+   "website": "https://www.sixt.com/car-rental/usa/new-orleans/new-orleans-int-airport/",
+   "address": {
+    "street": "600 Rental Blvd",
+    "locality": "Kenner",
+    "region": "LA",
+    "postalCode": "70062"
+   },
+   "hours": "6:00 a.m.–midnight, Monday–Sunday (per SIXT branch page); 24-hour return",
+   "facts": [
+    {
+     "label": "Location",
+     "value": "MSY Rental Car Center (rental car lot shuttle in front of the Long Term Parking Garage; exit Level 1 Baggage Claim)"
+    }
+   ],
+   "sources": [
+    {
+     "label": "New Orleans airport (MSY) car rentals page",
+     "url": "https://flymsy.com/passengers/car-rentals/"
+    },
+    {
+     "label": "SIXT MSY branch page",
+     "url": "https://www.sixt.com/car-rental/usa/new-orleans/new-orleans-int-airport/"
+    }
+   ],
+   "lastChecked": "2026-12-01"
+  }
+ ],
+ "tips": [
+  "None of the four companies whose hours we confirmed publishes a 24-hour counter at MSY: the latest close is 2 a.m. (Avis, Budget, Payless). A flight landing after that means waiting for the morning or another ride.",
+  "The airport page lists ten companies; we only show those whose MSY hours we could read on the company's own page. Others will be added as they are verified.",
+  "For festival weekends (Mardi Gras, Jazz Fest, Sugar Bowl), compare all brands early and keep a refundable booking."
+ ],
+ "faqs": [
+  {
+   "q": "Where is the rental car center at New Orleans airport?",
+   "a": "At 600 Rental Boulevard, Kenner, LA 70062. Take the rental car lot shuttle from in front of the Long Term Parking Garage (exit Level 1, Baggage Claim)."
+  },
+  {
+   "q": "Are MSY rental counters open overnight?",
+   "a": "Avis, Budget and Payless publish 5 a.m.–2 a.m. and SIXT 6 a.m.–midnight (checked December 1, 2026). Returns can be dropped off after hours at some companies."
+  }
+ ]
+}

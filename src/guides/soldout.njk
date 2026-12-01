@@ -1,0 +1,61 @@
+---
+layout: base.njk
+permalink: /guides/what-to-do-when-rental-cars-are-sold-out/
+eleventyComputed:
+  title: "What to do when rental cars are sold out · {{ site.name }}"
+  description: "A step-by-step plan for sold-out airport rental cars and late arrivals: which counters stay open, comparison searches, off-airport branches, and alternatives."
+  ogType: "article"
+  pageJsonLd:
+    "@context": "https://schema.org"
+    "@type": "Article"
+    headline: "What to do when rental cars are sold out"
+    datePublished: "2026-12-01"
+    dateModified: "2026-12-01"
+    author:
+      "@type": "Organization"
+      name: "{{ site.name }}"
+    publisher:
+      "@type": "Organization"
+      name: "{{ site.name }}"
+  breadcrumbs:
+    - name: Home
+      url: /
+    - name: Sold-out guide
+      url: /guides/what-to-do-when-rental-cars-are-sold-out/
+---
+<article class="page-hero wrap prose">
+  {% include "partials/breadcrumbs.njk" %}
+  <h1>What to do when rental cars are sold out</h1>
+  <p class="lede">Holiday weekends, big events, and late-night arrivals are when "no cars available" happens — sometimes even with a reservation. Here is the order to work through.</p>
+
+  <h2>1. Know who is still open when you land</h2>
+  <p>Counter hours differ a lot inside the same rental-car center. At Las Vegas, for example, Avis and Budget publish 24-hour hours while Payless publishes 5 a.m.–2 a.m. and SIXT 7 a.m.–1 a.m. If your flight lands at 1:30 a.m., that matters more than price. Each city page lists the hours each company publishes.</p>
+
+  <h2>2. Search every brand, not just one</h2>
+  <p>Companies share a building but not a fleet. When one brand is sold out, another often still has cars, sometimes at a higher rate. A comparison search shows many brands at once and is faster than checking each site.</p>
+
+  <h2>3. If you have a reservation and there is no car</h2>
+  <ul>
+    <li>Ask the counter whether a car is due back soon and how long the wait is; returns arrive all night at large airports.</li>
+    <li>Ask about a different class (a van or a larger car) at your reserved rate.</li>
+    <li>Get the "no car" status in writing or in the app before you leave, in case you need to dispute a charge later.</li>
+  </ul>
+
+  <h2>4. Try off-airport and next-morning options</h2>
+  <ul>
+    <li><strong>Off-airport branches</strong> in town often have different inventory and lower taxes. They usually close in the evening, so this works best for next-morning pickup.</li>
+    <li><strong>Ride-hail to the hotel</strong> tonight and rent tomorrow is often cheaper than a last-minute premium rate.</li>
+    <li><strong>Peer-to-peer cars</strong> and truck/van rental counters can fill a gap for a day.</li>
+  </ul>
+
+  <h2>5. Before you book next time</h2>
+  <ul>
+    <li>For holiday and event dates, book early with free cancellation, then re-check prices.</li>
+    <li>Note the counter hours for your arrival time; if your flight is likely to land after closing, choose a 24-hour brand or tell the location your flight number.</li>
+  </ul>
+
+  <h2>City pages</h2>
+  <ul>{% for c in cities %}<li><a href="{{ c | cityPath }}">{{ c.city }}, {{ c.state }}</a></li>{% endfor %}</ul>
+
+  {% include "partials/affiliate.njk" %}
+</article>
