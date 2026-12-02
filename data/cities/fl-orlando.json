@@ -1,0 +1,312 @@
+{
+ "city": "Orlando",
+ "state": "FL",
+ "stateName": "Florida",
+ "citySlug": "orlando",
+ "lastUpdated": "2026-12-01",
+ "metaDescription": "Orlando airport (MCO) rental cars: the ten on-airport companies, where each picks up and returns in Terminals A, B and C, published counter hours, and what to do when cars are sold out.",
+ "intro": "Orlando International lists ten on-airport rental car companies. There is no separate rental car center: counters and cars are in the terminal garages, with pick-up and return on levels R1, R2 or P1 for Terminals A and B and in the Terminal C parking garage (C1 or C2), depending on the company. Dozens of off-airport companies run free shuttles from the Level 1 ground transportation curbs.",
+ "listings": [
+  {
+   "name": "Avis — Orlando International Airport (MCO)",
+   "website": "https://www.avis.com/en/locations/nam/us/fl/orlando/mco",
+   "address": {
+    "street": "1 Jeff Fuqua Blvd",
+    "locality": "Orlando",
+    "region": "FL",
+    "postalCode": "32827"
+   },
+   "phone": "407-825-3700",
+   "hours": "Open 24 hours, Sunday–Saturday (per Avis location page); 24-hour drop-off",
+   "facts": [
+    {
+     "label": "Pick-up",
+     "value": "Terminal A & B – Level R2; Terminal C – Parking C2 (per airport page)"
+    },
+    {
+     "label": "Return",
+     "value": "Terminal A – Level R1; Terminal B – Level R2; Terminal C – Parking C2 (per airport page)"
+    },
+    {
+     "label": "Counters",
+     "value": "Terminals A and B: level 1; Terminal C: level 4 (per Avis location page)"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Orlando International Airport (MCO) rental cars page",
+     "url": "https://flymco.com/rental-cars/"
+    },
+    {
+     "label": "Avis MCO location page",
+     "url": "https://www.avis.com/en/locations/nam/us/fl/orlando/mco"
+    }
+   ],
+   "lastChecked": "2026-12-01"
+  },
+  {
+   "name": "Budget — Orlando International Airport (MCO)",
+   "website": "https://www.budget.com/en/locations/us/fl/orlando/mco",
+   "address": {
+    "street": "1 Jeff Fuqua Blvd",
+    "locality": "Orlando",
+    "region": "FL",
+    "postalCode": "32827"
+   },
+   "phone": "407-825-1700",
+   "hours": "Open 24 hours, Sunday–Saturday (per Budget location page)",
+   "facts": [
+    {
+     "label": "Pick-up",
+     "value": "Terminal A & B – Level R2; Terminal C – Parking C2 (per airport page)"
+    },
+    {
+     "label": "Return",
+     "value": "Terminal A – Level R1; Terminal B – Level R2; Terminal C – Parking C2 (per airport page)"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Orlando International Airport (MCO) rental cars page",
+     "url": "https://flymco.com/rental-cars/"
+    },
+    {
+     "label": "Budget MCO location page",
+     "url": "https://www.budget.com/en/locations/us/fl/orlando/mco"
+    }
+   ],
+   "lastChecked": "2026-12-01"
+  },
+  {
+   "name": "Payless — Orlando International Airport (MCO)",
+   "website": "https://www.paylesscar.com/en/locations/us/fl/orlando/mco",
+   "address": {
+    "street": "1 Jeff Fuqua Blvd",
+    "locality": "Orlando",
+    "region": "FL",
+    "postalCode": "32827"
+   },
+   "phone": "407-856-5539",
+   "hours": "8:00 a.m.–midnight, Sunday–Saturday (per Payless location page)",
+   "facts": [
+    {
+     "label": "Pick-up",
+     "value": "Terminal A & B – Level R2; Terminal C – Parking C2 (per airport page)"
+    },
+    {
+     "label": "Return",
+     "value": "Terminal A – Level R1; Terminal B – Level R2; Terminal C – Parking C2 (per airport page)"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Orlando International Airport (MCO) rental cars page",
+     "url": "https://flymco.com/rental-cars/"
+    },
+    {
+     "label": "Payless MCO location page",
+     "url": "https://www.paylesscar.com/en/locations/us/fl/orlando/mco"
+    }
+   ],
+   "lastChecked": "2026-12-01"
+  },
+  {
+   "name": "SIXT — Orlando International Airport (MCO)",
+   "website": "https://www.sixt.com/car-rental/usa/orlando/orlando-int-airport/",
+   "address": {
+    "street": "1 Jeff Fuqua Blvd",
+    "locality": "Orlando",
+    "region": "FL",
+    "postalCode": "32827"
+   },
+   "phone": "1-408-592-7243",
+   "hours": "5:00 a.m.–2:00 a.m., Monday–Sunday (per SIXT branch page; closed 2–5 a.m.); 24-hour returns",
+   "facts": [
+    {
+     "label": "Pick-up",
+     "value": "Terminal A & B – Level P1; Terminal C – Parking C1 (per airport page)"
+    },
+    {
+     "label": "Return",
+     "value": "Terminal A & B – Level P1; Terminal C – Parking C1 (per airport page)"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Orlando International Airport (MCO) rental cars page",
+     "url": "https://flymco.com/rental-cars/"
+    },
+    {
+     "label": "SIXT MCO branch page",
+     "url": "https://www.sixt.com/car-rental/usa/orlando/orlando-int-airport/"
+    }
+   ],
+   "lastChecked": "2026-12-01",
+   "notes": "Phone shown is the number on the airport page; the SIXT branch page lists +1 888-749-8227."
+  },
+  {
+   "name": "Alamo — Orlando International Airport (MCO)",
+   "website": "https://www.alamo.com/",
+   "locationNote": "On-airport at Orlando International Airport (MCO), per the airport's rental cars page",
+   "phone": "1-800-327-9633",
+   "facts": [
+    {
+     "label": "Pick-up",
+     "value": "Terminal A & B – Level R1; Terminal C – Parking C1 (per airport page)"
+    },
+    {
+     "label": "Return",
+     "value": "Terminal A & B – Level R1; Terminal C – Parking C1 (per airport page)"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Orlando International Airport (MCO) rental cars page",
+     "url": "https://flymco.com/rental-cars/"
+    }
+   ],
+   "lastChecked": "2026-12-01",
+   "notes": "Listed by the airport as an on-airport rental company. Counter hours were not confirmed on a company page we could read; check the company's MCO location page or call."
+  },
+  {
+   "name": "Dollar — Orlando International Airport (MCO)",
+   "website": "https://www.dollar.com/",
+   "locationNote": "On-airport at Orlando International Airport (MCO), per the airport's rental cars page",
+   "phone": "1-800-800-4000",
+   "facts": [
+    {
+     "label": "Pick-up",
+     "value": "Terminal A & B – Level R2; Terminal C – Parking C2 (per airport page)"
+    },
+    {
+     "label": "Return",
+     "value": "Terminal A – Level R2; Terminal B – Level R1; Terminal C – Parking C2 (per airport page)"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Orlando International Airport (MCO) rental cars page",
+     "url": "https://flymco.com/rental-cars/"
+    }
+   ],
+   "lastChecked": "2026-12-01",
+   "notes": "Listed by the airport as an on-airport rental company. Counter hours were not confirmed on a company page we could read; check the company's MCO location page or call."
+  },
+  {
+   "name": "Enterprise — Orlando International Airport (MCO)",
+   "website": "https://www.enterprise.com/",
+   "locationNote": "On-airport at Orlando International Airport (MCO), per the airport's rental cars page",
+   "phone": "1-800-325-8007",
+   "facts": [
+    {
+     "label": "Pick-up",
+     "value": "Terminal A & B – Level R1; Terminal C – Parking C1 (per airport page)"
+    },
+    {
+     "label": "Return",
+     "value": "Terminal A & B – Level R1; Terminal C – Parking C1 (per airport page)"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Orlando International Airport (MCO) rental cars page",
+     "url": "https://flymco.com/rental-cars/"
+    }
+   ],
+   "lastChecked": "2026-12-01",
+   "notes": "Listed by the airport as an on-airport rental company. Counter hours were not confirmed on a company page we could read; check the company's MCO location page or call."
+  },
+  {
+   "name": "Hertz — Orlando International Airport (MCO)",
+   "website": "https://www.hertz.com/",
+   "locationNote": "On-airport at Orlando International Airport (MCO), per the airport's rental cars page",
+   "phone": "1-800-654-3131",
+   "facts": [
+    {
+     "label": "Pick-up",
+     "value": "Terminal A & B – Level R2; Terminal C – Parking C2 (per airport page)"
+    },
+    {
+     "label": "Return",
+     "value": "Terminal A – Level R2; Terminal B – Level R1; Terminal C – Parking C2 (per airport page)"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Orlando International Airport (MCO) rental cars page",
+     "url": "https://flymco.com/rental-cars/"
+    }
+   ],
+   "lastChecked": "2026-12-01",
+   "notes": "Listed by the airport as an on-airport rental company. Counter hours were not confirmed on a company page we could read; check the company's MCO location page or call."
+  },
+  {
+   "name": "National — Orlando International Airport (MCO)",
+   "website": "https://www.nationalcar.com/",
+   "locationNote": "On-airport at Orlando International Airport (MCO), per the airport's rental cars page",
+   "phone": "1-800-227-7368",
+   "facts": [
+    {
+     "label": "Pick-up",
+     "value": "Terminal A & B – Level R1; Terminal C – Parking C1 (per airport page)"
+    },
+    {
+     "label": "Return",
+     "value": "Terminal A & B – Level R1; Terminal C – Parking C1 (per airport page)"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Orlando International Airport (MCO) rental cars page",
+     "url": "https://flymco.com/rental-cars/"
+    }
+   ],
+   "lastChecked": "2026-12-01",
+   "notes": "Listed by the airport as an on-airport rental company. Counter hours were not confirmed on a company page we could read; check the company's MCO location page or call."
+  },
+  {
+   "name": "Thrifty — Orlando International Airport (MCO)",
+   "website": "https://www.thrifty.com/",
+   "locationNote": "On-airport at Orlando International Airport (MCO), per the airport's rental cars page",
+   "phone": "1-800-367-2277",
+   "facts": [
+    {
+     "label": "Pick-up",
+     "value": "Terminal A & B – Level R2; Terminal C – Parking C2 (per airport page)"
+    },
+    {
+     "label": "Return",
+     "value": "Terminal A – Level R2; Terminal B – Level R1; Terminal C – Parking C2 (per airport page)"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Orlando International Airport (MCO) rental cars page",
+     "url": "https://flymco.com/rental-cars/"
+    }
+   ],
+   "lastChecked": "2026-12-01",
+   "notes": "Listed by the airport as an on-airport rental company. Counter hours were not confirmed on a company page we could read; check the company's MCO location page or call."
+  }
+ ],
+ "tips": [
+  "Landing late? Of the companies whose MCO hours we could confirm on their own pages (December 1, 2026), Avis and Budget publish 24-hour counters, SIXT publishes 5 a.m.–2 a.m., and Payless 8 a.m.–midnight.",
+  "Pick-up and return levels differ by company and terminal (for example, Dollar and Hertz return to Level R2 at Terminal A but R1 at Terminal B), so check the airport list before driving back.",
+  "If the on-airport brands are sold out, the airport page lists more than 30 off-airport companies whose shuttles stop at Terminal A Level 1 (spaces A11–A13), Terminal B Level 1 (B60–B62), Terminal C Level 1 (C277–C278) and the Train Station Level 1 (C3–C4).",
+  "For school-holiday and theme-park peak weeks, book a refundable rate early and re-check prices closer to the date."
+ ],
+ "faqs": [
+  {
+   "q": "Which rental car companies are at Orlando airport?",
+   "a": "The airport lists Alamo, Avis, Budget, Dollar, Enterprise, Hertz, National, Payless, SIXT and Thrifty as on-airport companies, with cars in the Terminal A/B and Terminal C garages."
+  },
+  {
+   "q": "Is any rental counter at MCO open 24 hours?",
+   "a": "Avis and Budget publish 24-hour hours for their MCO locations on their own pages (checked December 1, 2026). Confirm with the location for your arrival time."
+  },
+  {
+   "q": "Where do off-airport rental shuttles pick up at MCO?",
+   "a": "On Level 1 (Ground Transportation): Terminal A spaces A11–A13, Terminal B spaces B60–B62, Terminal C spaces C277–C278, and the Train Station spaces C3–C4, per the airport's rental cars page."
+  }
+ ]
+}
