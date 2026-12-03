@@ -1,0 +1,312 @@
+{
+  "city": "Denver",
+  "state": "CO",
+  "stateName": "Colorado",
+  "citySlug": "denver",
+  "lastUpdated": "2026-12-02",
+  "metaDescription": "Denver airport (DEN) rental cars: the eleven companies the airport lists, where the shuttles pick up on Level 5, Island 4, published counter and shuttle hours, and what to do when cars are sold out.",
+  "intro": "Denver International lists eleven rental car companies. The rental lots are on airport property rather than at the terminal (the four companies whose own pages we could read are on East 78th Avenue), and courtesy shuttles pick up from Jeppesen Terminal Level 5, Island 4 (doors 505–513 on the east side, 504–512 on the west side). Budget and Avis say the ride takes about 5–7 minutes.",
+  "listings": [
+    {
+      "name": "Avis — Denver International Airport (DEN)",
+      "website": "https://www.avis.com/en/locations/nam/us/co/denver/den",
+      "address": {
+        "street": "25500 E 78th Ave",
+        "locality": "Denver",
+        "region": "CO",
+        "postalCode": "80249"
+      },
+      "phone": "303-342-5500",
+      "hours": "Open 24 hours, Sunday–Saturday (per Avis location page); 24-hour drop-off",
+      "facts": [
+        {
+          "label": "Shuttle",
+          "value": "Courtesy shuttle from Jeppesen Terminal Level 5, Island 4, outside doors 505–513 (east side) and 504–512 (west side) (per airport page)"
+        },
+        {
+          "label": "Shuttle ride",
+          "value": "About 5–7 minutes to the rental car center (per Avis location page)"
+        },
+        {
+          "label": "Late night",
+          "value": "Avis says the rental center and Preferred counters may be closed late at night/early morning; the return center counter is always open"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Denver International Airport (DEN) rental cars page",
+          "url": "https://www.flydenver.com/parking-and-transportation/to-and-from/rental-cars/"
+        },
+        {
+          "label": "Avis DEN location page",
+          "url": "https://www.avis.com/en/locations/nam/us/co/denver/den"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "Budget — Denver International Airport (DEN)",
+      "website": "https://www.budget.com/en/locations/us/co/denver/den",
+      "address": {
+        "street": "24050 E 78th Ave",
+        "locality": "Denver",
+        "region": "CO",
+        "postalCode": "80249"
+      },
+      "phone": "303-342-9001",
+      "hours": "Open 24 hours, Sunday–Saturday (per Budget location page)",
+      "facts": [
+        {
+          "label": "Shuttle",
+          "value": "Courtesy shuttle from Jeppesen Terminal Level 5, Island 4, outside doors 505–513 (east side) and 504–512 (west side) (per airport page)"
+        },
+        {
+          "label": "Shuttle hours",
+          "value": "Budget says its shuttle runs until 12:30 a.m. or the last flight arrives and resumes at 3:30 a.m.; between those times customers need their own transportation"
+        },
+        {
+          "label": "Cars",
+          "value": "On airport property, about 5–6 minutes from the terminal (per Budget location page)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Denver International Airport (DEN) rental cars page",
+          "url": "https://www.flydenver.com/parking-and-transportation/to-and-from/rental-cars/"
+        },
+        {
+          "label": "Budget DEN location page",
+          "url": "https://www.budget.com/en/locations/us/co/denver/den"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "Payless — Denver International Airport (DEN)",
+      "website": "https://www.paylesscar.com/en/locations/us/co/denver/den",
+      "address": {
+        "street": "25340 E 78th Ave",
+        "locality": "Denver",
+        "region": "CO",
+        "postalCode": "80249"
+      },
+      "phone": "303-342-9444",
+      "hours": "6:00 a.m.–midnight, Sunday–Saturday (per Payless location page)",
+      "facts": [
+        {
+          "label": "Shuttle",
+          "value": "Courtesy shuttle from Jeppesen Terminal Level 5, Island 4, outside doors 505–513 (east side) and 504–512 (west side) (per airport page)"
+        },
+        {
+          "label": "Location",
+          "value": "On airport property, south-west of the Jeppesen Terminal; complimentary shuttle (per Payless location page)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Denver International Airport (DEN) rental cars page",
+          "url": "https://www.flydenver.com/parking-and-transportation/to-and-from/rental-cars/"
+        },
+        {
+          "label": "Payless DEN location page",
+          "url": "https://www.paylesscar.com/en/locations/us/co/denver/den"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "SIXT — Denver International Airport (DEN)",
+      "website": "https://www.sixt.com/car-rental/usa/denver/denver-int-airport/",
+      "address": {
+        "street": "23410 E 78th Ave",
+        "locality": "Denver",
+        "region": "CO",
+        "postalCode": "80249-6387"
+      },
+      "phone": "(888) 749-8227",
+      "hours": "5:30 a.m.–2:00 a.m., Monday–Sunday (per SIXT branch page; closed 2–5:30 a.m.); 24-hour returns",
+      "facts": [
+        {
+          "label": "Shuttle",
+          "value": "Courtesy shuttle from Jeppesen Terminal Level 5, Island 4, outside doors 505–513 (east side) and 504–512 (west side) (per airport page)"
+        },
+        {
+          "label": "SIXT stop",
+          "value": "North end of Island 4: use the crosswalk nearest door 504 (west) or door 513 (east); SIXT says its shuttle runs 24 hours daily"
+        }
+      ],
+      "notes": "Phone shown is the number on the airport page.",
+      "sources": [
+        {
+          "label": "Denver International Airport (DEN) rental cars page",
+          "url": "https://www.flydenver.com/parking-and-transportation/to-and-from/rental-cars/"
+        },
+        {
+          "label": "SIXT Denver Airport branch page",
+          "url": "https://www.sixt.com/car-rental/usa/denver/denver-int-airport/"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "Alamo — Denver International Airport (DEN)",
+      "website": "https://www.alamo.com/",
+      "locationNote": "On airport property; shuttle from Jeppesen Terminal Level 5, Island 4 (per airport page)",
+      "phone": "(877) 222-9075",
+      "facts": [
+        {
+          "label": "Shuttle",
+          "value": "Courtesy shuttle from Jeppesen Terminal Level 5, Island 4, outside doors 505–513 (east side) and 504–512 (west side) (per airport page)"
+        }
+      ],
+      "notes": "Listed by the airport as a rental company operating at DEN. Counter hours and lot address were not confirmed on a company page we could read; check the company's DEN location page or call.",
+      "sources": [
+        {
+          "label": "Denver International Airport (DEN) rental cars page",
+          "url": "https://www.flydenver.com/parking-and-transportation/to-and-from/rental-cars/"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "Dollar — Denver International Airport (DEN)",
+      "website": "https://www.dollar.com/",
+      "locationNote": "On airport property; shuttle from Jeppesen Terminal Level 5, Island 4 (per airport page)",
+      "phone": "(303) 317-0598",
+      "facts": [
+        {
+          "label": "Shuttle",
+          "value": "Courtesy shuttle from Jeppesen Terminal Level 5, Island 4, outside doors 505–513 (east side) and 504–512 (west side) (per airport page)"
+        }
+      ],
+      "notes": "Listed by the airport as a rental company operating at DEN. Counter hours and lot address were not confirmed on a company page we could read; check the company's DEN location page or call.",
+      "sources": [
+        {
+          "label": "Denver International Airport (DEN) rental cars page",
+          "url": "https://www.flydenver.com/parking-and-transportation/to-and-from/rental-cars/"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "Enterprise — Denver International Airport (DEN)",
+      "website": "https://www.enterprise.com/",
+      "locationNote": "On airport property; shuttle from Jeppesen Terminal Level 5, Island 4 (per airport page)",
+      "phone": "(800) 261-7331",
+      "facts": [
+        {
+          "label": "Shuttle",
+          "value": "Courtesy shuttle from Jeppesen Terminal Level 5, Island 4, outside doors 505–513 (east side) and 504–512 (west side) (per airport page)"
+        }
+      ],
+      "notes": "Listed by the airport as a rental company operating at DEN. Counter hours and lot address were not confirmed on a company page we could read; check the company's DEN location page or call.",
+      "sources": [
+        {
+          "label": "Denver International Airport (DEN) rental cars page",
+          "url": "https://www.flydenver.com/parking-and-transportation/to-and-from/rental-cars/"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "Fox — Denver International Airport (DEN)",
+      "website": "https://www.foxrentacar.com/",
+      "locationNote": "On airport property; shuttle from Jeppesen Terminal Level 5, Island 4 (per airport page)",
+      "phone": "(800) 225-4369",
+      "facts": [
+        {
+          "label": "Shuttle",
+          "value": "Courtesy shuttle from Jeppesen Terminal Level 5, Island 4, outside doors 505–513 (east side) and 504–512 (west side) (per airport page)"
+        }
+      ],
+      "notes": "Listed by the airport as a rental company operating at DEN. Counter hours and lot address were not confirmed on a company page we could read; check the company's DEN location page or call.",
+      "sources": [
+        {
+          "label": "Denver International Airport (DEN) rental cars page",
+          "url": "https://www.flydenver.com/parking-and-transportation/to-and-from/rental-cars/"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "Hertz — Denver International Airport (DEN)",
+      "website": "https://www.hertz.com/",
+      "locationNote": "On airport property; shuttle from Jeppesen Terminal Level 5, Island 4 (per airport page)",
+      "phone": "(800) 654-3131",
+      "facts": [
+        {
+          "label": "Shuttle",
+          "value": "Courtesy shuttle from Jeppesen Terminal Level 5, Island 4, outside doors 505–513 (east side) and 504–512 (west side) (per airport page)"
+        }
+      ],
+      "notes": "Listed by the airport as a rental company operating at DEN. Counter hours and lot address were not confirmed on a company page we could read; check the company's DEN location page or call.",
+      "sources": [
+        {
+          "label": "Denver International Airport (DEN) rental cars page",
+          "url": "https://www.flydenver.com/parking-and-transportation/to-and-from/rental-cars/"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "National — Denver International Airport (DEN)",
+      "website": "https://www.nationalcar.com/",
+      "locationNote": "On airport property; shuttle from Jeppesen Terminal Level 5, Island 4 (per airport page)",
+      "phone": "(877) 222-9058",
+      "facts": [
+        {
+          "label": "Shuttle",
+          "value": "Courtesy shuttle from Jeppesen Terminal Level 5, Island 4, outside doors 505–513 (east side) and 504–512 (west side) (per airport page)"
+        }
+      ],
+      "notes": "Listed by the airport as a rental company operating at DEN. Counter hours and lot address were not confirmed on a company page we could read; check the company's DEN location page or call.",
+      "sources": [
+        {
+          "label": "Denver International Airport (DEN) rental cars page",
+          "url": "https://www.flydenver.com/parking-and-transportation/to-and-from/rental-cars/"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "Thrifty — Denver International Airport (DEN)",
+      "website": "https://www.thrifty.com/",
+      "locationNote": "On airport property; shuttle from Jeppesen Terminal Level 5, Island 4 (per airport page)",
+      "phone": "(800) 367-2277",
+      "facts": [
+        {
+          "label": "Shuttle",
+          "value": "Courtesy shuttle from Jeppesen Terminal Level 5, Island 4, outside doors 505–513 (east side) and 504–512 (west side) (per airport page)"
+        }
+      ],
+      "notes": "Listed by the airport as a rental company operating at DEN. Counter hours and lot address were not confirmed on a company page we could read; check the company's DEN location page or call.",
+      "sources": [
+        {
+          "label": "Denver International Airport (DEN) rental cars page",
+          "url": "https://www.flydenver.com/parking-and-transportation/to-and-from/rental-cars/"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    }
+  ],
+  "tips": [
+    "Landing late? Of the companies whose DEN hours we could confirm on their own pages (December 2, 2026), Avis and Budget publish 24-hour hours, SIXT publishes 5:30 a.m.–2 a.m. with a 24-hour shuttle, and Payless 6 a.m.–midnight.",
+    "Budget's page says its shuttle stops between 12:30 a.m. (or the last flight) and 3:30 a.m., and Avis says its rental center counter may be closed late at night — call ahead if you land after midnight.",
+    "Allow extra time on the way back: you return the car at the company's lot on 78th Avenue and then ride the shuttle to the terminal; SIXT asks customers to arrive 30 minutes before they want to be at the terminal.",
+    "For ski-season and holiday weekends, book a refundable rate early and re-check prices closer to the date."
+  ],
+  "faqs": [
+    {
+      "q": "Which rental car companies are at Denver airport?",
+      "a": "The airport lists Alamo, Avis, Budget, Dollar, Enterprise, Fox, Hertz, National, Payless, SIXT and Thrifty. All are on airport property and reached by courtesy shuttle."
+    },
+    {
+      "q": "Where do rental car shuttles pick up at DEN?",
+      "a": "On Jeppesen Terminal Level 5 (baggage claim level), Island 4, outside doors 505–513 on the east side and 504–512 on the west side, per the airport's rental cars page."
+    },
+    {
+      "q": "Is any rental counter at DEN open 24 hours?",
+      "a": "Avis and Budget publish 24-hour hours for their DEN locations (checked December 2, 2026), but Budget's shuttle pauses from 12:30 a.m. to 3:30 a.m. and Avis says its rental center counter may close late at night. Confirm with the location for your arrival time."
+    }
+  ]
+}
