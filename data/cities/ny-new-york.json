@@ -1,0 +1,289 @@
+{
+  "city": "New York",
+  "state": "NY",
+  "stateName": "New York",
+  "citySlug": "new-york",
+  "lastUpdated": "2026-12-03",
+  "metaDescription": "JFK airport rental cars: the ten companies the airport lists at Federal Circle, how to get there on AirTrain, published counter hours and late-night return rules, and what to do when cars are sold out.",
+  "intro": "This page covers JFK International Airport. JFK lists ten rental car companies, all at the car rental center at Federal Circle rather than at the terminals. Take the AirTrain from any terminal to Federal Circle Station; that ride is free, while AirTrain trips that start or end at Jamaica or Howard Beach stations cost $8.75 per person (as listed on December 3, 2026). Avis, Budget, Payless and SIXT publish their JFK hours on their own pages; the other six are listed from the airport page only.",
+  "listings": [
+    {
+      "name": "Avis — JFK International Airport",
+      "website": "https://www.avis.com/en/locations/nam/us/ny/jamaica/jfk",
+      "address": {
+        "street": "305 Federal Cir",
+        "locality": "Jamaica",
+        "region": "NY",
+        "postalCode": "11430"
+      },
+      "phone": "(718) 244-5400",
+      "hours": "Open 24 hours, Sunday–Saturday (per Avis location page); 24-hour drop-off",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take AirTrain from any terminal to Federal Circle Station; AirTrain between terminals and Federal Circle is free (per airport page)"
+        },
+        {
+          "label": "Counter",
+          "value": "No counter in the arrival terminals; the Avis counter is about 50 yards from the Federal Circle AirTrain station (per Avis location page)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "JFK Airport car rentals page",
+          "url": "https://www.jfkairport.com/transportation/car-rentals"
+        },
+        {
+          "label": "Avis JFK location page",
+          "url": "https://www.avis.com/en/locations/nam/us/ny/jamaica/jfk"
+        }
+      ],
+      "lastChecked": "2026-12-03"
+    },
+    {
+      "name": "Budget — JFK International Airport",
+      "website": "https://www.budget.com/en/locations/us/ny/jamaica/jfk",
+      "address": {
+        "street": "310 Federal Cir",
+        "locality": "Jamaica",
+        "region": "NY",
+        "postalCode": "11430"
+      },
+      "phone": "(718) 656-1890",
+      "hours": "5:30 a.m.–1:00 a.m., Sunday–Saturday (per Budget location page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take AirTrain from any terminal to Federal Circle Station; AirTrain between terminals and Federal Circle is free (per airport page)"
+        },
+        {
+          "label": "After-hours returns",
+          "value": "Budget says its return area is closed 11:30 p.m.–5:30 a.m.; after that, Budget customers can return to the Avis facility at 305 Federal Circle and leave contract and keys in the drop box"
+        }
+      ],
+      "notes": "Phone shown is the number on the airport page.",
+      "sources": [
+        {
+          "label": "JFK Airport car rentals page",
+          "url": "https://www.jfkairport.com/transportation/car-rentals"
+        },
+        {
+          "label": "Budget JFK location page",
+          "url": "https://www.budget.com/en/locations/us/ny/jamaica/jfk"
+        }
+      ],
+      "lastChecked": "2026-12-03"
+    },
+    {
+      "name": "Payless — JFK International Airport",
+      "website": "https://www.paylesscar.com/en/locations/us/ny/jamaica/jfk",
+      "address": {
+        "street": "305 Federal Circle",
+        "locality": "Jamaica",
+        "region": "NY",
+        "postalCode": "11430"
+      },
+      "phone": "(718) 244-8277",
+      "hours": "8:00 a.m.–10:00 p.m., Sunday–Saturday (per Payless location page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take AirTrain from any terminal to Federal Circle Station; AirTrain between terminals and Federal Circle is free (per airport page)"
+        },
+        {
+          "label": "Counter",
+          "value": "Inside the Avis building at the end of the counter; exit the AirTrain at Federal Circle, go down the escalator and turn left (per Payless location page)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "JFK Airport car rentals page",
+          "url": "https://www.jfkairport.com/transportation/car-rentals"
+        },
+        {
+          "label": "Payless JFK location page",
+          "url": "https://www.paylesscar.com/en/locations/us/ny/jamaica/jfk"
+        }
+      ],
+      "lastChecked": "2026-12-03"
+    },
+    {
+      "name": "SIXT — JFK International Airport",
+      "website": "https://www.sixt.com/car-rental/usa/new-york-city/new-york-jfk-int-airport/",
+      "address": {
+        "street": "312 Federal Cir",
+        "locality": "Jamaica",
+        "region": "NY",
+        "postalCode": "11430-1514"
+      },
+      "phone": "(888) 749-8227",
+      "hours": "6:00 a.m.–1:00 a.m., Monday–Sunday (per SIXT branch page; closed 1–6 a.m.); 24-hour returns",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take AirTrain from any terminal to Federal Circle Station; AirTrain between terminals and Federal Circle is free (per airport page)"
+        },
+        {
+          "label": "Counter",
+          "value": "Ground floor at Federal Circle; follow the orange SIXT signs (per SIXT branch page)"
+        },
+        {
+          "label": "Construction",
+          "value": "SIXT warns that JFK construction may make pickup and return take longer than expected"
+        }
+      ],
+      "notes": "Phone shown is the number on the airport page.",
+      "sources": [
+        {
+          "label": "JFK Airport car rentals page",
+          "url": "https://www.jfkairport.com/transportation/car-rentals"
+        },
+        {
+          "label": "SIXT JFK branch page",
+          "url": "https://www.sixt.com/car-rental/usa/new-york-city/new-york-jfk-int-airport/"
+        }
+      ],
+      "lastChecked": "2026-12-03"
+    },
+    {
+      "name": "Alamo — JFK International Airport",
+      "website": "https://www.alamo.com/",
+      "locationNote": "Car rental center at Federal Circle; reached by AirTrain (per airport page)",
+      "phone": "(844) 648-1611",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take AirTrain from any terminal to Federal Circle Station; AirTrain between terminals and Federal Circle is free (per airport page)"
+        }
+      ],
+      "notes": "Listed by the airport as a rental company at JFK. Counter hours and street address were not confirmed on a company page we could read; check the company's JFK location page or call.",
+      "sources": [
+        {
+          "label": "JFK Airport car rentals page",
+          "url": "https://www.jfkairport.com/transportation/car-rentals"
+        }
+      ],
+      "lastChecked": "2026-12-03"
+    },
+    {
+      "name": "Dollar — JFK International Airport",
+      "website": "https://www.dollar.com/",
+      "locationNote": "Car rental center at Federal Circle; reached by AirTrain (per airport page)",
+      "phone": "(866) 434-2226",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take AirTrain from any terminal to Federal Circle Station; AirTrain between terminals and Federal Circle is free (per airport page)"
+        }
+      ],
+      "notes": "Listed by the airport as a rental company at JFK. Counter hours and street address were not confirmed on a company page we could read; check the company's JFK location page or call.",
+      "sources": [
+        {
+          "label": "JFK Airport car rentals page",
+          "url": "https://www.jfkairport.com/transportation/car-rentals"
+        }
+      ],
+      "lastChecked": "2026-12-03"
+    },
+    {
+      "name": "Enterprise — JFK International Airport",
+      "website": "https://www.enterprise.com/",
+      "locationNote": "Car rental center at Federal Circle; reached by AirTrain (per airport page)",
+      "phone": "(844) 648-1609",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take AirTrain from any terminal to Federal Circle Station; AirTrain between terminals and Federal Circle is free (per airport page)"
+        }
+      ],
+      "notes": "Listed by the airport as a rental company at JFK. Counter hours and street address were not confirmed on a company page we could read; check the company's JFK location page or call.",
+      "sources": [
+        {
+          "label": "JFK Airport car rentals page",
+          "url": "https://www.jfkairport.com/transportation/car-rentals"
+        }
+      ],
+      "lastChecked": "2026-12-03"
+    },
+    {
+      "name": "Hertz — JFK International Airport",
+      "website": "https://www.hertz.com/",
+      "locationNote": "Car rental center at Federal Circle; reached by AirTrain (per airport page)",
+      "phone": "(718) 656-7600",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take AirTrain from any terminal to Federal Circle Station; AirTrain between terminals and Federal Circle is free (per airport page)"
+        }
+      ],
+      "notes": "Listed by the airport as a rental company at JFK. Counter hours and street address were not confirmed on a company page we could read; check the company's JFK location page or call.",
+      "sources": [
+        {
+          "label": "JFK Airport car rentals page",
+          "url": "https://www.jfkairport.com/transportation/car-rentals"
+        }
+      ],
+      "lastChecked": "2026-12-03"
+    },
+    {
+      "name": "National — JFK International Airport",
+      "website": "https://www.nationalcar.com/",
+      "locationNote": "Car rental center at Federal Circle; reached by AirTrain (per airport page)",
+      "phone": "(844) 648-1610",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take AirTrain from any terminal to Federal Circle Station; AirTrain between terminals and Federal Circle is free (per airport page)"
+        }
+      ],
+      "notes": "Listed by the airport as a rental company at JFK. Counter hours and street address were not confirmed on a company page we could read; check the company's JFK location page or call.",
+      "sources": [
+        {
+          "label": "JFK Airport car rentals page",
+          "url": "https://www.jfkairport.com/transportation/car-rentals"
+        }
+      ],
+      "lastChecked": "2026-12-03"
+    },
+    {
+      "name": "Thrifty — JFK International Airport",
+      "website": "https://www.thrifty.com/",
+      "locationNote": "Car rental center at Federal Circle; reached by AirTrain (per airport page)",
+      "phone": "(877) 283-0898",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take AirTrain from any terminal to Federal Circle Station; AirTrain between terminals and Federal Circle is free (per airport page)"
+        }
+      ],
+      "notes": "Listed by the airport as a rental company at JFK. Counter hours and street address were not confirmed on a company page we could read; check the company's JFK location page or call.",
+      "sources": [
+        {
+          "label": "JFK Airport car rentals page",
+          "url": "https://www.jfkairport.com/transportation/car-rentals"
+        }
+      ],
+      "lastChecked": "2026-12-03"
+    }
+  ],
+  "tips": [
+    "Landing late? Of the companies whose JFK hours we could confirm on their own pages (December 3, 2026), only Avis publishes 24-hour hours. Budget lists 5:30 a.m.–1 a.m., SIXT 6 a.m.–1 a.m. (with 24-hour returns) and Payless 8 a.m.–10 p.m.",
+    "Budget's return area closes 11:30 p.m.–5:30 a.m.; Budget says late returns go to the Avis facility at 305 Federal Circle.",
+    "New York tolls are cashless. The airport page says to check your rental company's toll policy; if you use your own E-ZPass, do not add the rental car's plate to your account.",
+    "If JFK is sold out, AirTrain also runs to Jamaica Station, where you can reach the rest of the city. LaGuardia and Newark have their own rental car facilities (not covered on this page)."
+  ],
+  "faqs": [
+    {
+      "q": "Where are the rental cars at JFK?",
+      "a": "All ten rental companies the airport lists are at Federal Circle. Take the AirTrain from any terminal to Federal Circle Station; the ride between terminals and Federal Circle is free (per the JFK car rentals page, checked December 3, 2026)."
+    },
+    {
+      "q": "Which rental car companies are at JFK?",
+      "a": "The airport lists Alamo, Avis, Budget, Dollar, Enterprise, Hertz, National, Payless, SIXT and Thrifty."
+    },
+    {
+      "q": "Is any rental counter at JFK open 24 hours?",
+      "a": "Avis publishes 24-hour hours and 24-hour drop-off for its JFK location (checked December 3, 2026). Budget lists 5:30 a.m.–1 a.m. and SIXT 6 a.m.–1 a.m. with 24-hour returns. Confirm with the location for your arrival time."
+    }
+  ]
+}
