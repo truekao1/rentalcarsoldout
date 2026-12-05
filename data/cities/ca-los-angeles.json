@@ -1,0 +1,394 @@
+{
+  "city": "Los Angeles",
+  "state": "CA",
+  "stateName": "California",
+  "citySlug": "los-angeles",
+  "lastUpdated": "2026-12-04",
+  "metaDescription": "LAX rental cars: the 13 companies the airport lists at the LAX Rental Car Center on W 98th St, how to reach it by shuttle, published counter hours, the $9/day facility charge, and what to do when cars are sold out.",
+  "intro": "This page covers Los Angeles International Airport (LAX). Since March 11, 2026, the on-airport rental companies operate from the LAX Rental Car Center at 5251 W 98th St, east of the terminals. Rental counters are not in the terminals: from baggage claim, go to the purple \"Rental Car Shuttles\" sign on the Lower/Arrivals level and take your company's courtesy shuttle. The airport lists 13 companies at the center; Avis, Budget, Payless and SIXT publish their LAX hours on their own pages, and the rest are listed from the airport page only.",
+  "listings": [
+    {
+      "name": "Avis — LAX Rental Car Center",
+      "website": "https://www.avis.com/en/locations/nam/us/ca/los-angeles/lax",
+      "address": {
+        "street": "5251 W 98th St",
+        "locality": "Los Angeles",
+        "region": "CA",
+        "postalCode": "90045"
+      },
+      "phone": "(310) 342-9200",
+      "hours": "Open 24 hours, Sunday–Saturday (per Avis location page); 24-hour drop-off",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "From baggage claim on the Lower/Arrivals level, wait at the purple \"Rental Car Shuttles\" sign for the company's courtesy shuttle to the LAX Rental Car Center (per airport page)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "LAX ground transportation page (Rental Cars section)",
+          "url": "https://www.flylax.com/lax-traffic-and-ground-transportation"
+        },
+        {
+          "label": "Avis LAX location page",
+          "url": "https://www.avis.com/en/locations/nam/us/ca/los-angeles/lax"
+        }
+      ],
+      "lastChecked": "2026-12-04"
+    },
+    {
+      "name": "Budget — LAX Rental Car Center",
+      "website": "https://www.budget.com/en/locations/us/ca/los-angeles/lax",
+      "address": {
+        "street": "5251 W 98th St",
+        "locality": "Los Angeles",
+        "region": "CA",
+        "postalCode": "90045"
+      },
+      "phone": "(310) 642-4500",
+      "hours": "Open 24 hours, Sunday–Saturday (per Budget location page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "From baggage claim on the Lower/Arrivals level, wait at the purple \"Rental Car Shuttles\" sign for the company's courtesy shuttle to the LAX Rental Car Center (per airport page)"
+        },
+        {
+          "label": "After-hours returns",
+          "value": "Budget says after-hours returns are open 24 hours: park and lock the car and put the contract and keys in the drop box in the returns area"
+        }
+      ],
+      "notes": "Phone shown is the number on the airport page.",
+      "sources": [
+        {
+          "label": "LAX ground transportation page (Rental Cars section)",
+          "url": "https://www.flylax.com/lax-traffic-and-ground-transportation"
+        },
+        {
+          "label": "Budget LAX location page",
+          "url": "https://www.budget.com/en/locations/us/ca/los-angeles/lax"
+        }
+      ],
+      "lastChecked": "2026-12-04"
+    },
+    {
+      "name": "Payless — LAX Rental Car Center",
+      "website": "https://www.paylesscar.com/en/locations/us/ca/los-angeles/lax",
+      "address": {
+        "street": "5251 W 98th St",
+        "locality": "Los Angeles",
+        "region": "CA",
+        "postalCode": "90045"
+      },
+      "phone": "(213) 782-8950",
+      "hours": "Open 24 hours, Sunday–Saturday (per Payless location page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "From baggage claim on the Lower/Arrivals level, wait at the purple \"Rental Car Shuttles\" sign for the company's courtesy shuttle to the LAX Rental Car Center (per airport page)"
+        },
+        {
+          "label": "Late arrivals",
+          "value": "Payless says that if you arrive between 1 and 7 a.m., use the courtesy phone in baggage claim to call for pickup before leaving the terminal"
+        }
+      ],
+      "sources": [
+        {
+          "label": "LAX ground transportation page (Rental Cars section)",
+          "url": "https://www.flylax.com/lax-traffic-and-ground-transportation"
+        },
+        {
+          "label": "Payless LAX location page",
+          "url": "https://www.paylesscar.com/en/locations/us/ca/los-angeles/lax"
+        }
+      ],
+      "lastChecked": "2026-12-04"
+    },
+    {
+      "name": "SIXT — LAX Rental Car Center",
+      "website": "https://www.sixt.com/car-rental/usa/los-angeles/los-angeles-airport/",
+      "address": {
+        "street": "5251 W 98th St",
+        "locality": "Los Angeles",
+        "region": "CA",
+        "postalCode": "90045-5137"
+      },
+      "phone": "(888) 749-8227",
+      "hours": "6:00 a.m.–1:00 a.m., Monday–Sunday (per SIXT branch page; closed 1–6 a.m.); 24-hour returns",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "From baggage claim on the Lower/Arrivals level, wait at the purple \"Rental Car Shuttles\" sign for the company's courtesy shuttle to the LAX Rental Car Center (per airport page)"
+        },
+        {
+          "label": "Counter",
+          "value": "SIXT says its booth is on the 1st floor of the Rental Car Center; returns go to the 2nd floor (per SIXT branch page)"
+        },
+        {
+          "label": "Shuttle frequency",
+          "value": "About every 15–20 minutes, per the SIXT branch page"
+        }
+      ],
+      "notes": "Phone shown is the number on the airport page.",
+      "sources": [
+        {
+          "label": "LAX ground transportation page (Rental Cars section)",
+          "url": "https://www.flylax.com/lax-traffic-and-ground-transportation"
+        },
+        {
+          "label": "SIXT LAX branch page",
+          "url": "https://www.sixt.com/car-rental/usa/los-angeles/los-angeles-airport/"
+        }
+      ],
+      "lastChecked": "2026-12-04"
+    },
+    {
+      "name": "Alamo — LAX Rental Car Center",
+      "website": "https://www.alamo.com/",
+      "address": {
+        "street": "5251 W 98th St",
+        "locality": "Los Angeles",
+        "region": "CA",
+        "postalCode": "90045"
+      },
+      "phone": "(888) 826-6893",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "From baggage claim on the Lower/Arrivals level, wait at the purple \"Rental Car Shuttles\" sign for the company's courtesy shuttle to the LAX Rental Car Center (per airport page)"
+        }
+      ],
+      "notes": "Listed by the airport as a company operating from the LAX Rental Car Center. Counter hours were not confirmed on a company page we could read; check the company's LAX location page or call.",
+      "sources": [
+        {
+          "label": "LAX ground transportation page (Rental Cars section)",
+          "url": "https://www.flylax.com/lax-traffic-and-ground-transportation"
+        }
+      ],
+      "lastChecked": "2026-12-04"
+    },
+    {
+      "name": "Dollar — LAX Rental Car Center",
+      "website": "https://www.dollar.com/",
+      "address": {
+        "street": "5251 W 98th St",
+        "locality": "Los Angeles",
+        "region": "CA",
+        "postalCode": "90045"
+      },
+      "phone": "(866) 434-2226",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "From baggage claim on the Lower/Arrivals level, wait at the purple \"Rental Car Shuttles\" sign for the company's courtesy shuttle to the LAX Rental Car Center (per airport page)"
+        }
+      ],
+      "notes": "Listed by the airport as a company operating from the LAX Rental Car Center. Counter hours were not confirmed on a company page we could read; check the company's LAX location page or call.",
+      "sources": [
+        {
+          "label": "LAX ground transportation page (Rental Cars section)",
+          "url": "https://www.flylax.com/lax-traffic-and-ground-transportation"
+        }
+      ],
+      "lastChecked": "2026-12-04"
+    },
+    {
+      "name": "Enterprise — LAX Rental Car Center",
+      "website": "https://www.enterprise.com/",
+      "address": {
+        "street": "5251 W 98th St",
+        "locality": "Los Angeles",
+        "region": "CA",
+        "postalCode": "90045"
+      },
+      "phone": "(833) 679-2047",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "From baggage claim on the Lower/Arrivals level, wait at the purple \"Rental Car Shuttles\" sign for the company's courtesy shuttle to the LAX Rental Car Center (per airport page)"
+        }
+      ],
+      "notes": "Listed by the airport as a company operating from the LAX Rental Car Center. Counter hours were not confirmed on a company page we could read; check the company's LAX location page or call.",
+      "sources": [
+        {
+          "label": "LAX ground transportation page (Rental Cars section)",
+          "url": "https://www.flylax.com/lax-traffic-and-ground-transportation"
+        }
+      ],
+      "lastChecked": "2026-12-04"
+    },
+    {
+      "name": "Europcar — LAX Rental Car Center",
+      "website": "https://www.europcar.com/",
+      "address": {
+        "street": "5251 W 98th St",
+        "locality": "Los Angeles",
+        "region": "CA",
+        "postalCode": "90045"
+      },
+      "phone": "(323) 673-9084",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "From baggage claim on the Lower/Arrivals level, wait at the purple \"Rental Car Shuttles\" sign for the company's courtesy shuttle to the LAX Rental Car Center (per airport page)"
+        }
+      ],
+      "notes": "Listed by the airport as a company operating from the LAX Rental Car Center. Counter hours were not confirmed on a company page we could read; check the company's LAX location page or call.",
+      "sources": [
+        {
+          "label": "LAX ground transportation page (Rental Cars section)",
+          "url": "https://www.flylax.com/lax-traffic-and-ground-transportation"
+        }
+      ],
+      "lastChecked": "2026-12-04"
+    },
+    {
+      "name": "Fox — LAX Rental Car Center",
+      "website": "https://www.foxrentacar.com/",
+      "address": {
+        "street": "5251 W 98th St",
+        "locality": "Los Angeles",
+        "region": "CA",
+        "postalCode": "90045"
+      },
+      "phone": "(323) 673-9084",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "From baggage claim on the Lower/Arrivals level, wait at the purple \"Rental Car Shuttles\" sign for the company's courtesy shuttle to the LAX Rental Car Center (per airport page)"
+        }
+      ],
+      "notes": "Listed by the airport as a company operating from the LAX Rental Car Center. Counter hours were not confirmed on a company page we could read; check the company's LAX location page or call.",
+      "sources": [
+        {
+          "label": "LAX ground transportation page (Rental Cars section)",
+          "url": "https://www.flylax.com/lax-traffic-and-ground-transportation"
+        }
+      ],
+      "lastChecked": "2026-12-04"
+    },
+    {
+      "name": "Hertz — LAX Rental Car Center",
+      "website": "https://www.hertz.com/",
+      "address": {
+        "street": "5251 W 98th St",
+        "locality": "Los Angeles",
+        "region": "CA",
+        "postalCode": "90045"
+      },
+      "phone": "(310) 568-5100",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "From baggage claim on the Lower/Arrivals level, wait at the purple \"Rental Car Shuttles\" sign for the company's courtesy shuttle to the LAX Rental Car Center (per airport page)"
+        }
+      ],
+      "notes": "Listed by the airport as a company operating from the LAX Rental Car Center. Counter hours were not confirmed on a company page we could read; check the company's LAX location page or call.",
+      "sources": [
+        {
+          "label": "LAX ground transportation page (Rental Cars section)",
+          "url": "https://www.flylax.com/lax-traffic-and-ground-transportation"
+        }
+      ],
+      "lastChecked": "2026-12-04"
+    },
+    {
+      "name": "National — LAX Rental Car Center",
+      "website": "https://www.nationalcar.com/",
+      "address": {
+        "street": "5251 W 98th St",
+        "locality": "Los Angeles",
+        "region": "CA",
+        "postalCode": "90045"
+      },
+      "phone": "(888) 826-6890",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "From baggage claim on the Lower/Arrivals level, wait at the purple \"Rental Car Shuttles\" sign for the company's courtesy shuttle to the LAX Rental Car Center (per airport page)"
+        }
+      ],
+      "notes": "Listed by the airport as a company operating from the LAX Rental Car Center. Counter hours were not confirmed on a company page we could read; check the company's LAX location page or call.",
+      "sources": [
+        {
+          "label": "LAX ground transportation page (Rental Cars section)",
+          "url": "https://www.flylax.com/lax-traffic-and-ground-transportation"
+        }
+      ],
+      "lastChecked": "2026-12-04"
+    },
+    {
+      "name": "Thrifty — LAX Rental Car Center",
+      "website": "https://www.thrifty.com/",
+      "address": {
+        "street": "5251 W 98th St",
+        "locality": "Los Angeles",
+        "region": "CA",
+        "postalCode": "90045"
+      },
+      "phone": "(310) 258-3000",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "From baggage claim on the Lower/Arrivals level, wait at the purple \"Rental Car Shuttles\" sign for the company's courtesy shuttle to the LAX Rental Car Center (per airport page)"
+        }
+      ],
+      "notes": "Listed by the airport as a company operating from the LAX Rental Car Center. Counter hours were not confirmed on a company page we could read; check the company's LAX location page or call.",
+      "sources": [
+        {
+          "label": "LAX ground transportation page (Rental Cars section)",
+          "url": "https://www.flylax.com/lax-traffic-and-ground-transportation"
+        }
+      ],
+      "lastChecked": "2026-12-04"
+    },
+    {
+      "name": "Zipcar — LAX Rental Car Center",
+      "website": "https://www.zipcar.com/",
+      "address": {
+        "street": "5251 W 98th St",
+        "locality": "Los Angeles",
+        "region": "CA",
+        "postalCode": "90045"
+      },
+      "phone": "(866) 494-7227",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "From baggage claim on the Lower/Arrivals level, wait at the purple \"Rental Car Shuttles\" sign for the company's courtesy shuttle to the LAX Rental Car Center (per airport page)"
+        }
+      ],
+      "notes": "Listed by the airport as a company operating from the LAX Rental Car Center. Counter hours were not confirmed on a company page we could read; check the company's LAX location page or call.",
+      "sources": [
+        {
+          "label": "LAX ground transportation page (Rental Cars section)",
+          "url": "https://www.flylax.com/lax-traffic-and-ground-transportation"
+        }
+      ],
+      "lastChecked": "2026-12-04"
+    }
+  ],
+  "tips": [
+    "Landing late? Avis, Budget and Payless publish 24-hour hours for LAX on their own pages (checked December 4, 2026). SIXT lists 6 a.m.–1 a.m. with 24-hour returns.",
+    "Payless asks customers arriving between 1 and 7 a.m. to call from the courtesy phone in baggage claim before heading out to the shuttle stop.",
+    "LAX collects a Customer Facility Charge of $9.00 per day for up to 5 days on rental car transactions, per the airport page (as listed on December 4, 2026).",
+    "If the Rental Car Center companies are sold out, the airport also lists off-airport companies (such as Allied, Ace, Drive, Green Motion, Midway, Next Car, Priceless, U-Save and Zezgo) that meet customers at LAX Economy Parking, 6100 W 94th St; take the pink \"LAX Economy Parking\" shuttle. Turo pickups use the LAX Budget Lot at 5455 W 111th St (per airport page)."
+  ],
+  "faqs": [
+    {
+      "q": "Where are the rental cars at LAX?",
+      "a": "At the LAX Rental Car Center, 5251 W 98th St, Los Angeles, CA 90045. From baggage claim, wait at the purple \"Rental Car Shuttles\" sign on the Lower/Arrivals level for your company's shuttle (per the LAX ground transportation page, checked December 4, 2026)."
+    },
+    {
+      "q": "Which rental car companies are at the LAX Rental Car Center?",
+      "a": "The airport lists Alamo, Avis, Budget, Dollar, Enterprise, Europcar, Fox, Hertz, National, Payless, SIXT, Thrifty and Zipcar."
+    },
+    {
+      "q": "Is any rental counter at LAX open 24 hours?",
+      "a": "Avis, Budget and Payless publish 24-hour hours for their LAX location (checked December 4, 2026). SIXT lists 6 a.m.–1 a.m. with 24-hour returns. Confirm with the location for your arrival time."
+    },
+    {
+      "q": "Are there extra fees for renting a car at LAX?",
+      "a": "The airport collects a Customer Facility Charge of $9.00 per day for up to 5 days on rental car transactions (as listed on December 4, 2026). Your rental company's taxes and fees are separate."
+    }
+  ]
+}
