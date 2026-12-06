@@ -1,0 +1,349 @@
+{
+  "city": "Chicago",
+  "state": "IL",
+  "stateName": "Illinois",
+  "citySlug": "chicago",
+  "lastUpdated": "2026-12-05",
+  "metaDescription": "O'Hare (ORD) rental cars: the 11 companies the airport lists in the Multi-Modal Facility on W Zemke Blvd, how to get there on the ATS train, published counter hours, and off-airport options when cars are sold out.",
+  "intro": "This page covers Chicago O'Hare International Airport (ORD). The rental car companies are in the Multi-Modal Facility (MMF) at 10255 W Zemke Blvd, not in the terminals: take the Airport Transit System (ATS) train from the terminals to the MMF. The airport lists 11 companies there; Avis, Budget, Payless and SIXT publish their O'Hare hours on their own pages, and the rest are listed from the airport page only.",
+  "listings": [
+    {
+      "name": "Avis — O'Hare Multi-Modal Facility (ORD)",
+      "website": "https://www.avis.com/en/locations/nam/us/il/chicago/ord",
+      "address": {
+        "street": "10255 W Zemke Blvd",
+        "locality": "Chicago",
+        "region": "IL",
+        "postalCode": "60666"
+      },
+      "phone": "(773) 825-4600",
+      "hours": "Open 24 hours (per Avis location page); 24-hour drop-off",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take the Airport Transit System (ATS) train from the terminals to the Multi-Modal Facility (MMF), where the rental car companies are located (per airport page)"
+        },
+        {
+          "label": "Counter",
+          "value": "Avis says the rental counter is on floor 1 of the MMF and the cars are on floor 2; Preferred customers go straight to floor 2 and check the display board for their name and space number"
+        },
+        {
+          "label": "Returns",
+          "value": "Follow Car Rental Return signs to the Multi-Modal Facility, Parking Lot F; Avis says it is a 24-hour operation with an agent to check you in"
+        }
+      ],
+      "sources": [
+        {
+          "label": "O'Hare (ORD) rental cars page",
+          "url": "https://www.flychicago.com/ohare/tofrom/rentalcar/Pages/default.aspx"
+        },
+        {
+          "label": "Avis ORD location page",
+          "url": "https://www.avis.com/en/locations/nam/us/il/chicago/ord"
+        }
+      ],
+      "lastChecked": "2026-12-05"
+    },
+    {
+      "name": "Budget — O'Hare Multi-Modal Facility (ORD)",
+      "website": "https://www.budget.com/en/locations/us/il/chicago/ord",
+      "address": {
+        "street": "10255 W Zemke Blvd",
+        "locality": "Chicago",
+        "region": "IL",
+        "postalCode": "60666"
+      },
+      "phone": "(800) 218-7992",
+      "hours": "Open 24 hours, Sunday–Saturday (per Budget location page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take the Airport Transit System (ATS) train from the terminals to the Multi-Modal Facility (MMF), where the rental car companies are located (per airport page)"
+        },
+        {
+          "label": "Counter",
+          "value": "Budget says the rental counter is on floor 1 of the MMF and the cars are on floor 2; Fastbreak customers go to floor 2 and check the display board"
+        }
+      ],
+      "notes": "Phone shown is the number on the airport page.",
+      "sources": [
+        {
+          "label": "O'Hare (ORD) rental cars page",
+          "url": "https://www.flychicago.com/ohare/tofrom/rentalcar/Pages/default.aspx"
+        },
+        {
+          "label": "Budget ORD location page",
+          "url": "https://www.budget.com/en/locations/us/il/chicago/ord"
+        }
+      ],
+      "lastChecked": "2026-12-05"
+    },
+    {
+      "name": "Payless — O'Hare Multi-Modal Facility (ORD)",
+      "website": "https://www.paylesscar.com/en/locations/us/il/chicago/ord",
+      "address": {
+        "street": "10255 W Zemke Blvd",
+        "locality": "Chicago",
+        "region": "IL",
+        "postalCode": "60666"
+      },
+      "phone": "(800) 729-5377",
+      "hours": "6:00 a.m.–10:00 p.m., Sunday–Saturday (per Payless location page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take the Airport Transit System (ATS) train from the terminals to the Multi-Modal Facility (MMF), where the rental car companies are located (per airport page)"
+        },
+        {
+          "label": "Counter",
+          "value": "Payless says the rental counter is on floor 1 of the MMF and the cars are on floor 2"
+        }
+      ],
+      "notes": "Phone shown is the number on the airport page; the Payless location page lists (224) 220-0604.",
+      "sources": [
+        {
+          "label": "O'Hare (ORD) rental cars page",
+          "url": "https://www.flychicago.com/ohare/tofrom/rentalcar/Pages/default.aspx"
+        },
+        {
+          "label": "Payless ORD location page",
+          "url": "https://www.paylesscar.com/en/locations/us/il/chicago/ord"
+        }
+      ],
+      "lastChecked": "2026-12-05"
+    },
+    {
+      "name": "SIXT — O'Hare Multi-Modal Facility (ORD)",
+      "website": "https://www.sixt.com/car-rental/usa/chicago/ord-chicago-airport/",
+      "address": {
+        "street": "10255 W Zemke Blvd",
+        "locality": "Chicago",
+        "region": "IL",
+        "postalCode": "60666-5053"
+      },
+      "phone": "(888) 749-8227",
+      "hours": "5:30 a.m.–midnight, Monday–Sunday and public holidays (per SIXT branch page); 24-hour returns",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take the Airport Transit System (ATS) train from the terminals to the Multi-Modal Facility (MMF), where the rental car companies are located (per airport page)"
+        },
+        {
+          "label": "Counter",
+          "value": "SIXT says its counter is in the center of the 1st-floor lobby; returns go to the 2nd floor (per SIXT branch page)"
+        },
+        {
+          "label": "Return time",
+          "value": "SIXT asks you to allow at least 20 minutes from return to get back to the terminals by train"
+        }
+      ],
+      "notes": "Phone shown is the number on the airport page.",
+      "sources": [
+        {
+          "label": "O'Hare (ORD) rental cars page",
+          "url": "https://www.flychicago.com/ohare/tofrom/rentalcar/Pages/default.aspx"
+        },
+        {
+          "label": "SIXT ORD branch page",
+          "url": "https://www.sixt.com/car-rental/usa/chicago/ord-chicago-airport/"
+        }
+      ],
+      "lastChecked": "2026-12-05"
+    },
+    {
+      "name": "Alamo — O'Hare Multi-Modal Facility (ORD)",
+      "website": "https://www.alamo.com/",
+      "address": {
+        "street": "10255 W Zemke Blvd",
+        "locality": "Chicago",
+        "region": "IL",
+        "postalCode": "60666"
+      },
+      "phone": "(844) 354-6962",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take the Airport Transit System (ATS) train from the terminals to the Multi-Modal Facility (MMF), where the rental car companies are located (per airport page)"
+        }
+      ],
+      "notes": "Listed by the airport as a rental car company in the Multi-Modal Facility. Counter hours were not confirmed on a company page we could read; check the company's O'Hare location page or call.",
+      "sources": [
+        {
+          "label": "O'Hare (ORD) rental cars page",
+          "url": "https://www.flychicago.com/ohare/tofrom/rentalcar/Pages/default.aspx"
+        }
+      ],
+      "lastChecked": "2026-12-05"
+    },
+    {
+      "name": "Dollar — O'Hare Multi-Modal Facility (ORD)",
+      "website": "https://www.dollar.com/",
+      "address": {
+        "street": "10255 W Zemke Blvd",
+        "locality": "Chicago",
+        "region": "IL",
+        "postalCode": "60666"
+      },
+      "phone": "(800) 800-4000",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take the Airport Transit System (ATS) train from the terminals to the Multi-Modal Facility (MMF), where the rental car companies are located (per airport page)"
+        }
+      ],
+      "notes": "Listed by the airport as a rental car company in the Multi-Modal Facility. Counter hours were not confirmed on a company page we could read; check the company's O'Hare location page or call.",
+      "sources": [
+        {
+          "label": "O'Hare (ORD) rental cars page",
+          "url": "https://www.flychicago.com/ohare/tofrom/rentalcar/Pages/default.aspx"
+        }
+      ],
+      "lastChecked": "2026-12-05"
+    },
+    {
+      "name": "Enterprise — O'Hare Multi-Modal Facility (ORD)",
+      "website": "https://www.enterprise.com/",
+      "address": {
+        "street": "10255 W Zemke Blvd",
+        "locality": "Chicago",
+        "region": "IL",
+        "postalCode": "60666"
+      },
+      "phone": "(855) 266-9289",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take the Airport Transit System (ATS) train from the terminals to the Multi-Modal Facility (MMF), where the rental car companies are located (per airport page)"
+        }
+      ],
+      "notes": "Listed by the airport as a rental car company in the Multi-Modal Facility. Counter hours were not confirmed on a company page we could read; check the company's O'Hare location page or call.",
+      "sources": [
+        {
+          "label": "O'Hare (ORD) rental cars page",
+          "url": "https://www.flychicago.com/ohare/tofrom/rentalcar/Pages/default.aspx"
+        }
+      ],
+      "lastChecked": "2026-12-05"
+    },
+    {
+      "name": "Fox — O'Hare Multi-Modal Facility (ORD)",
+      "website": "https://www.foxrentacar.com/",
+      "address": {
+        "street": "10255 W Zemke Blvd",
+        "locality": "Chicago",
+        "region": "IL",
+        "postalCode": "60666"
+      },
+      "phone": "(323) 593-7485",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take the Airport Transit System (ATS) train from the terminals to the Multi-Modal Facility (MMF), where the rental car companies are located (per airport page)"
+        }
+      ],
+      "notes": "Listed by the airport as a rental car company in the Multi-Modal Facility. Counter hours were not confirmed on a company page we could read; check the company's O'Hare location page or call.",
+      "sources": [
+        {
+          "label": "O'Hare (ORD) rental cars page",
+          "url": "https://www.flychicago.com/ohare/tofrom/rentalcar/Pages/default.aspx"
+        }
+      ],
+      "lastChecked": "2026-12-05"
+    },
+    {
+      "name": "Hertz — O'Hare Multi-Modal Facility (ORD)",
+      "website": "https://www.hertz.com/",
+      "address": {
+        "street": "10255 W Zemke Blvd",
+        "locality": "Chicago",
+        "region": "IL",
+        "postalCode": "60666"
+      },
+      "phone": "(800) 654-3131",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take the Airport Transit System (ATS) train from the terminals to the Multi-Modal Facility (MMF), where the rental car companies are located (per airport page)"
+        }
+      ],
+      "notes": "Listed by the airport as a rental car company in the Multi-Modal Facility. Counter hours were not confirmed on a company page we could read; check the company's O'Hare location page or call.",
+      "sources": [
+        {
+          "label": "O'Hare (ORD) rental cars page",
+          "url": "https://www.flychicago.com/ohare/tofrom/rentalcar/Pages/default.aspx"
+        }
+      ],
+      "lastChecked": "2026-12-05"
+    },
+    {
+      "name": "National — O'Hare Multi-Modal Facility (ORD)",
+      "website": "https://www.nationalcar.com/",
+      "address": {
+        "street": "10255 W Zemke Blvd",
+        "locality": "Chicago",
+        "region": "IL",
+        "postalCode": "60666"
+      },
+      "phone": "(800) 367-6767",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take the Airport Transit System (ATS) train from the terminals to the Multi-Modal Facility (MMF), where the rental car companies are located (per airport page)"
+        }
+      ],
+      "notes": "Listed by the airport as a rental car company in the Multi-Modal Facility. Counter hours were not confirmed on a company page we could read; check the company's O'Hare location page or call.",
+      "sources": [
+        {
+          "label": "O'Hare (ORD) rental cars page",
+          "url": "https://www.flychicago.com/ohare/tofrom/rentalcar/Pages/default.aspx"
+        }
+      ],
+      "lastChecked": "2026-12-05"
+    },
+    {
+      "name": "Thrifty — O'Hare Multi-Modal Facility (ORD)",
+      "website": "https://www.thrifty.com/",
+      "address": {
+        "street": "10255 W Zemke Blvd",
+        "locality": "Chicago",
+        "region": "IL",
+        "postalCode": "60666"
+      },
+      "phone": "(800) 847-4389",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take the Airport Transit System (ATS) train from the terminals to the Multi-Modal Facility (MMF), where the rental car companies are located (per airport page)"
+        }
+      ],
+      "notes": "Listed by the airport as a rental car company in the Multi-Modal Facility. Counter hours were not confirmed on a company page we could read; check the company's O'Hare location page or call.",
+      "sources": [
+        {
+          "label": "O'Hare (ORD) rental cars page",
+          "url": "https://www.flychicago.com/ohare/tofrom/rentalcar/Pages/default.aspx"
+        }
+      ],
+      "lastChecked": "2026-12-05"
+    }
+  ],
+  "tips": [
+    "Landing late? Avis and Budget publish 24-hour hours for O'Hare on their own pages (checked December 5, 2026). SIXT lists 5:30 a.m.–midnight with 24-hour returns, and Payless lists 6 a.m.–10 p.m.",
+    "At the MMF, Avis, Budget and Payless counters are on floor 1 and the cars are on floor 2, per their location pages. Returning drivers follow Car Rental Return signs to the MMF and Parking Lot F.",
+    "If the MMF companies are sold out, the airport also lists two off-site companies, ACE Rent A Car ((866) 551-8267) and Routes Car Rental ((847) 671-4000), which pick up and drop off at MMF bus bay 1 (per airport page, checked December 5, 2026).",
+    "Allow extra time on the way back: SIXT asks customers to allow at least 20 minutes from return to reach the terminals on the ATS train."
+  ],
+  "faqs": [
+    {
+      "q": "Where are the rental cars at O'Hare?",
+      "a": "In the Multi-Modal Facility (MMF), 10255 W Zemke Blvd, Chicago, IL 60666. Take the Airport Transit System (ATS) train from the terminals (per the O'Hare rental cars page, checked December 5, 2026)."
+    },
+    {
+      "q": "Which rental car companies are at O'Hare?",
+      "a": "The airport lists Alamo, Avis, Budget, Dollar, Enterprise, Fox, Hertz, National, Payless, SIXT and Thrifty in the MMF, plus off-site ACE Rent A Car and Routes Car Rental with pickup at MMF bus bay 1."
+    },
+    {
+      "q": "Is any rental counter at O'Hare open 24 hours?",
+      "a": "Avis and Budget publish 24-hour hours for their O'Hare location (checked December 5, 2026). SIXT lists 5:30 a.m.–midnight and Payless 6 a.m.–10 p.m. Confirm with the location for your arrival time."
+    }
+  ]
+}
