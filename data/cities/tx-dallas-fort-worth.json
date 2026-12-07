@@ -1,0 +1,359 @@
+{
+  "city": "Dallas–Fort Worth",
+  "state": "TX",
+  "stateName": "Texas",
+  "citySlug": "dallas-fort-worth",
+  "lastUpdated": "2026-12-06",
+  "metaDescription": "DFW Airport rental cars: the 12 companies the airport lists, the 24-hour Rental Car Center at 2424 E. 38th Street, how the shuttle works, and published counter hours for Avis, Budget, Payless and SIXT.",
+  "intro": "This page covers Dallas Fort Worth International Airport (DFW). Rental cars are not at the terminals: the 24-hour Rental Car Center is at 2424 E. 38th Street near the airport's south entrance, reached by a Rental Car shuttle bus from the lower level of each terminal. The airport lists 12 authorized companies; Avis, Budget, Payless and SIXT publish their DFW hours on their own pages, and the rest are listed from the airport page only.",
+  "listings": [
+    {
+      "name": "Avis — DFW Rental Car Center",
+      "website": "https://www.avis.com/en/locations/us/tx/dallas/dfw",
+      "address": {
+        "street": "2424 E. 38th Street",
+        "locality": "DFW Airport",
+        "region": "TX",
+        "postalCode": "75261"
+      },
+      "phone": "(800) 633-3469",
+      "hours": "Open 24 hours, Sunday–Saturday (per Avis location page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "After baggage claim, follow Rental Car signs to the pick-up area on the lower level of the terminal and board the Rental Car shuttle bus; buses run 24 hours a day, every 10-15 minutes, about 10 minutes to the Rental Car Center (per airport page)"
+        },
+        {
+          "label": "Returns",
+          "value": "Follow signs to the on-site Rental Car Center near the airport's south entrance, then signs to the Avis lot; a rental car shuttle bus takes you back to the terminals (per Avis page)"
+        }
+      ],
+      "notes": "Phone shown is the number on the airport page; the Avis location page lists 972-574-4130.",
+      "sources": [
+        {
+          "label": "DFW Airport rental cars page",
+          "url": "https://www.dfwairport.com/explore/transportation/rentalcars/"
+        },
+        {
+          "label": "Avis DFW location page",
+          "url": "https://www.avis.com/en/locations/us/tx/dallas/dfw"
+        }
+      ],
+      "lastChecked": "2026-12-06"
+    },
+    {
+      "name": "Budget — DFW Rental Car Center",
+      "website": "https://www.budget.com/en/locations/us/tx/dallas/dfw",
+      "address": {
+        "street": "2424 E. 38th Street",
+        "locality": "DFW Airport",
+        "region": "TX",
+        "postalCode": "75261"
+      },
+      "phone": "(800) 218-7992",
+      "hours": "Open 24 hours, Sunday–Saturday (per Budget location page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "After baggage claim, follow Rental Car signs to the pick-up area on the lower level of the terminal and board the Rental Car shuttle bus; buses run 24 hours a day, every 10-15 minutes, about 10 minutes to the Rental Car Center (per airport page)"
+        },
+        {
+          "label": "Returns",
+          "value": "Budget's page lists after-hours returns as open 24 hours"
+        }
+      ],
+      "notes": "Phone shown is the number on the airport page.",
+      "sources": [
+        {
+          "label": "DFW Airport rental cars page",
+          "url": "https://www.dfwairport.com/explore/transportation/rentalcars/"
+        },
+        {
+          "label": "Budget DFW location page",
+          "url": "https://www.budget.com/en/locations/us/tx/dallas/dfw"
+        }
+      ],
+      "lastChecked": "2026-12-06"
+    },
+    {
+      "name": "Payless — DFW Rental Car Center",
+      "website": "https://www.paylesscar.com/en/locations/us/tx/dallas/dfw",
+      "address": {
+        "street": "2424 E. 38th Street",
+        "locality": "DFW Airport",
+        "region": "TX",
+        "postalCode": "75261"
+      },
+      "phone": "(972) 456-7939",
+      "hours": "Open 24 hours, Sunday–Saturday (per Payless location page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "After baggage claim, follow Rental Car signs to the pick-up area on the lower level of the terminal and board the Rental Car shuttle bus; buses run 24 hours a day, every 10-15 minutes, about 10 minutes to the Rental Car Center (per airport page)"
+        },
+        {
+          "label": "Counter",
+          "value": "Payless tells walk-up renters to proceed to the Avis rental suite in the common rental car facility (per Payless page)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "DFW Airport rental cars page",
+          "url": "https://www.dfwairport.com/explore/transportation/rentalcars/"
+        },
+        {
+          "label": "Payless DFW location page",
+          "url": "https://www.paylesscar.com/en/locations/us/tx/dallas/dfw"
+        }
+      ],
+      "lastChecked": "2026-12-06"
+    },
+    {
+      "name": "SIXT — DFW Rental Car Center",
+      "website": "https://www.sixt.com/car-rental/usa/dallas/dallas-fort-worth-airport/",
+      "address": {
+        "street": "2424 E. 38th Street",
+        "locality": "DFW Airport",
+        "region": "TX",
+        "postalCode": "75261"
+      },
+      "phone": "(888) 749-8227",
+      "hours": "5:30 a.m.–1:30 a.m. (next day), Monday–Sunday and public holidays (per SIXT branch page); 24-hour returns",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "After baggage claim, follow Rental Car signs to the pick-up area on the lower level of the terminal and board the Rental Car shuttle bus; buses run 24 hours a day, every 10-15 minutes, about 10 minutes to the Rental Car Center (per airport page)"
+        },
+        {
+          "label": "Counter",
+          "value": "SIXT says its branch is on your right once inside the Rental Car Center (per SIXT branch page)"
+        },
+        {
+          "label": "Returns",
+          "value": "Enter the garage following Car rental return and SIXT signs and go up the ramp to the SIXT area; return lanes are on the left (per SIXT branch page)"
+        }
+      ],
+      "notes": "Phone shown is the number on the airport page. SIXT's page gives its branch address as Rental Car Center, 2500 S Garage Dr.",
+      "sources": [
+        {
+          "label": "DFW Airport rental cars page",
+          "url": "https://www.dfwairport.com/explore/transportation/rentalcars/"
+        },
+        {
+          "label": "SIXT DFW branch page",
+          "url": "https://www.sixt.com/car-rental/usa/dallas/dallas-fort-worth-airport/"
+        }
+      ],
+      "lastChecked": "2026-12-06"
+    },
+    {
+      "name": "Alamo — DFW Rental Car Center",
+      "website": "https://www.alamo.com/en_US/car-rental/locations/us/dfwt71-dallas-ft-worth-airport.html",
+      "address": {
+        "street": "2424 E. 38th Street",
+        "locality": "DFW Airport",
+        "region": "TX",
+        "postalCode": "75261"
+      },
+      "phone": "(833) 635-0437",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "After baggage claim, follow Rental Car signs to the pick-up area on the lower level of the terminal and board the Rental Car shuttle bus; buses run 24 hours a day, every 10-15 minutes, about 10 minutes to the Rental Car Center (per airport page)"
+        }
+      ],
+      "notes": "Listed by the airport as an authorized rental car company at DFW. Counter hours were not confirmed on a company page we could read; check the company's DFW location page or call.",
+      "sources": [
+        {
+          "label": "DFW Airport rental cars page",
+          "url": "https://www.dfwairport.com/explore/transportation/rentalcars/"
+        }
+      ],
+      "lastChecked": "2026-12-06"
+    },
+    {
+      "name": "Dollar — DFW Rental Car Center",
+      "website": "https://www.dollar.com/loc/ll/us/tx/dallas-dfw-ap/2424-e-38th-street/",
+      "address": {
+        "street": "2424 E. 38th Street",
+        "locality": "DFW Airport",
+        "region": "TX",
+        "postalCode": "75261"
+      },
+      "phone": "(866) 434-2226",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "After baggage claim, follow Rental Car signs to the pick-up area on the lower level of the terminal and board the Rental Car shuttle bus; buses run 24 hours a day, every 10-15 minutes, about 10 minutes to the Rental Car Center (per airport page)"
+        }
+      ],
+      "notes": "Listed by the airport as an authorized rental car company at DFW. Counter hours were not confirmed on a company page we could read; check the company's DFW location page or call.",
+      "sources": [
+        {
+          "label": "DFW Airport rental cars page",
+          "url": "https://www.dfwairport.com/explore/transportation/rentalcars/"
+        }
+      ],
+      "lastChecked": "2026-12-06"
+    },
+    {
+      "name": "Enterprise — DFW Rental Car Center",
+      "website": "https://www.enterprise.com/en/car-rental/locations/us/tx/dallas-ft-worth-international-airport-09y1.html",
+      "address": {
+        "street": "2424 E. 38th Street",
+        "locality": "DFW Airport",
+        "region": "TX",
+        "postalCode": "75261"
+      },
+      "phone": "(833) 635-0439",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "After baggage claim, follow Rental Car signs to the pick-up area on the lower level of the terminal and board the Rental Car shuttle bus; buses run 24 hours a day, every 10-15 minutes, about 10 minutes to the Rental Car Center (per airport page)"
+        }
+      ],
+      "notes": "Listed by the airport as an authorized rental car company at DFW. Counter hours were not confirmed on a company page we could read; check the company's DFW location page or call.",
+      "sources": [
+        {
+          "label": "DFW Airport rental cars page",
+          "url": "https://www.dfwairport.com/explore/transportation/rentalcars/"
+        }
+      ],
+      "lastChecked": "2026-12-06"
+    },
+    {
+      "name": "Fox Rent a Car — DFW Rental Car Center",
+      "website": "https://www.foxrentacar.com/en/locations/united-states/texas/dallas-fort-worth-international-airport.html",
+      "address": {
+        "street": "2424 E. 38th Street",
+        "locality": "DFW Airport",
+        "region": "TX",
+        "postalCode": "75261"
+      },
+      "phone": "(323) 593-7485",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "After baggage claim, follow Rental Car signs to the pick-up area on the lower level of the terminal and board the Rental Car shuttle bus; buses run 24 hours a day, every 10-15 minutes, about 10 minutes to the Rental Car Center (per airport page)"
+        }
+      ],
+      "notes": "Listed by the airport as an authorized rental car company at DFW. Counter hours were not confirmed on a company page we could read; check the company's DFW location page or call.",
+      "sources": [
+        {
+          "label": "DFW Airport rental cars page",
+          "url": "https://www.dfwairport.com/explore/transportation/rentalcars/"
+        }
+      ],
+      "lastChecked": "2026-12-06"
+    },
+    {
+      "name": "Hertz — DFW Rental Car Center",
+      "website": "https://www.hertz.com/p/car-rental/united-states/texas/dallas/dallas-fort-worth-airport",
+      "address": {
+        "street": "2424 E. 38th Street",
+        "locality": "DFW Airport",
+        "region": "TX",
+        "postalCode": "75261"
+      },
+      "phone": "(972) 453-4600",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "After baggage claim, follow Rental Car signs to the pick-up area on the lower level of the terminal and board the Rental Car shuttle bus; buses run 24 hours a day, every 10-15 minutes, about 10 minutes to the Rental Car Center (per airport page)"
+        }
+      ],
+      "notes": "Listed by the airport as an authorized rental car company at DFW. Counter hours were not confirmed on a company page we could read; check the company's DFW location page or call.",
+      "sources": [
+        {
+          "label": "DFW Airport rental cars page",
+          "url": "https://www.dfwairport.com/explore/transportation/rentalcars/"
+        }
+      ],
+      "lastChecked": "2026-12-06"
+    },
+    {
+      "name": "National — DFW Rental Car Center",
+      "website": "https://www.nationalcar.com/en/car-rental/locations/us/tx/dallas-ft-worth-international-airport-09y3.html",
+      "address": {
+        "street": "2424 E. 38th Street",
+        "locality": "DFW Airport",
+        "region": "TX",
+        "postalCode": "75261"
+      },
+      "phone": "(833) 635-0438",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "After baggage claim, follow Rental Car signs to the pick-up area on the lower level of the terminal and board the Rental Car shuttle bus; buses run 24 hours a day, every 10-15 minutes, about 10 minutes to the Rental Car Center (per airport page)"
+        }
+      ],
+      "notes": "Listed by the airport as an authorized rental car company at DFW. Counter hours were not confirmed on a company page we could read; check the company's DFW location page or call.",
+      "sources": [
+        {
+          "label": "DFW Airport rental cars page",
+          "url": "https://www.dfwairport.com/explore/transportation/rentalcars/"
+        }
+      ],
+      "lastChecked": "2026-12-06"
+    },
+    {
+      "name": "Thrifty — DFW Rental Car Center",
+      "website": "https://www.thrifty.com/",
+      "address": {
+        "street": "2424 E. 38th Street",
+        "locality": "DFW Airport",
+        "region": "TX",
+        "postalCode": "75261"
+      },
+      "phone": "(877) 283-0898",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "After baggage claim, follow Rental Car signs to the pick-up area on the lower level of the terminal and board the Rental Car shuttle bus; buses run 24 hours a day, every 10-15 minutes, about 10 minutes to the Rental Car Center (per airport page)"
+        }
+      ],
+      "notes": "Listed by the airport as an authorized rental car company at DFW. Counter hours were not confirmed on a company page we could read; check the company's DFW location page or call.",
+      "sources": [
+        {
+          "label": "DFW Airport rental cars page",
+          "url": "https://www.dfwairport.com/explore/transportation/rentalcars/"
+        }
+      ],
+      "lastChecked": "2026-12-06"
+    },
+    {
+      "name": "ACE Rent A Car — DFW",
+      "website": "https://www.acerentacar.com/",
+      "locationNote": "Listed by DFW as an authorized rental car company; the airport page does not say whether ACE's counter is inside the Rental Car Center, so confirm pickup location when you book.",
+      "phone": "(866) 551-8267",
+      "notes": "Hours and pickup point were not confirmed on an official page we could read; call first.",
+      "sources": [
+        {
+          "label": "DFW Airport rental cars page",
+          "url": "https://www.dfwairport.com/explore/transportation/rentalcars/"
+        }
+      ],
+      "lastChecked": "2026-12-06"
+    }
+  ],
+  "tips": [
+    "Landing late? Avis, Budget and Payless publish 24-hour hours at DFW on their own pages, and SIXT lists 5:30 a.m.–1:30 a.m. with 24-hour returns (checked December 6, 2026).",
+    "The Rental Car shuttle runs 24 hours a day, every 10-15 minutes, and takes about 10 minutes each way, per the airport page.",
+    "The airport warned that construction may affect shuttle travel times between the Rental Car Center and the terminals (checked December 6, 2026), so leave extra time on the way back.",
+    "If the counters are sold out, the airport's rental car page also links Turo, a peer-to-peer car sharing service."
+  ],
+  "faqs": [
+    {
+      "q": "Where are the rental cars at DFW Airport?",
+      "a": "At the Rental Car Center, 2424 E. 38th Street, DFW Airport, TX, near the airport's south entrance. Take the Rental Car shuttle bus from the lower level of your terminal (per the DFW rental cars page, checked December 6, 2026)."
+    },
+    {
+      "q": "Which rental car companies are at DFW?",
+      "a": "The airport lists ACE Rent A Car, Alamo, Avis, Budget, Dollar, Enterprise, Fox Rent a Car, Hertz, National, Payless, Sixt and Thrifty as authorized rental car companies."
+    },
+    {
+      "q": "Is any rental counter at DFW open 24 hours?",
+      "a": "The airport calls the Rental Car Center a 24-hour facility, and Avis, Budget and Payless publish 24-hour hours on their DFW pages (checked December 6, 2026). SIXT lists 5:30 a.m.–1:30 a.m. Confirm with the company for your arrival time."
+    }
+  ]
+}
