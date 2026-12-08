@@ -1,0 +1,342 @@
+{
+  "city": "Houston",
+  "state": "TX",
+  "stateName": "Texas",
+  "citySlug": "houston",
+  "lastUpdated": "2026-12-07",
+  "metaDescription": "Houston IAH rental cars: the 11 companies at the 24-hour Rental Car Center at 17330 Palmetto Pines, where to catch the shuttle at each terminal, and published counter hours for Avis, Budget, Payless and SIXT.",
+  "intro": "This page covers George Bush Intercontinental Airport (IAH). Rental cars are not at the terminals: every company serving the airport operates from the Rental Car Center at 17330 Palmetto Pines, which the airport says is open 24 hours a day, about five minutes away by the blue and white Rental Car Shuttle. Avis, Budget, Payless and SIXT publish their IAH hours on their own pages; the other companies are listed from the airport page only. Houston Hobby (HOU) is not covered here.",
+  "listings": [
+    {
+      "name": "Avis — IAH Rental Car Center",
+      "website": "https://www.avis.com/en/locations/us/tx/houston/iah",
+      "address": {
+        "street": "17330 Palmetto Pines",
+        "locality": "Houston",
+        "region": "TX",
+        "postalCode": "77032"
+      },
+      "phone": "(281) 443-5800",
+      "hours": "Open 24 hours, Sunday–Saturday (per Avis location page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Exit baggage claim at doors marked Rental Car (Terminal A south side Door A-115; Terminal C south side Door C-105 or C-106; Terminal E west side E-101) and board the blue and white Rental Car Shuttle; buses leave every 5 minutes 7:00 am-11:00 pm and every 10 minutes 11:00 pm-7:00 am, about 5 minutes to the Rental Car Center (per airport page)"
+        },
+        {
+          "label": "Returns",
+          "value": "24-hour drop off; the return area is a secured lot open 24 hours and staffed 5am-10pm, and when unstaffed you leave the keys inside the unlocked car (per Avis page)"
+        }
+      ],
+      "notes": "Phone shown is from the Avis location page; the airport page lists 1-800-633-3469.",
+      "sources": [
+        {
+          "label": "IAH Airport rental cars page",
+          "url": "https://www.fly2houston.com/iah/ground-transportation/rental-cars/"
+        },
+        {
+          "label": "Avis IAH location page",
+          "url": "https://www.avis.com/en/locations/us/tx/houston/iah"
+        }
+      ],
+      "lastChecked": "2026-12-07"
+    },
+    {
+      "name": "Budget — IAH Rental Car Center",
+      "website": "https://www.budget.com/en/locations/us/tx/houston/iah",
+      "address": {
+        "street": "17330 Palmetto Pines",
+        "locality": "Houston",
+        "region": "TX",
+        "postalCode": "77032"
+      },
+      "phone": "(800) 218-7992",
+      "hours": "Sun - Sat 7:00 AM - 12:00 AM (per Budget location page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Exit baggage claim at doors marked Rental Car (Terminal A south side Door A-115; Terminal C south side Door C-105 or C-106; Terminal E west side E-101) and board the blue and white Rental Car Shuttle; buses leave every 5 minutes 7:00 am-11:00 pm and every 10 minutes 11:00 pm-7:00 am, about 5 minutes to the Rental Car Center (per airport page)"
+        },
+        {
+          "label": "Returns",
+          "value": "Budget's page says the return area is open 24 hours in a secured lot and staffed 5am-10pm; after-hours returns are checked in the next business day"
+        }
+      ],
+      "notes": "Phone shown is the number on the airport page. Budget's page says its counter is only open during regular business hours, though the shuttle runs 24 hours.",
+      "sources": [
+        {
+          "label": "IAH Airport rental cars page",
+          "url": "https://www.fly2houston.com/iah/ground-transportation/rental-cars/"
+        },
+        {
+          "label": "Budget IAH location page",
+          "url": "https://www.budget.com/en/locations/us/tx/houston/iah"
+        }
+      ],
+      "lastChecked": "2026-12-07"
+    },
+    {
+      "name": "Payless — IAH Rental Car Center",
+      "website": "https://www.paylesscar.com/en/locations/us/tx/houston/iah",
+      "address": {
+        "street": "17330 Palmetto Pines",
+        "locality": "Houston",
+        "region": "TX",
+        "postalCode": "77032"
+      },
+      "phone": "(281) 443-8477",
+      "hours": "Sun - Sat 8:00 AM - 10:00 PM (per Payless location page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Exit baggage claim at doors marked Rental Car (Terminal A south side Door A-115; Terminal C south side Door C-105 or C-106; Terminal E west side E-101) and board the blue and white Rental Car Shuttle; buses leave every 5 minutes 7:00 am-11:00 pm and every 10 minutes 11:00 pm-7:00 am, about 5 minutes to the Rental Car Center (per airport page)"
+        },
+        {
+          "label": "Counter",
+          "value": "Payless says its counter is only open during regular business hours, though the shuttle bus runs 24 hours a day (per Payless page)"
+        }
+      ],
+      "notes": "Phone shown is from the Payless location page; the airport page lists 1-800-729-5377.",
+      "sources": [
+        {
+          "label": "IAH Airport rental cars page",
+          "url": "https://www.fly2houston.com/iah/ground-transportation/rental-cars/"
+        },
+        {
+          "label": "Payless IAH location page",
+          "url": "https://www.paylesscar.com/en/locations/us/tx/houston/iah"
+        }
+      ],
+      "lastChecked": "2026-12-07"
+    },
+    {
+      "name": "SIXT — IAH Rental Car Center",
+      "website": "https://www.sixt.com/car-rental/usa/houston/houston-george-bush-airport/",
+      "address": {
+        "street": "17330 Palmetto Pines",
+        "locality": "Houston",
+        "region": "TX",
+        "postalCode": "77032"
+      },
+      "phone": "(888) 749-8227",
+      "hours": "5:00–00:00 (midnight), Monday–Sunday and public holidays (per SIXT branch page); 24-hour returns",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Exit baggage claim at doors marked Rental Car (Terminal A south side Door A-115; Terminal C south side Door C-105 or C-106; Terminal E west side E-101) and board the blue and white Rental Car Shuttle; buses leave every 5 minutes 7:00 am-11:00 pm and every 10 minutes 11:00 pm-7:00 am, about 5 minutes to the Rental Car Center (per airport page)"
+        },
+        {
+          "label": "Returns",
+          "value": "Drive to 17330 Palmetto Pines and follow the SIXT signs; a SIXT agent at the return area collects your key (per SIXT branch page)"
+        }
+      ],
+      "notes": "Phone shown is the number on the airport page.",
+      "sources": [
+        {
+          "label": "IAH Airport rental cars page",
+          "url": "https://www.fly2houston.com/iah/ground-transportation/rental-cars/"
+        },
+        {
+          "label": "SIXT IAH branch page",
+          "url": "https://www.sixt.com/car-rental/usa/houston/houston-george-bush-airport/"
+        }
+      ],
+      "lastChecked": "2026-12-07"
+    },
+    {
+      "name": "Alamo — IAH Rental Car Center",
+      "website": "https://www.alamo.com/en_US/car-rental/locations/us/iaht71-george-bush-airport.html",
+      "address": {
+        "street": "17330 Palmetto Pines",
+        "locality": "Houston",
+        "region": "TX",
+        "postalCode": "77032"
+      },
+      "phone": "(888) 233-8749",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Exit baggage claim at doors marked Rental Car (Terminal A south side Door A-115; Terminal C south side Door C-105 or C-106; Terminal E west side E-101) and board the blue and white Rental Car Shuttle; buses leave every 5 minutes 7:00 am-11:00 pm and every 10 minutes 11:00 pm-7:00 am, about 5 minutes to the Rental Car Center (per airport page)"
+        }
+      ],
+      "notes": "Listed by the airport as a rental car company serving IAH from the consolidated Rental Car Center. Counter hours were not confirmed on a company page we could read; check the company's IAH location page or call.",
+      "sources": [
+        {
+          "label": "IAH Airport rental cars page",
+          "url": "https://www.fly2houston.com/iah/ground-transportation/rental-cars/"
+        }
+      ],
+      "lastChecked": "2026-12-07"
+    },
+    {
+      "name": "Dollar — IAH Rental Car Center",
+      "website": "https://www.dollar.com/loc/ll/US/TX/Houston/17330-Palmetto-Pines",
+      "address": {
+        "street": "17330 Palmetto Pines",
+        "locality": "Houston",
+        "region": "TX",
+        "postalCode": "77032"
+      },
+      "phone": "(800) 800-4000",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Exit baggage claim at doors marked Rental Car (Terminal A south side Door A-115; Terminal C south side Door C-105 or C-106; Terminal E west side E-101) and board the blue and white Rental Car Shuttle; buses leave every 5 minutes 7:00 am-11:00 pm and every 10 minutes 11:00 pm-7:00 am, about 5 minutes to the Rental Car Center (per airport page)"
+        }
+      ],
+      "notes": "Listed by the airport as a rental car company serving IAH from the consolidated Rental Car Center. Counter hours were not confirmed on a company page we could read; check the company's IAH location page or call.",
+      "sources": [
+        {
+          "label": "IAH Airport rental cars page",
+          "url": "https://www.fly2houston.com/iah/ground-transportation/rental-cars/"
+        }
+      ],
+      "lastChecked": "2026-12-07"
+    },
+    {
+      "name": "Enterprise — IAH Rental Car Center",
+      "website": "https://www.enterprise.com/en/car-rental/locations/us/tx/houston-george-bush-intercontinental-airport-066i.html",
+      "address": {
+        "street": "17330 Palmetto Pines",
+        "locality": "Houston",
+        "region": "TX",
+        "postalCode": "77032"
+      },
+      "phone": "(800) 736-8222",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Exit baggage claim at doors marked Rental Car (Terminal A south side Door A-115; Terminal C south side Door C-105 or C-106; Terminal E west side E-101) and board the blue and white Rental Car Shuttle; buses leave every 5 minutes 7:00 am-11:00 pm and every 10 minutes 11:00 pm-7:00 am, about 5 minutes to the Rental Car Center (per airport page)"
+        }
+      ],
+      "notes": "Listed by the airport as a rental car company serving IAH from the consolidated Rental Car Center. Counter hours were not confirmed on a company page we could read; check the company's IAH location page or call.",
+      "sources": [
+        {
+          "label": "IAH Airport rental cars page",
+          "url": "https://www.fly2houston.com/iah/ground-transportation/rental-cars/"
+        }
+      ],
+      "lastChecked": "2026-12-07"
+    },
+    {
+      "name": "Hertz — IAH Rental Car Center",
+      "website": "https://www.hertz.com/",
+      "address": {
+        "street": "17330 Palmetto Pines",
+        "locality": "Houston",
+        "region": "TX",
+        "postalCode": "77032"
+      },
+      "phone": "(800) 654-3131",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Exit baggage claim at doors marked Rental Car (Terminal A south side Door A-115; Terminal C south side Door C-105 or C-106; Terminal E west side E-101) and board the blue and white Rental Car Shuttle; buses leave every 5 minutes 7:00 am-11:00 pm and every 10 minutes 11:00 pm-7:00 am, about 5 minutes to the Rental Car Center (per airport page)"
+        }
+      ],
+      "notes": "Listed by the airport as a rental car company serving IAH from the consolidated Rental Car Center. Counter hours were not confirmed on a company page we could read; check the company's IAH location page or call.",
+      "sources": [
+        {
+          "label": "IAH Airport rental cars page",
+          "url": "https://www.fly2houston.com/iah/ground-transportation/rental-cars/"
+        }
+      ],
+      "lastChecked": "2026-12-07"
+    },
+    {
+      "name": "National — IAH Rental Car Center",
+      "website": "https://www.nationalcar.com/en/home.html",
+      "address": {
+        "street": "17330 Palmetto Pines",
+        "locality": "Houston",
+        "region": "TX",
+        "postalCode": "77032"
+      },
+      "phone": "(888) 826-6890",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Exit baggage claim at doors marked Rental Car (Terminal A south side Door A-115; Terminal C south side Door C-105 or C-106; Terminal E west side E-101) and board the blue and white Rental Car Shuttle; buses leave every 5 minutes 7:00 am-11:00 pm and every 10 minutes 11:00 pm-7:00 am, about 5 minutes to the Rental Car Center (per airport page)"
+        }
+      ],
+      "notes": "Listed by the airport as a rental car company serving IAH from the consolidated Rental Car Center. Counter hours were not confirmed on a company page we could read; check the company's IAH location page or call.",
+      "sources": [
+        {
+          "label": "IAH Airport rental cars page",
+          "url": "https://www.fly2houston.com/iah/ground-transportation/rental-cars/"
+        }
+      ],
+      "lastChecked": "2026-12-07"
+    },
+    {
+      "name": "Thrifty — IAH Rental Car Center",
+      "website": "https://www.thrifty.com/",
+      "address": {
+        "street": "17330 Palmetto Pines",
+        "locality": "Houston",
+        "region": "TX",
+        "postalCode": "77032"
+      },
+      "phone": "(877) 283-0898",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Exit baggage claim at doors marked Rental Car (Terminal A south side Door A-115; Terminal C south side Door C-105 or C-106; Terminal E west side E-101) and board the blue and white Rental Car Shuttle; buses leave every 5 minutes 7:00 am-11:00 pm and every 10 minutes 11:00 pm-7:00 am, about 5 minutes to the Rental Car Center (per airport page)"
+        }
+      ],
+      "notes": "Listed by the airport as a rental car company serving IAH from the consolidated Rental Car Center. Counter hours were not confirmed on a company page we could read; check the company's IAH location page or call.",
+      "sources": [
+        {
+          "label": "IAH Airport rental cars page",
+          "url": "https://www.fly2houston.com/iah/ground-transportation/rental-cars/"
+        }
+      ],
+      "lastChecked": "2026-12-07"
+    },
+    {
+      "name": "Zipcar — IAH Rental Car Center",
+      "website": "https://www.zipcar.com/",
+      "address": {
+        "street": "17330 Palmetto Pines",
+        "locality": "Houston",
+        "region": "TX",
+        "postalCode": "77032"
+      },
+      "phone": "(866) 494-7227",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Exit baggage claim at doors marked Rental Car (Terminal A south side Door A-115; Terminal C south side Door C-105 or C-106; Terminal E west side E-101) and board the blue and white Rental Car Shuttle; buses leave every 5 minutes 7:00 am-11:00 pm and every 10 minutes 11:00 pm-7:00 am, about 5 minutes to the Rental Car Center (per airport page)"
+        }
+      ],
+      "notes": "Listed by the airport as a rental car company serving IAH from the consolidated Rental Car Center. Counter hours were not confirmed on a company page we could read; check the company's IAH location page or call.",
+      "sources": [
+        {
+          "label": "IAH Airport rental cars page",
+          "url": "https://www.fly2houston.com/iah/ground-transportation/rental-cars/"
+        }
+      ],
+      "lastChecked": "2026-12-07"
+    }
+  ],
+  "tips": [
+    "Landing late? Avis publishes 24-hour hours at IAH; Budget lists 7:00 AM-12:00 AM, SIXT 5:00-midnight with 24-hour returns, and Payless 8:00 AM-10:00 PM (checked December 7, 2026).",
+    "Shuttles leave the terminals every 5 minutes from 7:00 am to 11:00 pm and every 10 minutes overnight, per the airport page.",
+    "International arrivals at Terminal D clear customs into the Terminal E arrivals hall; catch the shuttle at Terminal E, west side, E-101.",
+    "Heading back, separate buses serve different terminals, so check the terminal sign on the front of the bus (per the airport page)."
+  ],
+  "faqs": [
+    {
+      "q": "Where are the rental cars at Houston IAH?",
+      "a": "At the Rental Car Center, 17330 Palmetto Pines, Houston, TX 77032. Take the Rental Car Shuttle from outside baggage claim at Terminal A, C or E (per the IAH rental cars page, checked December 7, 2026)."
+    },
+    {
+      "q": "Which rental car companies are at IAH?",
+      "a": "The airport lists Alamo, Avis, Budget, Dollar, Enterprise, Hertz, National, Payless, Thrifty, Zipcar and Sixt."
+    },
+    {
+      "q": "Is any rental counter at IAH open 24 hours?",
+      "a": "The airport says the Rental Car Center is open 24 hours, and Avis publishes 24-hour hours on its IAH page (checked December 7, 2026). Budget lists 7:00 AM-12:00 AM and SIXT 5:00-midnight. Confirm with the company for your arrival time."
+    }
+  ]
+}
