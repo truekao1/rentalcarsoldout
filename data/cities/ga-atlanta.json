@@ -1,0 +1,474 @@
+{
+  "city": "Atlanta",
+  "state": "GA",
+  "stateName": "Georgia",
+  "citySlug": "atlanta",
+  "lastUpdated": "2026-12-08",
+  "metaDescription": "Atlanta ATL rental cars: the 12 companies at the 24-hour Rental Car Center at 2200 Rental Car Center Parkway, how to ride the SkyTrain there, and published counter hours for Avis, Budget, Payless and SIXT.",
+  "intro": "This page covers Hartsfield-Jackson Atlanta International Airport (ATL). Rental cars are not at the terminals: all 12 rental brands work from the Rental Car Center at 2200 Rental Car Center Parkway in College Park, which the airport says is open 24 hours a day, seven days a week, a few minutes from the Domestic Terminal on the 24-hour ATL SkyTrain. Avis, Budget and Payless publish 24-hour counter hours on their own pages and SIXT lists 6:00 AM to 1:00 AM; the other companies are listed from airport sources only.",
+  "listings": [
+    {
+      "name": "ACE — ATL Rental Car Center",
+      "website": "https://www.acerentacar.com/Locations/Atlanta-Airport-ATL.aspx",
+      "address": {
+        "street": "2200 Rental Car Center Parkway",
+        "locality": "College Park",
+        "region": "GA",
+        "postalCode": "30337"
+      },
+      "phone": "(877) 822-3872",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "From the Domestic Terminal, walk out the west end under the covered walkway, take the escalator up and ride the ATL SkyTrain to the Rental Car Center; the SkyTrain runs 24 hours a day. From the International Terminal, the International Terminal Shuttle runs to the Rental Car Center about every 15 minutes (per airport pages)"
+        }
+      ],
+      "notes": "Listed in the airport's FY2026 Rental Car Center revenue report as operating at the ATL Rental Car Center. Counter hours were not confirmed on a company page we could read; check the company's ATL location page or call.",
+      "sources": [
+        {
+          "label": "ATL ground transportation page (Rental Car Center, SkyTrain)",
+          "url": "https://www.atl.com/ground-transportation/"
+        },
+        {
+          "label": "ATL directions to the Rental Car Center",
+          "url": "https://www.atl.com/directions-to-the-rcc/"
+        },
+        {
+          "label": "ATL FY2026 Rental Car Center revenue report (companies operating at the RCC)",
+          "url": "https://www.atl.com/wp-content/uploads/2026/09/RCC-Rental-Car-Market-Share-and-Revenues-FY2026.pdf"
+        }
+      ],
+      "lastChecked": "2026-12-08"
+    },
+    {
+      "name": "Alamo — ATL Rental Car Center",
+      "website": "https://www.alamo.com/en/car-rental-locations/us/ga/atlanta-hartsfield-jackson-intl-airport-030a.html",
+      "address": {
+        "street": "2200 Rental Car Center Pkwy, Ste 2255",
+        "locality": "College Park",
+        "region": "GA",
+        "postalCode": "30337"
+      },
+      "phone": "(833) 315-5893",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "From the Domestic Terminal, walk out the west end under the covered walkway, take the escalator up and ride the ATL SkyTrain to the Rental Car Center; the SkyTrain runs 24 hours a day. From the International Terminal, the International Terminal Shuttle runs to the Rental Car Center about every 15 minutes (per airport pages)"
+        },
+        {
+          "label": "Returns",
+          "value": "Alamo says this location accepts returns 24 hours a day; after hours, park where directed and drop the keys in the dropbox (per Alamo page)"
+        },
+        {
+          "label": "Check-in",
+          "value": "Self-service kiosk and Skip the Counter (with Accelerated Check-in online) listed on the Alamo page"
+        }
+      ],
+      "notes": "Alamo's page did not show counter hours when we checked on December 8, 2026; call before a late arrival. The airport's revenue report lists Alamo and National together under Vanguard.",
+      "sources": [
+        {
+          "label": "ATL ground transportation page (Rental Car Center, SkyTrain)",
+          "url": "https://www.atl.com/ground-transportation/"
+        },
+        {
+          "label": "ATL directions to the Rental Car Center",
+          "url": "https://www.atl.com/directions-to-the-rcc/"
+        },
+        {
+          "label": "ATL FY2026 Rental Car Center revenue report (companies operating at the RCC)",
+          "url": "https://www.atl.com/wp-content/uploads/2026/09/RCC-Rental-Car-Market-Share-and-Revenues-FY2026.pdf"
+        },
+        {
+          "label": "Alamo ATL location page",
+          "url": "https://www.alamo.com/en/car-rental-locations/us/ga/atlanta-hartsfield-jackson-intl-airport-030a.html"
+        }
+      ],
+      "lastChecked": "2026-12-08"
+    },
+    {
+      "name": "Avis — ATL Rental Car Center",
+      "website": "https://www.avis.com/en/locations/nam/us/ga/college-park/atl",
+      "address": {
+        "street": "2200 Rental Car Center Parkway",
+        "locality": "College Park",
+        "region": "GA",
+        "postalCode": "30337"
+      },
+      "phone": "(404) 763-6333",
+      "hours": "Open 24 hours, Sunday–Saturday (per Avis location page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "From the Domestic Terminal, walk out the west end under the covered walkway, take the escalator up and ride the ATL SkyTrain to the Rental Car Center; the SkyTrain runs 24 hours a day. From the International Terminal, the International Terminal Shuttle runs to the Rental Car Center about every 15 minutes (per airport pages)"
+        },
+        {
+          "label": "Returns",
+          "value": "24-hour drop off; Avis says its counter is open 24 hours daily. Allow an extra 30 minutes when returning because of construction on the Return Bridge (per Avis page)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "ATL ground transportation page (Rental Car Center, SkyTrain)",
+          "url": "https://www.atl.com/ground-transportation/"
+        },
+        {
+          "label": "ATL directions to the Rental Car Center",
+          "url": "https://www.atl.com/directions-to-the-rcc/"
+        },
+        {
+          "label": "ATL FY2026 Rental Car Center revenue report (companies operating at the RCC)",
+          "url": "https://www.atl.com/wp-content/uploads/2026/09/RCC-Rental-Car-Market-Share-and-Revenues-FY2026.pdf"
+        },
+        {
+          "label": "Avis ATL location page",
+          "url": "https://www.avis.com/en/locations/nam/us/ga/college-park/atl"
+        }
+      ],
+      "lastChecked": "2026-12-08"
+    },
+    {
+      "name": "Budget — ATL Rental Car Center",
+      "website": "https://www.budget.com/en/locations/us/ga/college-park/atl",
+      "address": {
+        "street": "2300 Rental Car Center Pkwy",
+        "locality": "College Park",
+        "region": "GA",
+        "postalCode": "30337"
+      },
+      "phone": "(404) 530-3000",
+      "hours": "Sun - Sat open 24 hrs (per Budget location page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "From the Domestic Terminal, walk out the west end under the covered walkway, take the escalator up and ride the ATL SkyTrain to the Rental Car Center; the SkyTrain runs 24 hours a day. From the International Terminal, the International Terminal Shuttle runs to the Rental Car Center about every 15 minutes (per airport pages)"
+        },
+        {
+          "label": "Pickup",
+          "value": "Ride the SkyTrain to the 2nd stop, the Rental Car Center. Fastbreak members go to the Fastbreak booth in the Budget parking deck; others check in at the Budget counter (per Budget page)"
+        },
+        {
+          "label": "Returns",
+          "value": "Budget says the office is open 24 hours daily; allow an extra 30 minutes because of construction on the Return Bridge (per Budget page)"
+        }
+      ],
+      "notes": "Budget's page lists the street address as 2300 Rental Car Center Pkwy; the airport lists the center at 2200 Rental Car Center Parkway.",
+      "sources": [
+        {
+          "label": "ATL ground transportation page (Rental Car Center, SkyTrain)",
+          "url": "https://www.atl.com/ground-transportation/"
+        },
+        {
+          "label": "ATL directions to the Rental Car Center",
+          "url": "https://www.atl.com/directions-to-the-rcc/"
+        },
+        {
+          "label": "ATL FY2026 Rental Car Center revenue report (companies operating at the RCC)",
+          "url": "https://www.atl.com/wp-content/uploads/2026/09/RCC-Rental-Car-Market-Share-and-Revenues-FY2026.pdf"
+        },
+        {
+          "label": "Budget ATL location page",
+          "url": "https://www.budget.com/en/locations/us/ga/college-park/atl"
+        }
+      ],
+      "lastChecked": "2026-12-08"
+    },
+    {
+      "name": "Dollar — ATL Rental Car Center",
+      "website": "https://www.dollar.com/",
+      "address": {
+        "street": "2200 Rental Car Center Parkway",
+        "locality": "College Park",
+        "region": "GA",
+        "postalCode": "30337"
+      },
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "From the Domestic Terminal, walk out the west end under the covered walkway, take the escalator up and ride the ATL SkyTrain to the Rental Car Center; the SkyTrain runs 24 hours a day. From the International Terminal, the International Terminal Shuttle runs to the Rental Car Center about every 15 minutes (per airport pages)"
+        }
+      ],
+      "notes": "Listed in the airport's FY2026 Rental Car Center revenue report as operating at the ATL Rental Car Center. Counter hours were not confirmed on a company page we could read; check the company's ATL location page or call.",
+      "sources": [
+        {
+          "label": "ATL ground transportation page (Rental Car Center, SkyTrain)",
+          "url": "https://www.atl.com/ground-transportation/"
+        },
+        {
+          "label": "ATL directions to the Rental Car Center",
+          "url": "https://www.atl.com/directions-to-the-rcc/"
+        },
+        {
+          "label": "ATL FY2026 Rental Car Center revenue report (companies operating at the RCC)",
+          "url": "https://www.atl.com/wp-content/uploads/2026/09/RCC-Rental-Car-Market-Share-and-Revenues-FY2026.pdf"
+        }
+      ],
+      "lastChecked": "2026-12-08"
+    },
+    {
+      "name": "Enterprise — ATL Rental Car Center",
+      "website": "https://www.enterprise.com/en/car-rental-locations/us/ga/atlanta-hartsfield-jackson-intl-airport-030h.html",
+      "address": {
+        "street": "2200 Rental Car Center Parkway",
+        "locality": "College Park",
+        "region": "GA",
+        "postalCode": "30337"
+      },
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "From the Domestic Terminal, walk out the west end under the covered walkway, take the escalator up and ride the ATL SkyTrain to the Rental Car Center; the SkyTrain runs 24 hours a day. From the International Terminal, the International Terminal Shuttle runs to the Rental Car Center about every 15 minutes (per airport pages)"
+        }
+      ],
+      "notes": "Listed in the airport's FY2026 Rental Car Center revenue report as operating at the ATL Rental Car Center. Counter hours were not confirmed on a company page we could read; check the company's ATL location page or call.",
+      "sources": [
+        {
+          "label": "ATL ground transportation page (Rental Car Center, SkyTrain)",
+          "url": "https://www.atl.com/ground-transportation/"
+        },
+        {
+          "label": "ATL directions to the Rental Car Center",
+          "url": "https://www.atl.com/directions-to-the-rcc/"
+        },
+        {
+          "label": "ATL FY2026 Rental Car Center revenue report (companies operating at the RCC)",
+          "url": "https://www.atl.com/wp-content/uploads/2026/09/RCC-Rental-Car-Market-Share-and-Revenues-FY2026.pdf"
+        }
+      ],
+      "lastChecked": "2026-12-08"
+    },
+    {
+      "name": "Fox — ATL Rental Car Center",
+      "website": "https://www.foxrentacar.com/",
+      "address": {
+        "street": "2200 Rental Car Center Parkway",
+        "locality": "College Park",
+        "region": "GA",
+        "postalCode": "30337"
+      },
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "From the Domestic Terminal, walk out the west end under the covered walkway, take the escalator up and ride the ATL SkyTrain to the Rental Car Center; the SkyTrain runs 24 hours a day. From the International Terminal, the International Terminal Shuttle runs to the Rental Car Center about every 15 minutes (per airport pages)"
+        }
+      ],
+      "notes": "Listed in the airport's FY2026 Rental Car Center revenue report as operating at the ATL Rental Car Center. Counter hours were not confirmed on a company page we could read; check the company's ATL location page or call.",
+      "sources": [
+        {
+          "label": "ATL ground transportation page (Rental Car Center, SkyTrain)",
+          "url": "https://www.atl.com/ground-transportation/"
+        },
+        {
+          "label": "ATL directions to the Rental Car Center",
+          "url": "https://www.atl.com/directions-to-the-rcc/"
+        },
+        {
+          "label": "ATL FY2026 Rental Car Center revenue report (companies operating at the RCC)",
+          "url": "https://www.atl.com/wp-content/uploads/2026/09/RCC-Rental-Car-Market-Share-and-Revenues-FY2026.pdf"
+        }
+      ],
+      "lastChecked": "2026-12-08"
+    },
+    {
+      "name": "Hertz — ATL Rental Car Center",
+      "website": "https://www.hertz.com/us/en/location/unitedstates/georgia/atlanta/atlt11",
+      "address": {
+        "street": "2200 Rental Car Center Parkway",
+        "locality": "College Park",
+        "region": "GA",
+        "postalCode": "30337"
+      },
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "From the Domestic Terminal, walk out the west end under the covered walkway, take the escalator up and ride the ATL SkyTrain to the Rental Car Center; the SkyTrain runs 24 hours a day. From the International Terminal, the International Terminal Shuttle runs to the Rental Car Center about every 15 minutes (per airport pages)"
+        }
+      ],
+      "notes": "Listed in the airport's FY2026 Rental Car Center revenue report as operating at the ATL Rental Car Center. Counter hours were not confirmed on a company page we could read; check the company's ATL location page or call.",
+      "sources": [
+        {
+          "label": "ATL ground transportation page (Rental Car Center, SkyTrain)",
+          "url": "https://www.atl.com/ground-transportation/"
+        },
+        {
+          "label": "ATL directions to the Rental Car Center",
+          "url": "https://www.atl.com/directions-to-the-rcc/"
+        },
+        {
+          "label": "ATL FY2026 Rental Car Center revenue report (companies operating at the RCC)",
+          "url": "https://www.atl.com/wp-content/uploads/2026/09/RCC-Rental-Car-Market-Share-and-Revenues-FY2026.pdf"
+        }
+      ],
+      "lastChecked": "2026-12-08"
+    },
+    {
+      "name": "National — ATL Rental Car Center",
+      "website": "https://www.nationalcar.com/",
+      "address": {
+        "street": "2200 Rental Car Center Parkway",
+        "locality": "College Park",
+        "region": "GA",
+        "postalCode": "30337"
+      },
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "From the Domestic Terminal, walk out the west end under the covered walkway, take the escalator up and ride the ATL SkyTrain to the Rental Car Center; the SkyTrain runs 24 hours a day. From the International Terminal, the International Terminal Shuttle runs to the Rental Car Center about every 15 minutes (per airport pages)"
+        }
+      ],
+      "notes": "Listed in the airport's FY2026 Rental Car Center revenue report as operating at the ATL Rental Car Center. Counter hours were not confirmed on a company page we could read; check the company's ATL location page or call. The airport's revenue report lists Alamo and National together under Vanguard.",
+      "sources": [
+        {
+          "label": "ATL ground transportation page (Rental Car Center, SkyTrain)",
+          "url": "https://www.atl.com/ground-transportation/"
+        },
+        {
+          "label": "ATL directions to the Rental Car Center",
+          "url": "https://www.atl.com/directions-to-the-rcc/"
+        },
+        {
+          "label": "ATL FY2026 Rental Car Center revenue report (companies operating at the RCC)",
+          "url": "https://www.atl.com/wp-content/uploads/2026/09/RCC-Rental-Car-Market-Share-and-Revenues-FY2026.pdf"
+        }
+      ],
+      "lastChecked": "2026-12-08"
+    },
+    {
+      "name": "Payless — ATL Rental Car Center",
+      "website": "https://www.paylesscar.com/en/locations/us/ga/atlanta/atl",
+      "address": {
+        "street": "2200 Rental Car Center Parkway",
+        "locality": "College Park",
+        "region": "GA",
+        "postalCode": "30337"
+      },
+      "phone": "(404) 768-2401",
+      "hours": "Sun - Sat open 24 hrs (per Payless location page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "From the Domestic Terminal, walk out the west end under the covered walkway, take the escalator up and ride the ATL SkyTrain to the Rental Car Center; the SkyTrain runs 24 hours a day. From the International Terminal, the International Terminal Shuttle runs to the Rental Car Center about every 15 minutes (per airport pages)"
+        },
+        {
+          "label": "Counter",
+          "value": "Second-floor Customer Service area of the Rental Car Center; take the escalator down after leaving the SkyTrain (per Payless page)"
+        },
+        {
+          "label": "Young renters",
+          "value": "Payless says renters must be at least 21 in Georgia; renters 21 through 24 are limited to certain car groups and pay a $25 per day surcharge, as listed on 2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "label": "ATL ground transportation page (Rental Car Center, SkyTrain)",
+          "url": "https://www.atl.com/ground-transportation/"
+        },
+        {
+          "label": "ATL directions to the Rental Car Center",
+          "url": "https://www.atl.com/directions-to-the-rcc/"
+        },
+        {
+          "label": "ATL FY2026 Rental Car Center revenue report (companies operating at the RCC)",
+          "url": "https://www.atl.com/wp-content/uploads/2026/09/RCC-Rental-Car-Market-Share-and-Revenues-FY2026.pdf"
+        },
+        {
+          "label": "Payless ATL location page",
+          "url": "https://www.paylesscar.com/en/locations/us/ga/atlanta/atl"
+        }
+      ],
+      "lastChecked": "2026-12-08"
+    },
+    {
+      "name": "SIXT — ATL Rental Car Center",
+      "website": "https://www.sixt.com/car-rental/usa/atlanta/atlanta-hartsfield-airport/",
+      "address": {
+        "street": "2200 Rental Car Center Parkway",
+        "locality": "College Park",
+        "region": "GA",
+        "postalCode": "30337"
+      },
+      "phone": "(888) 749-8227",
+      "hours": "6:00–01:00 (past midnight), Monday–Sunday and public holidays (per SIXT branch page); 24-hour returns",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "From the Domestic Terminal, walk out the west end under the covered walkway, take the escalator up and ride the ATL SkyTrain to the Rental Car Center; the SkyTrain runs 24 hours a day. From the International Terminal, the International Terminal Shuttle runs to the Rental Car Center about every 15 minutes (per airport pages)"
+        },
+        {
+          "label": "Returns",
+          "value": "Follow \"Rental car return\" signs, take the loop road around the Rental Car Center to the SIXT sign; a SIXT agent takes your key. After hours, use the secure key drop box (per SIXT branch page)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "ATL ground transportation page (Rental Car Center, SkyTrain)",
+          "url": "https://www.atl.com/ground-transportation/"
+        },
+        {
+          "label": "ATL directions to the Rental Car Center",
+          "url": "https://www.atl.com/directions-to-the-rcc/"
+        },
+        {
+          "label": "ATL FY2026 Rental Car Center revenue report (companies operating at the RCC)",
+          "url": "https://www.atl.com/wp-content/uploads/2026/09/RCC-Rental-Car-Market-Share-and-Revenues-FY2026.pdf"
+        },
+        {
+          "label": "SIXT ATL branch page",
+          "url": "https://www.sixt.com/car-rental/usa/atlanta/atlanta-hartsfield-airport/"
+        }
+      ],
+      "lastChecked": "2026-12-08"
+    },
+    {
+      "name": "Thrifty — ATL Rental Car Center",
+      "website": "https://www.thrifty.com/",
+      "address": {
+        "street": "2200 Rental Car Center Parkway",
+        "locality": "College Park",
+        "region": "GA",
+        "postalCode": "30337"
+      },
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "From the Domestic Terminal, walk out the west end under the covered walkway, take the escalator up and ride the ATL SkyTrain to the Rental Car Center; the SkyTrain runs 24 hours a day. From the International Terminal, the International Terminal Shuttle runs to the Rental Car Center about every 15 minutes (per airport pages)"
+        }
+      ],
+      "notes": "Listed in the airport's FY2026 Rental Car Center revenue report as operating at the ATL Rental Car Center. Counter hours were not confirmed on a company page we could read; check the company's ATL location page or call.",
+      "sources": [
+        {
+          "label": "ATL ground transportation page (Rental Car Center, SkyTrain)",
+          "url": "https://www.atl.com/ground-transportation/"
+        },
+        {
+          "label": "ATL directions to the Rental Car Center",
+          "url": "https://www.atl.com/directions-to-the-rcc/"
+        },
+        {
+          "label": "ATL FY2026 Rental Car Center revenue report (companies operating at the RCC)",
+          "url": "https://www.atl.com/wp-content/uploads/2026/09/RCC-Rental-Car-Market-Share-and-Revenues-FY2026.pdf"
+        }
+      ],
+      "lastChecked": "2026-12-08"
+    }
+  ],
+  "tips": [
+    "Landing late? Avis, Budget and Payless each list 24-hour counter hours at ATL, and SIXT lists 6:00 AM-1:00 AM with 24-hour returns (checked December 8, 2026).",
+    "Arriving at the International Terminal (Concourses E and F)? Take the International Terminal Shuttle to the Rental Car Center; it runs about every 15 minutes (per the airport page).",
+    "Avis, Budget and Payless all say to allow an extra 30 minutes when returning because of construction on the Rental Car Center Return Bridge (checked December 8, 2026).",
+    "After returning the car, go up to level 2 of the Rental Car Center for the SkyTrain back to the Domestic Terminal; for international flights take the ATL shuttle bus (per the SIXT page)."
+  ],
+  "faqs": [
+    {
+      "q": "Where are the rental cars at Atlanta airport?",
+      "a": "At the Rental Car Center, 2200 Rental Car Center Parkway, College Park, GA 30337. Walk out the west end of the Domestic Terminal and ride the ATL SkyTrain there (per the airport's pages, checked December 8, 2026)."
+    },
+    {
+      "q": "Which rental car companies are at ATL?",
+      "a": "The airport says the Rental Car Center houses 12 rental car brands. Its FY2026 revenue report lists ACE, Avis, Budget, Dollar, Enterprise, Fox, Hertz, Payless, SIXT, Thrifty and Vanguard (Alamo and National)."
+    },
+    {
+      "q": "Is any rental counter at ATL open 24 hours?",
+      "a": "Yes. Avis, Budget and Payless each list 24-hour hours on their ATL pages, and the airport says the Rental Car Center and SkyTrain operate 24 hours (checked December 8, 2026). Confirm with the company for your arrival time."
+    }
+  ]
+}
