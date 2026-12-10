@@ -1,0 +1,413 @@
+{
+  "city": "Miami",
+  "state": "FL",
+  "stateName": "Florida",
+  "citySlug": "miami",
+  "lastUpdated": "2026-12-09",
+  "metaDescription": "Miami MIA rental cars: the 13 companies at the MIA Rental Car Center (3900 NW 25th Street), how to ride the MIA Mover there, and published counter hours for Avis, Budget, Payless, SIXT and Royal.",
+  "intro": "This page covers Miami International Airport (MIA). Rental counters are not in the terminal: the airport lists 13 companies at the MIA Rental Car Center, 3900 NW 25th Street, reached by the MIA Mover from the terminal's 3rd level. The airport says the center is open 24 hours but some operators close between 11 p.m. and 5 a.m. Avis, Budget, Payless and SIXT publish 24-hour hours on their own pages, Royal lists 5:00 am to 1:00 am, and the other companies are listed from the airport page only.",
+  "listings": [
+    {
+      "name": "ACE — MIA Rental Car Center",
+      "website": "https://www.acerentacar.com/",
+      "address": {
+        "street": "3900 NW 25th Street",
+        "locality": "Miami",
+        "region": "FL",
+        "postalCode": "33142"
+      },
+      "phone": "786-656-4200",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take the MIA Mover from the 3rd level of the terminal, between the Dolphin and Flamingo garages (use the 3rd-level Skyride moving walks), to the Rental Car Center (per the airport page)"
+        }
+      ],
+      "notes": "Listed on the airport's rental cars page as located at the MIA Rental Car Center (phone from that page). Counter hours were not confirmed on a company page we could read; the airport says some operators close between 11 p.m. and 5 a.m., so call before a late arrival.",
+      "sources": [
+        {
+          "label": "MIA rental cars page (companies at the Rental Car Center, MIA Mover)",
+          "url": "https://www.miami-airport.com/car-rentals.asp"
+        }
+      ],
+      "lastChecked": "2026-12-09"
+    },
+    {
+      "name": "Alamo — MIA Rental Car Center",
+      "website": "https://www.alamo.com/",
+      "address": {
+        "street": "3900 NW 25th Street",
+        "locality": "Miami",
+        "region": "FL",
+        "postalCode": "33142"
+      },
+      "phone": "305-633-6076",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take the MIA Mover from the 3rd level of the terminal, between the Dolphin and Flamingo garages (use the 3rd-level Skyride moving walks), to the Rental Car Center (per the airport page)"
+        }
+      ],
+      "notes": "Listed on the airport's rental cars page as located at the MIA Rental Car Center (phone from that page). Counter hours were not confirmed on a company page we could read; the airport says some operators close between 11 p.m. and 5 a.m., so call before a late arrival.",
+      "sources": [
+        {
+          "label": "MIA rental cars page (companies at the Rental Car Center, MIA Mover)",
+          "url": "https://www.miami-airport.com/car-rentals.asp"
+        }
+      ],
+      "lastChecked": "2026-12-09"
+    },
+    {
+      "name": "Avis — MIA Rental Car Center",
+      "website": "https://www.avis.com/en/locations/nam/us/fl/miami/mia",
+      "address": {
+        "street": "3900 NW 25th St - Ste 402",
+        "locality": "Miami",
+        "region": "FL",
+        "postalCode": "33142"
+      },
+      "phone": "305-876-1800",
+      "hours": "Sun–Sat open 24 hrs (per Avis location page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take the MIA Mover from the 3rd level of the terminal, between the Dolphin and Flamingo garages (use the 3rd-level Skyride moving walks), to the Rental Car Center (per the airport page)"
+        },
+        {
+          "label": "Counter",
+          "value": "Level 4 of the Rental Car Center; the MIA Mover ride is about 4 minutes (per Avis page)"
+        },
+        {
+          "label": "Returns",
+          "value": "24-hour drop off. After hours, go to Level 2 Car Returns, record mileage and fuel, leave the keys in the unlocked car, and go up to Level 4 for a receipt (per Avis page)"
+        },
+        {
+          "label": "Young renters",
+          "value": "Avis says renters must be at least 21, with a $27 daily surcharge for renters under 25, as listed on Dec 9, 2026"
+        }
+      ],
+      "notes": "Avis's page lists Suite 402 in the Rental Car Center.",
+      "sources": [
+        {
+          "label": "MIA rental cars page (companies at the Rental Car Center, MIA Mover)",
+          "url": "https://www.miami-airport.com/car-rentals.asp"
+        },
+        {
+          "label": "Avis MIA location page",
+          "url": "https://www.avis.com/en/locations/nam/us/fl/miami/mia"
+        }
+      ],
+      "lastChecked": "2026-12-09"
+    },
+    {
+      "name": "Budget — MIA Rental Car Center",
+      "website": "https://www.budget.com/en/locations/us/fl/miami/mia",
+      "address": {
+        "street": "3900 NW 25th St - Ste 403",
+        "locality": "Miami",
+        "region": "FL",
+        "postalCode": "33142"
+      },
+      "phone": "305-876-1820",
+      "hours": "Sun - Sat open 24 hrs (per Budget location page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take the MIA Mover from the 3rd level of the terminal, between the Dolphin and Flamingo garages (use the 3rd-level Skyride moving walks), to the Rental Car Center (per the airport page)"
+        },
+        {
+          "label": "Returns",
+          "value": "Open 24 hours. Go to Level 2 Car Return, record mileage and fuel, leave the keys in the unlocked car, then go up to Level 4 to close the contract (per Budget page)"
+        }
+      ],
+      "notes": "Budget's page lists Suite 403 and a key drop.",
+      "sources": [
+        {
+          "label": "MIA rental cars page (companies at the Rental Car Center, MIA Mover)",
+          "url": "https://www.miami-airport.com/car-rentals.asp"
+        },
+        {
+          "label": "Budget MIA location page",
+          "url": "https://www.budget.com/en/locations/us/fl/miami/mia"
+        }
+      ],
+      "lastChecked": "2026-12-09"
+    },
+    {
+      "name": "Carnival Rent A Car — MIA Rental Car Center",
+      "website": "https://reservations.carnivalrentacar.com/",
+      "address": {
+        "street": "3900 NW 25th Street",
+        "locality": "Miami",
+        "region": "FL",
+        "postalCode": "33142"
+      },
+      "phone": "305-871-3030",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take the MIA Mover from the 3rd level of the terminal, between the Dolphin and Flamingo garages (use the 3rd-level Skyride moving walks), to the Rental Car Center (per the airport page)"
+        }
+      ],
+      "notes": "Listed on the airport's rental cars page as located at the MIA Rental Car Center (phone from that page). Counter hours were not confirmed on a company page we could read; the airport says some operators close between 11 p.m. and 5 a.m., so call before a late arrival.",
+      "sources": [
+        {
+          "label": "MIA rental cars page (companies at the Rental Car Center, MIA Mover)",
+          "url": "https://www.miami-airport.com/car-rentals.asp"
+        }
+      ],
+      "lastChecked": "2026-12-09"
+    },
+    {
+      "name": "Dollar — MIA Rental Car Center",
+      "website": "https://www.dollar.com/",
+      "address": {
+        "street": "3900 NW 25th Street",
+        "locality": "Miami",
+        "region": "FL",
+        "postalCode": "33142"
+      },
+      "phone": "1-866-434-2226",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take the MIA Mover from the 3rd level of the terminal, between the Dolphin and Flamingo garages (use the 3rd-level Skyride moving walks), to the Rental Car Center (per the airport page)"
+        }
+      ],
+      "notes": "Listed on the airport's rental cars page as located at the MIA Rental Car Center (phone from that page). Counter hours were not confirmed on a company page we could read; the airport says some operators close between 11 p.m. and 5 a.m., so call before a late arrival.",
+      "sources": [
+        {
+          "label": "MIA rental cars page (companies at the Rental Car Center, MIA Mover)",
+          "url": "https://www.miami-airport.com/car-rentals.asp"
+        }
+      ],
+      "lastChecked": "2026-12-09"
+    },
+    {
+      "name": "Enterprise — MIA Rental Car Center",
+      "website": "https://www.enterprise.com/",
+      "address": {
+        "street": "3900 NW 25th Street",
+        "locality": "Miami",
+        "region": "FL",
+        "postalCode": "33142"
+      },
+      "phone": "305-633-0377",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take the MIA Mover from the 3rd level of the terminal, between the Dolphin and Flamingo garages (use the 3rd-level Skyride moving walks), to the Rental Car Center (per the airport page)"
+        }
+      ],
+      "notes": "Listed on the airport's rental cars page as located at the MIA Rental Car Center (phone from that page). Counter hours were not confirmed on a company page we could read; the airport says some operators close between 11 p.m. and 5 a.m., so call before a late arrival.",
+      "sources": [
+        {
+          "label": "MIA rental cars page (companies at the Rental Car Center, MIA Mover)",
+          "url": "https://www.miami-airport.com/car-rentals.asp"
+        }
+      ],
+      "lastChecked": "2026-12-09"
+    },
+    {
+      "name": "Hertz — MIA Rental Car Center",
+      "website": "https://www.hertz.com/",
+      "address": {
+        "street": "3900 NW 25th Street",
+        "locality": "Miami",
+        "region": "FL",
+        "postalCode": "33142"
+      },
+      "phone": "305-871-0300",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take the MIA Mover from the 3rd level of the terminal, between the Dolphin and Flamingo garages (use the 3rd-level Skyride moving walks), to the Rental Car Center (per the airport page)"
+        }
+      ],
+      "notes": "Listed on the airport's rental cars page as located at the MIA Rental Car Center (phone from that page). Counter hours were not confirmed on a company page we could read; the airport says some operators close between 11 p.m. and 5 a.m., so call before a late arrival.",
+      "sources": [
+        {
+          "label": "MIA rental cars page (companies at the Rental Car Center, MIA Mover)",
+          "url": "https://www.miami-airport.com/car-rentals.asp"
+        }
+      ],
+      "lastChecked": "2026-12-09"
+    },
+    {
+      "name": "National — MIA Rental Car Center",
+      "website": "https://www.nationalcar.com/",
+      "address": {
+        "street": "3900 NW 25th Street",
+        "locality": "Miami",
+        "region": "FL",
+        "postalCode": "33142"
+      },
+      "phone": "305-638-1026",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take the MIA Mover from the 3rd level of the terminal, between the Dolphin and Flamingo garages (use the 3rd-level Skyride moving walks), to the Rental Car Center (per the airport page)"
+        }
+      ],
+      "notes": "Listed on the airport's rental cars page as located at the MIA Rental Car Center (phone from that page). Counter hours were not confirmed on a company page we could read; the airport says some operators close between 11 p.m. and 5 a.m., so call before a late arrival.",
+      "sources": [
+        {
+          "label": "MIA rental cars page (companies at the Rental Car Center, MIA Mover)",
+          "url": "https://www.miami-airport.com/car-rentals.asp"
+        }
+      ],
+      "lastChecked": "2026-12-09"
+    },
+    {
+      "name": "Payless — MIA Rental Car Center",
+      "website": "https://www.paylesscar.com/en/locations/us/fl/miami/mia",
+      "address": {
+        "street": "3900 NW 25th St - Ste 412",
+        "locality": "Miami",
+        "region": "FL",
+        "postalCode": "33142"
+      },
+      "phone": "305-870-0397",
+      "hours": "Sun - Sat open 24 hrs (per Payless location page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take the MIA Mover from the 3rd level of the terminal, between the Dolphin and Flamingo garages (use the 3rd-level Skyride moving walks), to the Rental Car Center (per the airport page)"
+        },
+        {
+          "label": "Counter",
+          "value": "Straight ahead after leaving the MIA Mover on Level 4 of the Rental Car Center (per Payless page)"
+        },
+        {
+          "label": "Young renters",
+          "value": "Payless says you must be at least 25 to rent in your own name, with limited options for renters 21 through 24 for an additional daily surcharge (per Payless page)"
+        }
+      ],
+      "notes": "Payless's page lists Suite 412.",
+      "sources": [
+        {
+          "label": "MIA rental cars page (companies at the Rental Car Center, MIA Mover)",
+          "url": "https://www.miami-airport.com/car-rentals.asp"
+        },
+        {
+          "label": "Payless MIA location page",
+          "url": "https://www.paylesscar.com/en/locations/us/fl/miami/mia"
+        }
+      ],
+      "lastChecked": "2026-12-09"
+    },
+    {
+      "name": "Royal Rent-A-Car — MIA Rental Car Center",
+      "website": "https://royalrentacar.com/on-airport-location/",
+      "address": {
+        "street": "3900 NW 25 Street, #413",
+        "locality": "Miami",
+        "region": "FL",
+        "postalCode": "33142"
+      },
+      "phone": "305-871-3000",
+      "hours": "Open daily 5:00 am – 1:00 am (per Royal Rent-A-Car's airport location page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take the MIA Mover from the 3rd level of the terminal, between the Dolphin and Flamingo garages (use the 3rd-level Skyride moving walks), to the Rental Car Center (per the airport page)"
+        },
+        {
+          "label": "Counter",
+          "value": "Fourth floor of the Miami Rental Car Center (per Royal's page)"
+        }
+      ],
+      "notes": "An independent Miami company (established 1983, per its site). Its page lists #413 in the Rental Car Center. Not open overnight between 1:00 am and 5:00 am.",
+      "sources": [
+        {
+          "label": "MIA rental cars page (companies at the Rental Car Center, MIA Mover)",
+          "url": "https://www.miami-airport.com/car-rentals.asp"
+        },
+        {
+          "label": "Royal Rent-A-Car on-airport location page",
+          "url": "https://royalrentacar.com/on-airport-location/"
+        }
+      ],
+      "lastChecked": "2026-12-09"
+    },
+    {
+      "name": "SIXT — MIA Rental Car Center",
+      "website": "https://www.sixt.com/car-rental/usa/miami-fl/miami-international-airport/",
+      "address": {
+        "street": "3900 NW 25th Street #414",
+        "locality": "Miami",
+        "region": "FL",
+        "postalCode": "33142"
+      },
+      "phone": "305-503-9849",
+      "hours": "Mon–Sun and public holidays 00:00–00:00; SIXT says the branch is open 24 hours, with 24-hour returns (per SIXT branch page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take the MIA Mover from the 3rd level of the terminal, between the Dolphin and Flamingo garages (use the 3rd-level Skyride moving walks), to the Rental Car Center (per the airport page)"
+        },
+        {
+          "label": "Returns",
+          "value": "Follow the green \"Rental car return\" signs, take the ramp to the 3rd floor and follow signs to the SIXT return area, where an agent collects the key. MIA Mover trains back to the airport leave from the 4th floor; SIXT says to allow at least 20 minutes (per SIXT branch page)"
+        }
+      ],
+      "notes": "SIXT's page lists #414 in the Rental Car Center. Phone is the local number on the airport page.",
+      "sources": [
+        {
+          "label": "MIA rental cars page (companies at the Rental Car Center, MIA Mover)",
+          "url": "https://www.miami-airport.com/car-rentals.asp"
+        },
+        {
+          "label": "SIXT MIA branch page",
+          "url": "https://www.sixt.com/car-rental/usa/miami-fl/miami-international-airport/"
+        }
+      ],
+      "lastChecked": "2026-12-09"
+    },
+    {
+      "name": "Thrifty — MIA Rental Car Center",
+      "website": "https://www.thrifty.com/",
+      "address": {
+        "street": "3900 NW 25th Street",
+        "locality": "Miami",
+        "region": "FL",
+        "postalCode": "33142"
+      },
+      "phone": "1-800-367-2277",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take the MIA Mover from the 3rd level of the terminal, between the Dolphin and Flamingo garages (use the 3rd-level Skyride moving walks), to the Rental Car Center (per the airport page)"
+        }
+      ],
+      "notes": "Listed on the airport's rental cars page as located at the MIA Rental Car Center (phone from that page). Counter hours were not confirmed on a company page we could read; the airport says some operators close between 11 p.m. and 5 a.m., so call before a late arrival.",
+      "sources": [
+        {
+          "label": "MIA rental cars page (companies at the Rental Car Center, MIA Mover)",
+          "url": "https://www.miami-airport.com/car-rentals.asp"
+        }
+      ],
+      "lastChecked": "2026-12-09"
+    }
+  ],
+  "tips": [
+    "Landing after 11 p.m.? Avis, Budget, Payless and SIXT each list 24-hour hours at MIA; Royal lists 5:00 am–1:00 am, and the airport says some operators close between 11 p.m. and 5 a.m. (checked December 9, 2026).",
+    "The MIA Mover station is on the 3rd level between the Dolphin and Flamingo garages; Avis says the walk from arrivals to the train can take up to 15 minutes, and the ride is about 4 minutes.",
+    "Returning a car? SIXT says to allow at least 20 minutes to get from the Rental Car Center back to the airport on the MIA Mover, which leaves from the 4th floor.",
+    "The airport also lists off-airport companies (such as Fox, Easirent, Green Motion and NU) that will pick you up outside the Rental Car Center lobby on request; they are not on this page because they are not inside the center."
+  ],
+  "faqs": [
+    {
+      "q": "Where are the rental cars at Miami airport?",
+      "a": "At the MIA Rental Car Center, 3900 NW 25th Street, Miami, FL 33142. Take the MIA Mover from the 3rd level of the terminal, between the Dolphin and Flamingo garages (per the airport page, checked December 9, 2026)."
+    },
+    {
+      "q": "Which rental car companies are at MIA?",
+      "a": "The airport's rental cars page lists ACE, Alamo, Avis, Budget, Carnival, Dollar, Enterprise, Hertz, National, Payless, Royal, SIXT and Thrifty at the Rental Car Center."
+    },
+    {
+      "q": "Is any rental counter at MIA open 24 hours?",
+      "a": "Yes. Avis, Budget, Payless and SIXT list 24-hour hours on their MIA pages (checked December 9, 2026). The airport notes that some operators close between 11 p.m. and 5 a.m., so confirm with your company for a late arrival."
+    }
+  ]
+}
