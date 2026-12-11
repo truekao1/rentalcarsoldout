@@ -1,0 +1,406 @@
+{
+  "city": "Phoenix",
+  "state": "AZ",
+  "stateName": "Arizona",
+  "citySlug": "phoenix",
+  "lastUpdated": "2026-12-10",
+  "metaDescription": "Phoenix Sky Harbor (PHX) rental cars: the 11 companies at the Rental Car Center (1805 E. Sky Harbor Circle South), the 24-hour PHX Sky Train ride there, and published late-night counter hours.",
+  "intro": "This page covers Phoenix Sky Harbor International Airport (PHX). Rental counters are not in the terminals: the airport lists 11 on-airport companies in the Rental Car Center at 1805 E. Sky Harbor Circle South, reached by the free PHX Sky Train, which runs 24 hours a day. Avis, Budget and Payless list 24-hour hours but close the main counter from midnight to 6:00 AM and send late arrivals to booths on level 1; SIXT lists 6:00 AM to 1:00 AM. The other companies are listed from the airport page only.",
+  "listings": [
+    {
+      "name": "Alamo — PHX Rental Car Center",
+      "website": "https://www.alamo.com/",
+      "address": {
+        "street": "1805 E. Sky Harbor Circle South",
+        "locality": "Phoenix",
+        "region": "AZ",
+        "postalCode": "85034"
+      },
+      "phone": "602-244-0897",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take the free PHX Sky Train, which runs 24 hours a day and connects the terminals with the Rental Car Center (per the airport's PHX Sky Train page)"
+        }
+      ],
+      "notes": "Listed on the airport's rental cars page as an on-airport company at the Rental Car Center (phone from that page). Counter hours were not confirmed on a company page we could read, and the airport says to check with each company for hours, so call before a late arrival.",
+      "sources": [
+        {
+          "label": "PHX Sky Harbor rental cars page (on-airport companies at the Rental Car Center)",
+          "url": "https://www.skyharbor.com/ground-transportation/rental-cars/"
+        },
+        {
+          "label": "PHX Sky Train page",
+          "url": "https://www.skyharbor.com/ground-transportation/phx-sky-train/"
+        }
+      ],
+      "lastChecked": "2026-12-10"
+    },
+    {
+      "name": "Avis — PHX Rental Car Center",
+      "website": "https://www.avis.com/en/locations/nam/us/az/phoenix/phx",
+      "address": {
+        "street": "1805 E. Sky Harbor Circle South",
+        "locality": "Phoenix",
+        "region": "AZ",
+        "postalCode": "85034"
+      },
+      "phone": "602-261-5900",
+      "hours": "Open 24 hrs (per Avis location page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take the free PHX Sky Train, which runs 24 hours a day and connects the terminals with the Rental Car Center (per the airport's PHX Sky Train page)"
+        },
+        {
+          "label": "Late arrivals",
+          "value": "Midnight to 6:00 AM the main rental counter is closed; go to the Preferred booth on level 1 of the rental facility (per Avis page)"
+        },
+        {
+          "label": "Sky Train from the terminal",
+          "value": "Terminal 3: from ticketing take the escalators up to Level 4 for the station and Level 5 for the platform. Terminal 4: go to the Sky Train after baggage claim (per Avis page)"
+        },
+        {
+          "label": "After-hours returns",
+          "value": "Lock the car and leave the keys in the After Hours Returns key drop box in the return area; the car is checked in when the location next opens (per Avis page)"
+        },
+        {
+          "label": "Young renters",
+          "value": "Avis lists a $27 daily surcharge for renters under 25, as listed on Dec 10, 2026"
+        }
+      ],
+      "sources": [
+        {
+          "label": "PHX Sky Harbor rental cars page (on-airport companies at the Rental Car Center)",
+          "url": "https://www.skyharbor.com/ground-transportation/rental-cars/"
+        },
+        {
+          "label": "PHX Sky Train page",
+          "url": "https://www.skyharbor.com/ground-transportation/phx-sky-train/"
+        },
+        {
+          "label": "Avis PHX location page",
+          "url": "https://www.avis.com/en/locations/nam/us/az/phoenix/phx"
+        }
+      ],
+      "lastChecked": "2026-12-10"
+    },
+    {
+      "name": "Budget — PHX Rental Car Center",
+      "website": "https://www.budget.com/en/locations/us/az/phoenix/phx",
+      "address": {
+        "street": "1805 E. Sky Harbor Circle South",
+        "locality": "Phoenix",
+        "region": "AZ",
+        "postalCode": "85034"
+      },
+      "phone": "602-261-5950",
+      "hours": "Sun - Sat open 24 hrs (per Budget location page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take the free PHX Sky Train, which runs 24 hours a day and connects the terminals with the Rental Car Center (per the airport's PHX Sky Train page)"
+        },
+        {
+          "label": "Late arrivals",
+          "value": "Midnight to 6:00 AM the main rental counter is closed; go to the Fastbreak booth on level 1 of the rental facility (per Budget page)"
+        }
+      ],
+      "notes": "Phone is the local number on the airport page.",
+      "sources": [
+        {
+          "label": "PHX Sky Harbor rental cars page (on-airport companies at the Rental Car Center)",
+          "url": "https://www.skyharbor.com/ground-transportation/rental-cars/"
+        },
+        {
+          "label": "PHX Sky Train page",
+          "url": "https://www.skyharbor.com/ground-transportation/phx-sky-train/"
+        },
+        {
+          "label": "Budget PHX location page",
+          "url": "https://www.budget.com/en/locations/us/az/phoenix/phx"
+        }
+      ],
+      "lastChecked": "2026-12-10"
+    },
+    {
+      "name": "Dollar — PHX Rental Car Center",
+      "website": "https://www.dollar.com/",
+      "address": {
+        "street": "1805 E. Sky Harbor Circle South",
+        "locality": "Phoenix",
+        "region": "AZ",
+        "postalCode": "85034"
+      },
+      "phone": "602-567-9700",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take the free PHX Sky Train, which runs 24 hours a day and connects the terminals with the Rental Car Center (per the airport's PHX Sky Train page)"
+        }
+      ],
+      "notes": "Listed on the airport's rental cars page as an on-airport company at the Rental Car Center (phone from that page). Counter hours were not confirmed on a company page we could read, and the airport says to check with each company for hours, so call before a late arrival.",
+      "sources": [
+        {
+          "label": "PHX Sky Harbor rental cars page (on-airport companies at the Rental Car Center)",
+          "url": "https://www.skyharbor.com/ground-transportation/rental-cars/"
+        },
+        {
+          "label": "PHX Sky Train page",
+          "url": "https://www.skyharbor.com/ground-transportation/phx-sky-train/"
+        }
+      ],
+      "lastChecked": "2026-12-10"
+    },
+    {
+      "name": "Enterprise — PHX Rental Car Center",
+      "website": "https://www.enterprise.com/",
+      "address": {
+        "street": "1805 E. Sky Harbor Circle South",
+        "locality": "Phoenix",
+        "region": "AZ",
+        "postalCode": "85034"
+      },
+      "phone": "602-225-0588",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take the free PHX Sky Train, which runs 24 hours a day and connects the terminals with the Rental Car Center (per the airport's PHX Sky Train page)"
+        }
+      ],
+      "notes": "Listed on the airport's rental cars page as an on-airport company at the Rental Car Center (phone from that page). Counter hours were not confirmed on a company page we could read, and the airport says to check with each company for hours, so call before a late arrival.",
+      "sources": [
+        {
+          "label": "PHX Sky Harbor rental cars page (on-airport companies at the Rental Car Center)",
+          "url": "https://www.skyharbor.com/ground-transportation/rental-cars/"
+        },
+        {
+          "label": "PHX Sky Train page",
+          "url": "https://www.skyharbor.com/ground-transportation/phx-sky-train/"
+        }
+      ],
+      "lastChecked": "2026-12-10"
+    },
+    {
+      "name": "Fox — PHX Rental Car Center",
+      "website": "https://www.foxrentacar.com/",
+      "address": {
+        "street": "1805 E. Sky Harbor Circle South",
+        "locality": "Phoenix",
+        "region": "AZ",
+        "postalCode": "85034"
+      },
+      "phone": "310-342-5155",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take the free PHX Sky Train, which runs 24 hours a day and connects the terminals with the Rental Car Center (per the airport's PHX Sky Train page)"
+        }
+      ],
+      "notes": "Listed on the airport's rental cars page as an on-airport company at the Rental Car Center (phone from that page). Counter hours were not confirmed on a company page we could read, and the airport says to check with each company for hours, so call before a late arrival.",
+      "sources": [
+        {
+          "label": "PHX Sky Harbor rental cars page (on-airport companies at the Rental Car Center)",
+          "url": "https://www.skyharbor.com/ground-transportation/rental-cars/"
+        },
+        {
+          "label": "PHX Sky Train page",
+          "url": "https://www.skyharbor.com/ground-transportation/phx-sky-train/"
+        }
+      ],
+      "lastChecked": "2026-12-10"
+    },
+    {
+      "name": "Hertz — PHX Rental Car Center",
+      "website": "https://www.hertz.com/",
+      "address": {
+        "street": "1805 E. Sky Harbor Circle South",
+        "locality": "Phoenix",
+        "region": "AZ",
+        "postalCode": "85034"
+      },
+      "phone": "602-267-8822",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take the free PHX Sky Train, which runs 24 hours a day and connects the terminals with the Rental Car Center (per the airport's PHX Sky Train page)"
+        }
+      ],
+      "notes": "Listed on the airport's rental cars page as an on-airport company at the Rental Car Center (phone from that page). Counter hours were not confirmed on a company page we could read, and the airport says to check with each company for hours, so call before a late arrival.",
+      "sources": [
+        {
+          "label": "PHX Sky Harbor rental cars page (on-airport companies at the Rental Car Center)",
+          "url": "https://www.skyharbor.com/ground-transportation/rental-cars/"
+        },
+        {
+          "label": "PHX Sky Train page",
+          "url": "https://www.skyharbor.com/ground-transportation/phx-sky-train/"
+        }
+      ],
+      "lastChecked": "2026-12-10"
+    },
+    {
+      "name": "National — PHX Rental Car Center",
+      "website": "https://www.nationalcar.com/",
+      "address": {
+        "street": "1805 E. Sky Harbor Circle South",
+        "locality": "Phoenix",
+        "region": "AZ",
+        "postalCode": "85034"
+      },
+      "phone": "602-275-4771",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take the free PHX Sky Train, which runs 24 hours a day and connects the terminals with the Rental Car Center (per the airport's PHX Sky Train page)"
+        }
+      ],
+      "notes": "Listed on the airport's rental cars page as an on-airport company at the Rental Car Center (phone from that page). Counter hours were not confirmed on a company page we could read, and the airport says to check with each company for hours, so call before a late arrival.",
+      "sources": [
+        {
+          "label": "PHX Sky Harbor rental cars page (on-airport companies at the Rental Car Center)",
+          "url": "https://www.skyharbor.com/ground-transportation/rental-cars/"
+        },
+        {
+          "label": "PHX Sky Train page",
+          "url": "https://www.skyharbor.com/ground-transportation/phx-sky-train/"
+        }
+      ],
+      "lastChecked": "2026-12-10"
+    },
+    {
+      "name": "Payless — PHX Rental Car Center",
+      "website": "https://www.paylesscar.com/en/locations/us/az/phoenix/phx",
+      "address": {
+        "street": "1805 E. Sky Harbor Circle South",
+        "locality": "Phoenix",
+        "region": "AZ",
+        "postalCode": "85034"
+      },
+      "phone": "602-681-9589",
+      "hours": "Sun - Sat open 24 hrs (per Payless location page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take the free PHX Sky Train, which runs 24 hours a day and connects the terminals with the Rental Car Center (per the airport's PHX Sky Train page)"
+        },
+        {
+          "label": "Late arrivals",
+          "value": "Midnight to 6:00 AM the main rental counter is closed; go to the Payless counter on level one, next to the preferred booth (per Payless page)"
+        },
+        {
+          "label": "Young renters",
+          "value": "Payless says you must be at least 25; renters 21 to 24 can rent standard, intermediate, compact, economy, full-size cars and minivans for an additional $25.00 per day, as listed on Dec 10, 2026"
+        }
+      ],
+      "notes": "Phone is the local number on the airport page.",
+      "sources": [
+        {
+          "label": "PHX Sky Harbor rental cars page (on-airport companies at the Rental Car Center)",
+          "url": "https://www.skyharbor.com/ground-transportation/rental-cars/"
+        },
+        {
+          "label": "PHX Sky Train page",
+          "url": "https://www.skyharbor.com/ground-transportation/phx-sky-train/"
+        },
+        {
+          "label": "Payless PHX location page",
+          "url": "https://www.paylesscar.com/en/locations/us/az/phoenix/phx"
+        }
+      ],
+      "lastChecked": "2026-12-10"
+    },
+    {
+      "name": "SIXT — PHX Rental Car Center",
+      "website": "https://www.sixt.com/car-rental/usa/phoenix/phoenix-sky-harbor-int-airport/",
+      "address": {
+        "street": "1805 E. Sky Harbor Circle South",
+        "locality": "Phoenix",
+        "region": "AZ",
+        "postalCode": "85034"
+      },
+      "phone": "888-749-8227",
+      "hours": "Mon–Sun and public holidays 06:00–01:00 (listed as 00:00–01:00 and 06:00–00:00); 24-hour returns (per SIXT branch page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take the free PHX Sky Train, which runs 24 hours a day and connects the terminals with the Rental Car Center (per the airport's PHX Sky Train page)"
+        },
+        {
+          "label": "Returns",
+          "value": "At the Rental Car Center, follow SIXT signs down to the ground level; SIXT is at the very end of the road on the right. After hours, lock the car and put the key in the SIXT key return box at the end of the return lanes (per SIXT page)"
+        },
+        {
+          "label": "Back to the terminal",
+          "value": "The Sky Train boards from the walkway on the top level (level 5) of the Rental Car Center, just outside the main entrance doors (per SIXT page)"
+        }
+      ],
+      "notes": "Closed for pickups between 1:00 and 6:00 AM. Phone is the toll-free number on the airport page.",
+      "sources": [
+        {
+          "label": "PHX Sky Harbor rental cars page (on-airport companies at the Rental Car Center)",
+          "url": "https://www.skyharbor.com/ground-transportation/rental-cars/"
+        },
+        {
+          "label": "PHX Sky Train page",
+          "url": "https://www.skyharbor.com/ground-transportation/phx-sky-train/"
+        },
+        {
+          "label": "SIXT PHX branch page",
+          "url": "https://www.sixt.com/car-rental/usa/phoenix/phoenix-sky-harbor-int-airport/"
+        }
+      ],
+      "lastChecked": "2026-12-10"
+    },
+    {
+      "name": "Thrifty — PHX Rental Car Center",
+      "website": "https://www.thrifty.com/",
+      "address": {
+        "street": "1805 E. Sky Harbor Circle South",
+        "locality": "Phoenix",
+        "region": "AZ",
+        "postalCode": "85034"
+      },
+      "phone": "800-847-4389",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take the free PHX Sky Train, which runs 24 hours a day and connects the terminals with the Rental Car Center (per the airport's PHX Sky Train page)"
+        }
+      ],
+      "notes": "Listed on the airport's rental cars page as an on-airport company at the Rental Car Center (phone from that page). Counter hours were not confirmed on a company page we could read, and the airport says to check with each company for hours, so call before a late arrival.",
+      "sources": [
+        {
+          "label": "PHX Sky Harbor rental cars page (on-airport companies at the Rental Car Center)",
+          "url": "https://www.skyharbor.com/ground-transportation/rental-cars/"
+        },
+        {
+          "label": "PHX Sky Train page",
+          "url": "https://www.skyharbor.com/ground-transportation/phx-sky-train/"
+        }
+      ],
+      "lastChecked": "2026-12-10"
+    }
+  ],
+  "tips": [
+    "Landing after midnight? Avis, Budget and Payless list 24-hour hours at PHX, but from midnight to 6:00 AM you pick up at their booths on level 1 instead of the main counter; SIXT lists 6:00 AM to 1:00 AM (checked December 10, 2026).",
+    "From Terminal 3, the Sky Train platform is on Level 5: take the escalators up from ticketing on Level 4. From Terminal 4, walk to the Sky Train after baggage claim (per the Avis and SIXT pages).",
+    "The airport warns that walk-up availability can be limited, so reserve ahead (per the airport page).",
+    "Returning a car before a flight? The Rental Car Center has Early Bag Check, so you can check bags after returning the car (per the airport page).",
+    "Off-airport companies such as Easirent, NÜ, Routes and Surprice pick up from the Visitor Parking Lot (street level) at the Rental Car Center; they are not on this page because they are not inside the center."
+  ],
+  "faqs": [
+    {
+      "q": "Where are the rental cars at Phoenix Sky Harbor?",
+      "a": "At the Rental Car Center, 1805 E. Sky Harbor Circle South, Phoenix (between 16th and 24th Streets, south of Buckeye Road). Take the free PHX Sky Train from Terminal 3 or 4; it runs 24 hours a day (per the airport, checked December 10, 2026)."
+    },
+    {
+      "q": "Which rental car companies are at PHX?",
+      "a": "The airport lists Alamo, Avis, Budget, Dollar, Enterprise, Fox, Hertz, National, Payless, SIXT and Thrifty as on-airport companies at the Rental Car Center."
+    },
+    {
+      "q": "Is any rental counter at PHX open 24 hours?",
+      "a": "Avis, Budget and Payless list 24-hour hours on their PHX pages (checked December 10, 2026), but each says the main counter is closed from midnight to 6:00 AM and directs customers to a booth on level 1. SIXT lists 6:00 AM to 1:00 AM. Check with other companies directly."
+    }
+  ]
+}
