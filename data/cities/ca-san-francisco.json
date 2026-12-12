@@ -1,0 +1,348 @@
+{
+  "city": "San Francisco",
+  "state": "CA",
+  "stateName": "California",
+  "citySlug": "san-francisco",
+  "lastUpdated": "2026-12-11",
+  "metaDescription": "San Francisco (SFO) rental cars: the 9 companies at the Rental Car Center (780 N. McDonnell Road), floors, phones and posted hours, which counters are open 24 hours, plus the 24-hour AirTrain ride there.",
+  "intro": "This page covers San Francisco International Airport (SFO). Rental counters are not in the terminals: SFO lists nine companies at the Rental Car Center, 780 N. McDonnell Road, reached by the AirTrain Blue Line, which runs 24 hours every day. Avis, Budget and Hertz are listed as open 24 hours; SIXT is open until 1:00 a.m.; Alamo, Enterprise and National until 12:30 a.m.; Dollar and Thrifty until 11:00 p.m., with 24-hour returns. Fox runs a shuttle from the center's south curb. Hours are copied from SFO's page and the company pages we could read on December 11, 2026.",
+  "listings": [
+    {
+      "name": "Avis — SFO Rental Car Center",
+      "website": "https://www.avis.com/en/locations/nam/us/ca/san-francisco/sfo",
+      "address": {
+        "street": "780 N. McDonnell Road",
+        "locality": "San Francisco",
+        "region": "CA",
+        "postalCode": "94128"
+      },
+      "phone": "650-877-6780",
+      "hours": "Open 24 hours daily (per SFO page and Avis location page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take the AirTrain Blue Line from any terminal; AirTrain runs 24 hours every day (per the SFO rental cars page)"
+        },
+        {
+          "label": "Counter",
+          "value": "4th Floor of the Rental Car Center (per the SFO page)"
+        },
+        {
+          "label": "Preferred members",
+          "value": "Go inside the Rental Car Center and down the escalator to the third level, south end of the building (per Avis page)"
+        },
+        {
+          "label": "Young renters",
+          "value": "Minimum age 21; Avis lists a $27 daily surcharge for renters under 25, as listed on Dec 11, 2026"
+        }
+      ],
+      "notes": "Avis says travel time from the terminal to the Rental Car Center is about 10 minutes.",
+      "sources": [
+        {
+          "label": "SFO rental cars page (companies, floors, phones and hours at the Rental Car Center)",
+          "url": "https://www.flysfo.com/passengers/transportation/rental-cars"
+        },
+        {
+          "label": "Avis SFO location page",
+          "url": "https://www.avis.com/en/locations/nam/us/ca/san-francisco/sfo"
+        }
+      ],
+      "lastChecked": "2026-12-11"
+    },
+    {
+      "name": "Budget — SFO Rental Car Center",
+      "website": "https://www.budget.com/en/locations/us/ca/san-francisco/sfo",
+      "address": {
+        "street": "780 N. McDonnell Road",
+        "locality": "San Francisco",
+        "region": "CA",
+        "postalCode": "94128"
+      },
+      "phone": "650-877-0998",
+      "hours": "Open 24 hours daily (per SFO page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take the AirTrain Blue Line from any terminal; AirTrain runs 24 hours every day (per the SFO rental cars page)"
+        },
+        {
+          "label": "Counter",
+          "value": "4th Floor of the Rental Car Center (per the SFO page)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "SFO rental cars page (companies, floors, phones and hours at the Rental Car Center)",
+          "url": "https://www.flysfo.com/passengers/transportation/rental-cars"
+        }
+      ],
+      "lastChecked": "2026-12-11"
+    },
+    {
+      "name": "Hertz — SFO Rental Car Center",
+      "website": "https://www.hertz.com/us/en/location/unitedstates/california/sanfrancisco/SFOT15",
+      "address": {
+        "street": "780 N. McDonnell Road",
+        "locality": "San Francisco",
+        "region": "CA",
+        "postalCode": "94128"
+      },
+      "phone": "650-624-6600",
+      "hours": "Open 24 hours a day (per SFO page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take the AirTrain Blue Line from any terminal; AirTrain runs 24 hours every day (per the SFO rental cars page)"
+        },
+        {
+          "label": "Counter",
+          "value": "1st Floor of the Rental Car Center (per the SFO page)"
+        }
+      ],
+      "notes": "The SFO page lists the same phone number for Hertz and Thrifty.",
+      "sources": [
+        {
+          "label": "SFO rental cars page (companies, floors, phones and hours at the Rental Car Center)",
+          "url": "https://www.flysfo.com/passengers/transportation/rental-cars"
+        }
+      ],
+      "lastChecked": "2026-12-11"
+    },
+    {
+      "name": "SIXT — SFO Rental Car Center",
+      "website": "https://www.sixt.com/car-rental/usa/san-francisco/san-francisco-airport",
+      "address": {
+        "street": "780 N. McDonnell Road",
+        "locality": "San Francisco",
+        "region": "CA",
+        "postalCode": "94128"
+      },
+      "phone": "888-749-8227",
+      "hours": "Open 6:00 a.m. to 1:00 a.m. daily; open 24 hours for returns (per SFO page; SIXT branch page lists 06:00–01:00)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take the AirTrain Blue Line from any terminal; AirTrain runs 24 hours every day (per the SFO rental cars page)"
+        },
+        {
+          "label": "Counter",
+          "value": "4th Floor, Level 1 of the Rental Car Center (per the SFO page)"
+        },
+        {
+          "label": "Returns",
+          "value": "Follow \"Rental car return\" and SIXT signs, go up to level 2 of the rental car garage and turn left; an agent collects the key. SIXT lists the return address as Access Rd 8, San Francisco, CA 94128 (per SIXT page)"
+        },
+        {
+          "label": "Young renters",
+          "value": "SIXT says you need to be at least 21 for most cars and an underage daily fee may apply under 25"
+        }
+      ],
+      "notes": "SIXT's own page says the branch is on the 1st floor; the SFO page says 4th Floor, Level 1. Closed for pickups from 1:00 to 6:00 a.m.",
+      "sources": [
+        {
+          "label": "SFO rental cars page (companies, floors, phones and hours at the Rental Car Center)",
+          "url": "https://www.flysfo.com/passengers/transportation/rental-cars"
+        },
+        {
+          "label": "SIXT SFO branch page",
+          "url": "https://www.sixt.com/car-rental/usa/san-francisco/san-francisco-airport"
+        }
+      ],
+      "lastChecked": "2026-12-11"
+    },
+    {
+      "name": "Alamo — SFO Rental Car Center",
+      "website": "https://www.alamo.com/",
+      "address": {
+        "street": "780 N. McDonnell Road",
+        "locality": "San Francisco",
+        "region": "CA",
+        "postalCode": "94128"
+      },
+      "phone": "650-616-3000",
+      "hours": "Open 6:00 a.m. to 12:30 a.m. daily (per SFO page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take the AirTrain Blue Line from any terminal; AirTrain runs 24 hours every day (per the SFO rental cars page)"
+        },
+        {
+          "label": "Counter",
+          "value": "4th Floor of the Rental Car Center (per the SFO page)"
+        }
+      ],
+      "notes": "The SFO page lists the same phone number for Alamo and National.",
+      "sources": [
+        {
+          "label": "SFO rental cars page (companies, floors, phones and hours at the Rental Car Center)",
+          "url": "https://www.flysfo.com/passengers/transportation/rental-cars"
+        }
+      ],
+      "lastChecked": "2026-12-11"
+    },
+    {
+      "name": "Enterprise — SFO Rental Car Center",
+      "website": "https://www.enterprise.com/",
+      "address": {
+        "street": "780 N. McDonnell Road",
+        "locality": "San Francisco",
+        "region": "CA",
+        "postalCode": "94128"
+      },
+      "phone": "650-238-5337",
+      "hours": "Open 6:00 a.m. to 12:30 a.m. daily (per SFO page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take the AirTrain Blue Line from any terminal; AirTrain runs 24 hours every day (per the SFO rental cars page)"
+        },
+        {
+          "label": "Counter",
+          "value": "4th Floor of the Rental Car Center (per the SFO page)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "SFO rental cars page (companies, floors, phones and hours at the Rental Car Center)",
+          "url": "https://www.flysfo.com/passengers/transportation/rental-cars"
+        }
+      ],
+      "lastChecked": "2026-12-11"
+    },
+    {
+      "name": "National — SFO Rental Car Center",
+      "website": "https://www.nationalcar.com/",
+      "address": {
+        "street": "780 N. McDonnell Road",
+        "locality": "San Francisco",
+        "region": "CA",
+        "postalCode": "94128"
+      },
+      "phone": "650-616-3000",
+      "hours": "Open 6:00 a.m. to 12:30 a.m. daily (per SFO page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take the AirTrain Blue Line from any terminal; AirTrain runs 24 hours every day (per the SFO rental cars page)"
+        },
+        {
+          "label": "Counter",
+          "value": "4th Floor of the Rental Car Center (per the SFO page)"
+        }
+      ],
+      "notes": "The SFO page lists the same phone number for Alamo and National.",
+      "sources": [
+        {
+          "label": "SFO rental cars page (companies, floors, phones and hours at the Rental Car Center)",
+          "url": "https://www.flysfo.com/passengers/transportation/rental-cars"
+        }
+      ],
+      "lastChecked": "2026-12-11"
+    },
+    {
+      "name": "Dollar — SFO Rental Car Center",
+      "website": "https://www.dollar.com/us/en/location/unitedstates/california/sanfrancisco/sfo",
+      "address": {
+        "street": "780 N. McDonnell Road",
+        "locality": "San Francisco",
+        "region": "CA",
+        "postalCode": "94128"
+      },
+      "phone": "650-244-4131",
+      "hours": "Open 6:30 a.m. to 11:00 p.m. daily; open 24 hours for returns (per SFO page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take the AirTrain Blue Line from any terminal; AirTrain runs 24 hours every day (per the SFO rental cars page)"
+        },
+        {
+          "label": "Counter",
+          "value": "4th Floor of the Rental Car Center (per the SFO page)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "SFO rental cars page (companies, floors, phones and hours at the Rental Car Center)",
+          "url": "https://www.flysfo.com/passengers/transportation/rental-cars"
+        }
+      ],
+      "lastChecked": "2026-12-11"
+    },
+    {
+      "name": "Thrifty — SFO Rental Car Center",
+      "website": "https://www.thrifty.com/",
+      "address": {
+        "street": "780 N. McDonnell Road",
+        "locality": "San Francisco",
+        "region": "CA",
+        "postalCode": "94128"
+      },
+      "phone": "650-624-6600",
+      "hours": "Open 6:30 a.m. to 11:00 p.m. daily; open 24 hours for returns (per SFO page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take the AirTrain Blue Line from any terminal; AirTrain runs 24 hours every day (per the SFO rental cars page)"
+        },
+        {
+          "label": "Counter",
+          "value": "4th Floor of the Rental Car Center (per the SFO page)"
+        }
+      ],
+      "notes": "The SFO page lists the same phone number for Hertz and Thrifty.",
+      "sources": [
+        {
+          "label": "SFO rental cars page (companies, floors, phones and hours at the Rental Car Center)",
+          "url": "https://www.flysfo.com/passengers/transportation/rental-cars"
+        }
+      ],
+      "lastChecked": "2026-12-11"
+    },
+    {
+      "name": "Fox Rent A Car — SFO (off-airport shuttle)",
+      "website": "https://www.foxrentacar.com/en/locations/united-states/california/san-francisco-airport.html",
+      "locationNote": "Off-airport. Free shuttle from the south curb of the SFO Rental Car Center (780 N. McDonnell Road), on request (per the SFO page).",
+      "phone": "415-917-2713",
+      "hours": "5:00 a.m. to 12:30 a.m. (per SFO page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take the AirTrain Blue Line from any terminal; AirTrain runs 24 hours every day (per the SFO rental cars page)"
+        },
+        {
+          "label": "Shuttle",
+          "value": "Off-airport agencies are served by a free shuttle from the Rental Car Center; shuttles stop at the south curb on customer request (per the SFO page)"
+        }
+      ],
+      "notes": "Listed on the SFO page as an off-airport agency, not inside the Rental Car Center. Fox's own location page could not be read, so its street address is not listed here.",
+      "sources": [
+        {
+          "label": "SFO rental cars page (companies, floors, phones and hours at the Rental Car Center)",
+          "url": "https://www.flysfo.com/passengers/transportation/rental-cars"
+        }
+      ],
+      "lastChecked": "2026-12-11"
+    }
+  ],
+  "tips": [
+    "Landing after 1:00 a.m.? Only Avis, Budget and Hertz are listed as open 24 hours at SFO (checked December 11, 2026). SIXT closes at 1:00 a.m., Alamo, Enterprise and National at 12:30 a.m., and Dollar and Thrifty at 11:00 p.m.",
+    "Most counters are on the 4th Floor of the Rental Car Center; Hertz is on the 1st Floor (per the SFO page).",
+    "SFO's free Remote Bag Check on Level 1 of the Rental Car Center (Kiss & Fly) is open 4:00 a.m. to 8:00 p.m. daily for domestic flights on Alaska, American, Delta, Frontier, Hawaiian, JetBlue and United; airline bag fees apply.",
+    "Dollar, Thrifty and SIXT list 24-hour returns even though their counters close overnight.",
+    "Avis recommends its e-toll service for renters crossing San Francisco Bay (per the Avis SFO page)."
+  ],
+  "faqs": [
+    {
+      "q": "Where are the rental cars at SFO?",
+      "a": "At the Rental Car Center, 780 N. McDonnell Road, San Francisco, CA 94128. Take the AirTrain Blue Line from any terminal; it runs 24 hours every day (per SFO, checked December 11, 2026)."
+    },
+    {
+      "q": "Which rental car companies are at SFO?",
+      "a": "SFO lists Alamo, Avis, Budget, Dollar, Enterprise, Hertz, National, SIXT and Thrifty at the Rental Car Center, and Fox as an off-airport agency with a shuttle."
+    },
+    {
+      "q": "Which rental car counters at SFO are open 24 hours?",
+      "a": "Avis, Budget and Hertz are listed as open 24 hours on SFO's page (checked December 11, 2026). SIXT is open 6:00 a.m. to 1:00 a.m."
+    }
+  ]
+}
