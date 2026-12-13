@@ -1,0 +1,287 @@
+{
+ "city": "Washington",
+ "state": "DC",
+ "stateName": "District of Columbia",
+ "citySlug": "washington",
+ "lastUpdated": "2026-12-12",
+ "metaDescription": "Washington Reagan National (DCA) rental cars: the 7 on-airport brands in Parking 1, the Avis and Budget off-airport shuttle, and published hours for Avis, Budget and SIXT, dated.",
+ "intro": "This page covers Ronald Reagan Washington National Airport (DCA). The airport lists seven on-airport brands (Alamo, Dollar, Enterprise, Hertz, National, Thrifty and SIXT) with counters on the first floor of Parking 1, reached by the Airport Shuttle or a 10–15 minute walk, plus Avis and Budget at an off-airport lot reached by their own shuttle. No counter we could check lists 24-hour hours: SIXT lists 7:00 to midnight, Avis 7:00 AM–11:00 PM and Budget 7:00 AM–10:00 PM, checked December 12, 2026.",
+ "listings": [
+  {
+   "name": "Alamo — DCA Parking 1 (Garage 1)",
+   "website": "https://www.alamo.com/",
+   "locationNote": "First floor of Parking 1 (Terminal Garage 1), Reagan National Airport, Arlington, VA",
+   "phone": "800-462-5266",
+   "facts": [
+    {
+     "label": "Getting there",
+     "value": "Counters are on the first floor of Parking 1 (Terminal Garage 1). Ride the Airport Shuttle to \"Rental Car/Parking\" and get off at the Parking 1/Rental Car stop (Terminal 1: middle curb between Doors 1 and 2; Terminal 2: first curb near Doors 3 and 8), or walk about 10–15 minutes following signs to Parking 1 (per the airport page)"
+    }
+   ],
+   "notes": "Listed on the airport's rental cars page as an on-airport brand (phone from that page). Counter hours were not confirmed on a company page we could read, so call before a late arrival.",
+   "sources": [
+    {
+     "label": "Reagan National rental cars page (companies, phone numbers, shuttle stops)",
+     "url": "https://www.flyreagan.com/parking-transportation/rental-cars"
+    }
+   ],
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "name": "Avis — DCA off-airport lot",
+   "website": "https://www.avis.com/en/locations/nam/us/va/arlington/dca",
+   "address": {
+    "street": "2600 Richmond Hwy",
+    "locality": "Arlington",
+    "region": "VA",
+    "postalCode": "22202"
+   },
+   "phone": "703-419-5815",
+   "hours": "Sun–Sat 7:00 AM–11:00 PM (per Avis location page)",
+   "facts": [
+    {
+     "label": "Getting there",
+     "value": "Off-airport: take the Avis/Budget-branded shuttle (Terminal 1: outer curb north of Door 5; Terminal 2: first curb at Doors 3 and 8), not the airport shuttle (per the airport page)"
+    },
+    {
+     "label": "Returns",
+     "value": "All returns go to 2600 Richmond Highway, Arlington; an Avis shuttle takes you back to the airport. Avis says returns open at 4:30 AM (per Avis page)"
+    },
+    {
+     "label": "Who can rent here",
+     "value": "Airline passengers only; walk-up and local renters are sent to the Fashion Center at Pentagon City location, 1100 S Hayes St. (per Avis page)"
+    },
+    {
+     "label": "Young renters",
+     "value": "Avis says renters must be at least 21, with a $27 daily surcharge for renters under 25, as listed on Dec 12, 2026"
+    }
+   ],
+   "notes": "Avis says its shuttle meets flights arriving during its hours of operation and is not available for later or delayed flights. The airport page lists 800-331-1212.",
+   "sources": [
+    {
+     "label": "Reagan National rental cars page (companies, phone numbers, shuttle stops)",
+     "url": "https://www.flyreagan.com/parking-transportation/rental-cars"
+    },
+    {
+     "label": "Avis DCA location page",
+     "url": "https://www.avis.com/en/locations/nam/us/va/arlington/dca"
+    }
+   ],
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "name": "Budget — DCA off-airport lot",
+   "website": "https://www.budget.com/en/locations/us/va/arlington/dca",
+   "address": {
+    "street": "2600 Richmond Hwy",
+    "locality": "Arlington",
+    "region": "VA",
+    "postalCode": "22202"
+   },
+   "phone": "800-527-0700",
+   "hours": "Sun–Sat 7:00 AM–10:00 PM (per Budget location page)",
+   "facts": [
+    {
+     "label": "Getting there",
+     "value": "Off-airport: take the Avis/Budget-branded shuttle (Terminal 1: outer curb north of Door 5; Terminal 2: first curb at Doors 3 and 8), not the airport shuttle (per the airport page)"
+    },
+    {
+     "label": "Returns",
+     "value": "All returns go to 2600 Richmond Highway, Arlington; a Budget shuttle takes you back to the airport. Budget says returns open at 4:30 AM (per Budget page)"
+    },
+    {
+     "label": "Who can rent here",
+     "value": "Airline passengers only; other renters are sent to Fashion Center at Pentagon City, 1100 S Hayes St. (per Budget page)"
+    }
+   ],
+   "notes": "Budget says its shuttle meets flights arriving during its hours of operation and is not available for later or delayed flights. Phone is the number on the airport page.",
+   "sources": [
+    {
+     "label": "Reagan National rental cars page (companies, phone numbers, shuttle stops)",
+     "url": "https://www.flyreagan.com/parking-transportation/rental-cars"
+    },
+    {
+     "label": "Budget DCA location page",
+     "url": "https://www.budget.com/en/locations/us/va/arlington/dca"
+    }
+   ],
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "name": "Dollar — DCA Parking 1 (Garage 1)",
+   "website": "https://www.dollar.com/",
+   "locationNote": "First floor of Parking 1 (Terminal Garage 1), Reagan National Airport, Arlington, VA",
+   "phone": "800-800-4000",
+   "facts": [
+    {
+     "label": "Getting there",
+     "value": "Counters are on the first floor of Parking 1 (Terminal Garage 1). Ride the Airport Shuttle to \"Rental Car/Parking\" and get off at the Parking 1/Rental Car stop (Terminal 1: middle curb between Doors 1 and 2; Terminal 2: first curb near Doors 3 and 8), or walk about 10–15 minutes following signs to Parking 1 (per the airport page)"
+    }
+   ],
+   "notes": "Listed on the airport's rental cars page as an on-airport brand (phone from that page). Counter hours were not confirmed on a company page we could read, so call before a late arrival.",
+   "sources": [
+    {
+     "label": "Reagan National rental cars page (companies, phone numbers, shuttle stops)",
+     "url": "https://www.flyreagan.com/parking-transportation/rental-cars"
+    }
+   ],
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "name": "Enterprise — DCA Parking 1 (Garage 1)",
+   "website": "https://www.enterprise.com/",
+   "locationNote": "First floor of Parking 1 (Terminal Garage 1), Reagan National Airport, Arlington, VA",
+   "phone": "800-736-8222",
+   "facts": [
+    {
+     "label": "Getting there",
+     "value": "Counters are on the first floor of Parking 1 (Terminal Garage 1). Ride the Airport Shuttle to \"Rental Car/Parking\" and get off at the Parking 1/Rental Car stop (Terminal 1: middle curb between Doors 1 and 2; Terminal 2: first curb near Doors 3 and 8), or walk about 10–15 minutes following signs to Parking 1 (per the airport page)"
+    }
+   ],
+   "notes": "Listed on the airport's rental cars page as an on-airport brand (phone from that page). Counter hours were not confirmed on a company page we could read, so call before a late arrival.",
+   "sources": [
+    {
+     "label": "Reagan National rental cars page (companies, phone numbers, shuttle stops)",
+     "url": "https://www.flyreagan.com/parking-transportation/rental-cars"
+    }
+   ],
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "name": "Hertz — DCA Parking 1 (Garage 1)",
+   "website": "https://www.hertz.com/",
+   "locationNote": "First floor of Parking 1 (Terminal Garage 1), Reagan National Airport, Arlington, VA",
+   "phone": "800-654-3131",
+   "facts": [
+    {
+     "label": "Getting there",
+     "value": "Counters are on the first floor of Parking 1 (Terminal Garage 1). Ride the Airport Shuttle to \"Rental Car/Parking\" and get off at the Parking 1/Rental Car stop (Terminal 1: middle curb between Doors 1 and 2; Terminal 2: first curb near Doors 3 and 8), or walk about 10–15 minutes following signs to Parking 1 (per the airport page)"
+    }
+   ],
+   "notes": "Listed on the airport's rental cars page as an on-airport brand (phone from that page). Counter hours were not confirmed on a company page we could read, so call before a late arrival.",
+   "sources": [
+    {
+     "label": "Reagan National rental cars page (companies, phone numbers, shuttle stops)",
+     "url": "https://www.flyreagan.com/parking-transportation/rental-cars"
+    }
+   ],
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "name": "National — DCA Parking 1 (Garage 1)",
+   "website": "https://www.nationalcar.com/en/car-rental-locations/us/va/washington-reagan-national-airport-16v5.html",
+   "address": {
+    "street": "2500 National Ave, Garage A",
+    "locality": "Arlington",
+    "region": "VA",
+    "postalCode": "22202"
+   },
+   "phone": "+1 844-648-1607",
+   "facts": [
+    {
+     "label": "Getting there",
+     "value": "Counters are on the first floor of Parking 1 (Terminal Garage 1). Ride the Airport Shuttle to \"Rental Car/Parking\" and get off at the Parking 1/Rental Car stop (Terminal 1: middle curb between Doors 1 and 2; Terminal 2: first curb near Doors 3 and 8), or walk about 10–15 minutes following signs to Parking 1 (per the airport page)"
+    },
+    {
+     "label": "Returns",
+     "value": "After-hours return available: follow signs for Rental Car Return and leave the keys on the dashboard with the doors unlocked (per National page)"
+    },
+    {
+     "label": "Services",
+     "value": "Emerald Aisle and Drop & Go listed as available (per National page)"
+    }
+   ],
+   "notes": "National's page gives the address as 2500 National Ave, Garage A. Counter hours were not shown on the page we could read, so call before a late arrival.",
+   "sources": [
+    {
+     "label": "Reagan National rental cars page (companies, phone numbers, shuttle stops)",
+     "url": "https://www.flyreagan.com/parking-transportation/rental-cars"
+    },
+    {
+     "label": "National DCA location page",
+     "url": "https://www.nationalcar.com/en/car-rental-locations/us/va/washington-reagan-national-airport-16v5.html"
+    }
+   ],
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "name": "SIXT — DCA Parking 1 (Garage A)",
+   "website": "https://www.sixt.com/car-rental/usa/washington-dc/washington-national-airport/",
+   "address": {
+    "street": "2500 National Avenue, Parking Garage A",
+    "locality": "Arlington",
+    "region": "VA",
+    "postalCode": "22202"
+   },
+   "phone": "888-749-8227",
+   "hours": "Mon–Sun and public holidays 07:00–00:00 (per SIXT branch page)",
+   "facts": [
+    {
+     "label": "Getting there",
+     "value": "Counters are on the first floor of Parking 1 (Terminal Garage 1). Ride the Airport Shuttle to \"Rental Car/Parking\" and get off at the Parking 1/Rental Car stop (Terminal 1: middle curb between Doors 1 and 2; Terminal 2: first curb near Doors 3 and 8), or walk about 10–15 minutes following signs to Parking 1 (per the airport page)"
+    },
+    {
+     "label": "Counter",
+     "value": "Level one; customers with a QR code can go straight to level two to collect keys (per SIXT branch page)"
+    },
+    {
+     "label": "Returns",
+     "value": "Follow signs to \"SIXT Rental Car Return\" and pull into the SIXT Car Return lane. SIXT says returns outside opening hours are possible between midnight and 4:00 a.m. (per SIXT branch page)"
+    }
+   ],
+   "notes": "Phone is the number on the airport page.",
+   "sources": [
+    {
+     "label": "Reagan National rental cars page (companies, phone numbers, shuttle stops)",
+     "url": "https://www.flyreagan.com/parking-transportation/rental-cars"
+    },
+    {
+     "label": "SIXT DCA branch page",
+     "url": "https://www.sixt.com/car-rental/usa/washington-dc/washington-national-airport/"
+    }
+   ],
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "name": "Thrifty — DCA Parking 1 (Garage 1)",
+   "website": "https://www.thrifty.com/",
+   "locationNote": "First floor of Parking 1 (Terminal Garage 1), Reagan National Airport, Arlington, VA",
+   "phone": "800-541-7044",
+   "facts": [
+    {
+     "label": "Getting there",
+     "value": "Counters are on the first floor of Parking 1 (Terminal Garage 1). Ride the Airport Shuttle to \"Rental Car/Parking\" and get off at the Parking 1/Rental Car stop (Terminal 1: middle curb between Doors 1 and 2; Terminal 2: first curb near Doors 3 and 8), or walk about 10–15 minutes following signs to Parking 1 (per the airport page)"
+    }
+   ],
+   "notes": "Listed on the airport's rental cars page as an on-airport brand (phone from that page). Counter hours were not confirmed on a company page we could read, so call before a late arrival.",
+   "sources": [
+    {
+     "label": "Reagan National rental cars page (companies, phone numbers, shuttle stops)",
+     "url": "https://www.flyreagan.com/parking-transportation/rental-cars"
+    }
+   ],
+   "lastChecked": "2026-12-12"
+  }
+ ],
+ "tips": [
+  "Landing late? SIXT lists hours until midnight, Avis until 11:00 PM and Budget until 10:00 PM at DCA (checked December 12, 2026). Avis and Budget say their shuttles do not run for flights arriving after closing.",
+  "Avis and Budget at DCA serve airline passengers only; their pages send walk-up and local renters to the Fashion Center at Pentagon City location, 1100 S Hayes St.",
+  "Don't board the airport shuttle for Avis or Budget: they use their own branded shuttle to the lot at 2600 Richmond Highway.",
+  "Uber, Lyft and Alto cannot enter the rental car area; the airport says their pick-up/drop-off zone is across from the Rental Car Shuttle Bus shelter on National Avenue.",
+  "Washington Dulles (IAD) is a separate airport with its own rental counters; this page covers Reagan National only."
+ ],
+ "faqs": [
+  {
+   "q": "Where are the rental cars at Reagan National Airport?",
+   "a": "On-airport counters are on the first floor of Parking 1 (Terminal Garage 1). Take the Airport Shuttle to the Parking 1/Rental Car stop or walk about 10–15 minutes from Terminals 1 and 2. Avis and Budget are off-airport and run their own shuttle (per the airport page, checked December 12, 2026)."
+  },
+  {
+   "q": "Which rental car companies are at DCA?",
+   "a": "The airport lists Alamo, Dollar, Enterprise, Hertz, National, Thrifty and SIXT on-airport, and Avis and Budget off-airport."
+  },
+  {
+   "q": "Is any rental counter at DCA open 24 hours?",
+   "a": "None of the company pages we could read list 24-hour hours. SIXT lists 7:00 to midnight, Avis 7:00 AM–11:00 PM and Budget 7:00 AM–10:00 PM (checked December 12, 2026). National's page lists after-hours returns. Call your company before a late arrival."
+  }
+ ]
+}
