@@ -1,0 +1,270 @@
+{
+ "city": "Philadelphia",
+ "state": "PA",
+ "stateName": "Pennsylvania",
+ "citySlug": "philadelphia",
+ "lastUpdated": "2026-12-13",
+ "metaDescription": "Philadelphia International (PHL) rental cars: the 8 brands plus Turo listed by the airport, Zone 2 shuttle pickup, and published hours for Avis (24 hours), Budget and SIXT, dated.",
+ "intro": "This page covers Philadelphia International Airport (PHL). The airport lists Alamo, Avis, Budget, Dollar, Enterprise, Hertz, National and SIXT, plus Turo. There is no counter in the terminals: every company runs its own free shuttle from Zone 2 on Arrivals Road, outside baggage claim. Avis lists 24-hour hours; Budget lists 6:00 AM to midnight and SIXT 6:00 to midnight, checked December 13, 2026.",
+ "listings": [
+  {
+   "name": "Alamo — PHL",
+   "website": "https://www.alamo.com/",
+   "locationNote": "Off-terminal rental lot reached by company shuttle from Zone 2, Arrivals Road, Philadelphia International Airport, Philadelphia, PA",
+   "phone": "215-492-3960",
+   "facts": [
+    {
+     "label": "Getting there",
+     "value": "Free company shuttle from Zone 2 on Arrivals Road, outside every baggage claim (per the airport page)"
+    }
+   ],
+   "notes": "Listed on the airport's rental car page (phone from that page). Counter hours were not confirmed on a company page we could read, so call before a late arrival.",
+   "sources": [
+    {
+     "label": "Philadelphia International Airport rental car information page (companies, phone numbers, Zone 2 shuttles)",
+     "url": "https://www.phl.org/getting-around/rental-car-information"
+    }
+   ],
+   "lastChecked": "2026-12-13"
+  },
+  {
+   "name": "Avis — PHL",
+   "website": "https://www.avis.com/en/locations/nam/us/pa/philadelphia/phl",
+   "address": {
+    "street": "1 Arrivals Rd",
+    "locality": "Philadelphia",
+    "region": "PA",
+    "postalCode": "19153"
+   },
+   "phone": "215-492-0900",
+   "hours": "Sun–Sat open 24 hours (per Avis location page)",
+   "facts": [
+    {
+     "label": "Getting there",
+     "value": "From baggage claim, go outside to Zone 2 and board the Avis shuttle; Avis says the car rental facility is about a 4-minute ride on airport grounds"
+    },
+    {
+     "label": "Walk-up renters",
+     "value": "Follow airport signs for Rental Car Return to reach the Avis lot (per Avis page)"
+    },
+    {
+     "label": "Returns",
+     "value": "Avis lists 24-hour drop-off; after-hours keys go in the key drop box in the return area (per Avis page)"
+    },
+    {
+     "label": "Young renters",
+     "value": "Minimum age 21; Avis lists a $27 daily surcharge for renters under 25, as listed on Dec 13, 2026"
+    }
+   ],
+   "notes": "The only PHL brand we found listing 24-hour counter hours. Preferred renters can tell the shuttle driver and be taken to their assigned car (per Avis page).",
+   "sources": [
+    {
+     "label": "Philadelphia International Airport rental car information page (companies, phone numbers, Zone 2 shuttles)",
+     "url": "https://www.phl.org/getting-around/rental-car-information"
+    },
+    {
+     "label": "Avis PHL location page",
+     "url": "https://www.avis.com/en/locations/nam/us/pa/philadelphia/phl"
+    }
+   ],
+   "lastChecked": "2026-12-13"
+  },
+  {
+   "name": "Budget — PHL",
+   "website": "https://www.budget.com/en/locations/us/pa/philadelphia/phl",
+   "address": {
+    "street": "1 Arrivals Rd",
+    "locality": "Philadelphia",
+    "region": "PA",
+    "postalCode": "19153"
+   },
+   "phone": "800-527-0700",
+   "hours": "Sun–Sat 6:00 AM–12:00 AM (per Budget location page)",
+   "facts": [
+    {
+     "label": "Getting there",
+     "value": "From baggage claim, go outside to Zone 2 and board the Budget shuttle; Budget says the car rental facility is about a 4-minute ride"
+    },
+    {
+     "label": "Late-night shuttle",
+     "value": "Between 11:00 PM and 7:00 AM only one Budget shuttle runs, about every 15 to 30 minutes depending on the terminal (per Budget page)"
+    },
+    {
+     "label": "Returns",
+     "value": "Follow signs for Car Rental Returns; Budget says its check-in/return counter is open 24 hours (per Budget page)"
+    }
+   ],
+   "notes": "Phone is the number on the airport page.",
+   "sources": [
+    {
+     "label": "Philadelphia International Airport rental car information page (companies, phone numbers, Zone 2 shuttles)",
+     "url": "https://www.phl.org/getting-around/rental-car-information"
+    },
+    {
+     "label": "Budget PHL location page",
+     "url": "https://www.budget.com/en/locations/us/pa/philadelphia/phl"
+    }
+   ],
+   "lastChecked": "2026-12-13"
+  },
+  {
+   "name": "Dollar — PHL",
+   "website": "https://www.dollar.com/",
+   "locationNote": "Off-terminal rental lot reached by company shuttle from Zone 2, Arrivals Road, Philadelphia International Airport, Philadelphia, PA",
+   "phone": "800-800-4000",
+   "facts": [
+    {
+     "label": "Getting there",
+     "value": "Free company shuttle from Zone 2 on Arrivals Road, outside every baggage claim (per the airport page)"
+    }
+   ],
+   "notes": "Listed on the airport's rental car page (phone from that page). Counter hours were not confirmed on a company page we could read, so call before a late arrival.",
+   "sources": [
+    {
+     "label": "Philadelphia International Airport rental car information page (companies, phone numbers, Zone 2 shuttles)",
+     "url": "https://www.phl.org/getting-around/rental-car-information"
+    }
+   ],
+   "lastChecked": "2026-12-13"
+  },
+  {
+   "name": "Enterprise — PHL",
+   "website": "https://www.enterprise.com/",
+   "locationNote": "Off-terminal rental lot reached by company shuttle from Zone 2, Arrivals Road, Philadelphia International Airport, Philadelphia, PA",
+   "phone": "610-521-3700",
+   "facts": [
+    {
+     "label": "Getting there",
+     "value": "Free company shuttle from Zone 2 on Arrivals Road, outside every baggage claim (per the airport page)"
+    }
+   ],
+   "notes": "Listed on the airport's rental car page (phone from that page). Counter hours were not confirmed on a company page we could read, so call before a late arrival.",
+   "sources": [
+    {
+     "label": "Philadelphia International Airport rental car information page (companies, phone numbers, Zone 2 shuttles)",
+     "url": "https://www.phl.org/getting-around/rental-car-information"
+    }
+   ],
+   "lastChecked": "2026-12-13"
+  },
+  {
+   "name": "Hertz — PHL",
+   "website": "https://www.hertz.com/",
+   "locationNote": "Off-terminal rental lot reached by company shuttle from Zone 2, Arrivals Road, Philadelphia International Airport, Philadelphia, PA",
+   "phone": "215-492-7200",
+   "facts": [
+    {
+     "label": "Getting there",
+     "value": "Free company shuttle from Zone 2 on Arrivals Road, outside every baggage claim (per the airport page)"
+    }
+   ],
+   "notes": "Listed on the airport's rental car page (phone from that page). Counter hours were not confirmed on a company page we could read, so call before a late arrival.",
+   "sources": [
+    {
+     "label": "Philadelphia International Airport rental car information page (companies, phone numbers, Zone 2 shuttles)",
+     "url": "https://www.phl.org/getting-around/rental-car-information"
+    }
+   ],
+   "lastChecked": "2026-12-13"
+  },
+  {
+   "name": "National — PHL",
+   "website": "https://www.nationalcar.com/",
+   "locationNote": "Off-terminal rental lot reached by company shuttle from Zone 2, Arrivals Road, Philadelphia International Airport, Philadelphia, PA",
+   "phone": "800-227-7368",
+   "facts": [
+    {
+     "label": "Getting there",
+     "value": "Free company shuttle from Zone 2 on Arrivals Road, outside every baggage claim (per the airport page)"
+    }
+   ],
+   "notes": "Listed on the airport's rental car page (phone from that page). Counter hours were not confirmed on a company page we could read, so call before a late arrival.",
+   "sources": [
+    {
+     "label": "Philadelphia International Airport rental car information page (companies, phone numbers, Zone 2 shuttles)",
+     "url": "https://www.phl.org/getting-around/rental-car-information"
+    }
+   ],
+   "lastChecked": "2026-12-13"
+  },
+  {
+   "name": "SIXT — PHL (Island Avenue)",
+   "website": "https://www.sixt.com/car-rental/usa/philadelphia/philadelphia-intl-airport/",
+   "address": {
+    "street": "3601 Island Ave",
+    "locality": "Philadelphia",
+    "region": "PA",
+    "postalCode": "19153-3228"
+   },
+   "phone": "888-749-8227",
+   "hours": "Mon–Sun and public holidays 06:00–00:00 (per SIXT branch page)",
+   "facts": [
+    {
+     "label": "Getting there",
+     "value": "Go outside to Zone 2 (Rental Car Courtesy Shuttle) and board the orange SIXT shuttle; SIXT says buses run every 15 minutes and the 1.5-mile ride takes about 5 minutes"
+    },
+    {
+     "label": "Shuttle hours",
+     "value": "5:00 AM to 12:00 AM; shuttle assistance +1-267-216-7017 (per SIXT branch page)"
+    },
+    {
+     "label": "Returns",
+     "value": "Agents in the return area daily 6:00 AM to midnight; after midnight, park in the return area, lock the car and put the keys in the orange drop box by the front door (per SIXT branch page)"
+    }
+   ],
+   "notes": "Phone is the number on the airport page.",
+   "sources": [
+    {
+     "label": "Philadelphia International Airport rental car information page (companies, phone numbers, Zone 2 shuttles)",
+     "url": "https://www.phl.org/getting-around/rental-car-information"
+    },
+    {
+     "label": "SIXT PHL branch page",
+     "url": "https://www.sixt.com/car-rental/usa/philadelphia/philadelphia-intl-airport/"
+    }
+   ],
+   "lastChecked": "2026-12-13"
+  },
+  {
+   "name": "Turo — PHL",
+   "website": "https://www.Turo.com/",
+   "locationNote": "Peer-to-peer car sharing listed on the airport's rental car page, Philadelphia International Airport, Philadelphia, PA",
+   "phone": "(415) 965-4525",
+   "facts": [
+    {
+     "label": "Getting there",
+     "value": "Pickup arrangements are set by each Turo host; the airport page lists Turo but gives no pickup location"
+    }
+   ],
+   "notes": "Listed on the airport's rental car page (phone from that page). Turo is a car-sharing marketplace, not a counter; check the host's pickup instructions before you land.",
+   "sources": [
+    {
+     "label": "Philadelphia International Airport rental car information page (companies, phone numbers, Zone 2 shuttles)",
+     "url": "https://www.phl.org/getting-around/rental-car-information"
+    }
+   ],
+   "lastChecked": "2026-12-13"
+  }
+ ],
+ "tips": [
+  "Landing late? Avis lists 24-hour hours at PHL. Budget (6:00 AM–midnight) and SIXT (06:00–00:00) close at midnight, and the SIXT shuttle runs 5:00 AM to 12:00 AM (checked December 13, 2026).",
+  "All rental shuttles pick up at Zone 2 on Arrivals Road, outside baggage claim (per the airport page).",
+  "After 11:00 PM Budget runs a single shuttle, about every 15 to 30 minutes, so allow extra time (per Budget page).",
+  "SIXT is off airport at 3601 Island Avenue, about a 5-minute, 1.5-mile shuttle ride; after midnight, returns go in the orange key drop box by the front door.",
+  "Avis lists a $27 daily surcharge for renters aged 21–24, as listed on December 13, 2026."
+ ],
+ "faqs": [
+  {
+   "q": "Where are the rental cars at Philadelphia airport?",
+   "a": "There are no counters in the terminals. Each company runs a free shuttle from Zone 2 on Arrivals Road, outside every baggage claim; Avis and Budget say the ride takes about 4 minutes and SIXT about 5 minutes (checked December 13, 2026)."
+  },
+  {
+   "q": "Which rental car companies are at PHL?",
+   "a": "The airport lists Alamo, Avis, Budget, Dollar, Enterprise, Hertz, National and SIXT, plus the car-sharing service Turo."
+  },
+  {
+   "q": "Is any rental counter at PHL open 24 hours?",
+   "a": "Avis lists 24-hour hours at PHL. Budget lists 6:00 AM to midnight (its return counter is open 24 hours) and SIXT lists 06:00 to midnight, checked December 13, 2026. We could not read hours for the other brands on an official page, so call before a late arrival."
+  }
+ ]
+}
