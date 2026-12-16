@@ -1,0 +1,385 @@
+{
+  "city": "Boston",
+  "state": "MA",
+  "stateName": "Massachusetts",
+  "citySlug": "boston",
+  "lastUpdated": "2026-12-15",
+  "metaDescription": "Boston Logan (BOS) rental cars: the 11 companies Massport lists for the Rental Car Center at 15 Transportation Way, phone numbers, posted hours, which counters are open 24 hours, and the free shuttle routes.",
+  "intro": "This page covers Boston Logan International Airport (BOS). Rental cars are not at the terminals: Massport says they are in the consolidated Rental Car Center (RCC) at 15 Transportation Way, East Boston, MA 02128. Take the free On-Airport Shuttle (Routes 22, 33 or 55) from the lower-level curb of any terminal; Massport says RCC shuttles generally run every 5 to 6 minutes. Massport lists 11 rental partners. Avis and Budget list their counters as open 24 hours, SIXT is open 6:00 a.m. to 1:00 a.m., and Payless 7:00 a.m. to 11:00 p.m. Hours come from each company's own location page, checked on December 15, 2026. They are not live availability.",
+  "listings": [
+    {
+      "name": "Avis — Boston Logan Rental Car Center",
+      "website": "https://www.avis.com/en/locations/nam/us/ma/boston/bos",
+      "address": {
+        "street": "15 Transportation Way",
+        "locality": "East Boston",
+        "region": "MA",
+        "postalCode": "02128"
+      },
+      "phone": "(800) 230-4898 (Massport page); location (617) 568-6600",
+      "hours": "Open 24 hours, Sunday–Saturday, with 24-hour drop-off (per Avis location page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Free Massport On-Airport Shuttle Routes 22, 33 or 55 from the lower-level terminal curbs; Massport says RCC shuttles generally run every 5 to 6 minutes"
+        },
+        {
+          "label": "Young renters",
+          "value": "Minimum age 21; Avis lists a $27 daily surcharge for renters under 25, as listed on Dec 15, 2026"
+        },
+        {
+          "label": "Tolls",
+          "value": "Avis recommends its e-Toll service in Boston"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Massport Boston Logan rental cars page (Rental Car Center address, shuttle routes, rental partners and phone numbers)",
+          "url": "https://www.massport.com/logan-airport/getting-to-logan/car-rentals"
+        },
+        {
+          "label": "Avis BOS location page",
+          "url": "https://www.avis.com/en/locations/nam/us/ma/boston/bos"
+        }
+      ],
+      "lastChecked": "2026-12-15"
+    },
+    {
+      "name": "Budget — Boston Logan Rental Car Center",
+      "website": "https://www.budget.com/en/locations/us/ma/boston/bos",
+      "address": {
+        "street": "15 Transportation Way",
+        "locality": "East Boston",
+        "region": "MA",
+        "postalCode": "02128"
+      },
+      "phone": "(800) 218-7992 (Massport page); location (617) 568-6601",
+      "hours": "Open 24 hours, Sunday–Saturday (per Budget location page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Free Massport On-Airport Shuttle Routes 22, 33 or 55 from the lower-level terminal curbs; Massport says RCC shuttles generally run every 5 to 6 minutes"
+        },
+        {
+          "label": "Young renters",
+          "value": "Must be 21; Budget lists a $27 daily surcharge under 25, as listed on Dec 15, 2026"
+        },
+        {
+          "label": "After-hours returns",
+          "value": "Budget lists this location as a key-drop location"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Massport Boston Logan rental cars page (Rental Car Center address, shuttle routes, rental partners and phone numbers)",
+          "url": "https://www.massport.com/logan-airport/getting-to-logan/car-rentals"
+        },
+        {
+          "label": "Budget BOS location page",
+          "url": "https://www.budget.com/en/locations/us/ma/boston/bos"
+        }
+      ],
+      "lastChecked": "2026-12-15"
+    },
+    {
+      "name": "Payless — Boston Logan Rental Car Center",
+      "website": "https://www.paylesscar.com/en/locations/us/ma/boston/bos",
+      "address": {
+        "street": "15 Transportation Way",
+        "locality": "East Boston",
+        "region": "MA",
+        "postalCode": "02128"
+      },
+      "phone": "(800) 729-5377 (Massport page); location (617) 561-0139",
+      "hours": "Sunday–Saturday 7:00 a.m. to 11:00 p.m. (per Payless location page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Free Massport On-Airport Shuttle Routes 22, 33 or 55 from the lower-level terminal curbs; Massport says RCC shuttles generally run every 5 to 6 minutes"
+        }
+      ],
+      "notes": "Closed for pickups from 11:00 p.m. to 7:00 a.m.",
+      "sources": [
+        {
+          "label": "Massport Boston Logan rental cars page (Rental Car Center address, shuttle routes, rental partners and phone numbers)",
+          "url": "https://www.massport.com/logan-airport/getting-to-logan/car-rentals"
+        },
+        {
+          "label": "Payless BOS location page",
+          "url": "https://www.paylesscar.com/en/locations/us/ma/boston/bos"
+        }
+      ],
+      "lastChecked": "2026-12-15"
+    },
+    {
+      "name": "SIXT — Boston Logan Rental Car Center",
+      "website": "https://www.sixt.com/car-rental/usa/boston/boston-int-airport/",
+      "address": {
+        "street": "15 Transportation Way",
+        "locality": "East Boston",
+        "region": "MA",
+        "postalCode": "02128"
+      },
+      "phone": "(888) 749-8227",
+      "hours": "Daily 6:00 a.m. to 1:00 a.m., including public holidays; 24-hour returns (per SIXT branch page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Free Massport On-Airport Shuttle Routes 22, 33 or 55 from the lower-level terminal curbs; Massport says RCC shuttles generally run every 5 to 6 minutes"
+        },
+        {
+          "label": "Counter",
+          "value": "Level 2 of the Rental Car Center, far right corner of the rental counters (per SIXT page)"
+        },
+        {
+          "label": "Returns",
+          "value": "SIXT has its own return entrance on the opposite side of the building; after hours, drop the key in the Key Drop Box (per SIXT page)"
+        }
+      ],
+      "notes": "Closed for pickups from 1:00 to 6:00 a.m. SIXT lists its branch address as 100 Tomahawk Dr, Boston, MA 02128.",
+      "sources": [
+        {
+          "label": "Massport Boston Logan rental cars page (Rental Car Center address, shuttle routes, rental partners and phone numbers)",
+          "url": "https://www.massport.com/logan-airport/getting-to-logan/car-rentals"
+        },
+        {
+          "label": "SIXT Boston Airport branch page",
+          "url": "https://www.sixt.com/car-rental/usa/boston/boston-int-airport/"
+        }
+      ],
+      "lastChecked": "2026-12-15"
+    },
+    {
+      "name": "Enterprise — Boston Logan Rental Car Center",
+      "website": "https://www.enterprise.com/en/car-rental-locations/us/ma/boston-logan-international-airport-10y1.html",
+      "address": {
+        "street": "15 Transportation Way",
+        "locality": "East Boston",
+        "region": "MA",
+        "postalCode": "02128"
+      },
+      "phone": "(800) 266-9289 (Massport page); location +1 833-230-5695",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Free Massport On-Airport Shuttle Routes 22, 33 or 55 from the lower-level terminal curbs; Massport says RCC shuttles generally run every 5 to 6 minutes"
+        },
+        {
+          "label": "After-hours returns",
+          "value": "Available (per Enterprise location page)"
+        },
+        {
+          "label": "Kiosks",
+          "value": "Self-service kiosks at this location (per Enterprise page)"
+        },
+        {
+          "label": "Canada",
+          "value": "Enterprise allows travel into Canada for renters 25 and older with a credit card, Economy through Full Size cars and minivans"
+        }
+      ],
+      "notes": "Enterprise's page did not show opening hours when checked; call to confirm.",
+      "sources": [
+        {
+          "label": "Massport Boston Logan rental cars page (Rental Car Center address, shuttle routes, rental partners and phone numbers)",
+          "url": "https://www.massport.com/logan-airport/getting-to-logan/car-rentals"
+        },
+        {
+          "label": "Enterprise BOS location page",
+          "url": "https://www.enterprise.com/en/car-rental-locations/us/ma/boston-logan-international-airport-10y1.html"
+        }
+      ],
+      "lastChecked": "2026-12-15"
+    },
+    {
+      "name": "National — Boston Logan Rental Car Center",
+      "website": "https://www.nationalcar.com/en/car-rental-locations/us/ma/boston-logan-international-airport-10y2.html",
+      "address": {
+        "street": "15 Transportation Way",
+        "locality": "East Boston",
+        "region": "MA",
+        "postalCode": "02128"
+      },
+      "phone": "(844) 382-6875 (Massport page); location +1 833-230-5697",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Free Massport On-Airport Shuttle Routes 22, 33 or 55 from the lower-level terminal curbs; Massport says RCC shuttles generally run every 5 to 6 minutes"
+        },
+        {
+          "label": "After-hours returns",
+          "value": "Available; National also lists Drop & Go and Emerald Aisle at this location"
+        }
+      ],
+      "notes": "National's page did not show opening hours when checked; call to confirm.",
+      "sources": [
+        {
+          "label": "Massport Boston Logan rental cars page (Rental Car Center address, shuttle routes, rental partners and phone numbers)",
+          "url": "https://www.massport.com/logan-airport/getting-to-logan/car-rentals"
+        },
+        {
+          "label": "National BOS location page",
+          "url": "https://www.nationalcar.com/en/car-rental-locations/us/ma/boston-logan-international-airport-10y2.html"
+        }
+      ],
+      "lastChecked": "2026-12-15"
+    },
+    {
+      "name": "Alamo — Boston Logan Rental Car Center",
+      "website": "https://www.alamo.com/en/car-rental-locations/us/ma/boston-logan-international-airport-10y3.html",
+      "address": {
+        "street": "15 Transportation Way",
+        "locality": "East Boston",
+        "region": "MA",
+        "postalCode": "02128"
+      },
+      "phone": "(800) 354-6962 (Massport page); location +1 833-230-5696",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Free Massport On-Airport Shuttle Routes 22, 33 or 55 from the lower-level terminal curbs; Massport says RCC shuttles generally run every 5 to 6 minutes"
+        },
+        {
+          "label": "After-hours returns",
+          "value": "Alamo's rental policies say after-hours drop service is not available at this location"
+        },
+        {
+          "label": "Kiosks",
+          "value": "Self-service kiosk and Skip the Counter (per Alamo page)"
+        }
+      ],
+      "notes": "Alamo's page did not show opening hours when checked; call to confirm.",
+      "sources": [
+        {
+          "label": "Massport Boston Logan rental cars page (Rental Car Center address, shuttle routes, rental partners and phone numbers)",
+          "url": "https://www.massport.com/logan-airport/getting-to-logan/car-rentals"
+        },
+        {
+          "label": "Alamo BOS location page",
+          "url": "https://www.alamo.com/en/car-rental-locations/us/ma/boston-logan-international-airport-10y3.html"
+        }
+      ],
+      "lastChecked": "2026-12-15"
+    },
+    {
+      "name": "Hertz — Boston Logan Rental Car Center",
+      "website": "https://www.hertz.com/",
+      "address": {
+        "street": "15 Transportation Way",
+        "locality": "East Boston",
+        "region": "MA",
+        "postalCode": "02128"
+      },
+      "phone": "(800) 654-3131 (Massport page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Free Massport On-Airport Shuttle Routes 22, 33 or 55 from the lower-level terminal curbs; Massport says RCC shuttles generally run every 5 to 6 minutes"
+        }
+      ],
+      "notes": "Hours not published on a page we could read; call to confirm.",
+      "sources": [
+        {
+          "label": "Massport Boston Logan rental cars page (Rental Car Center address, shuttle routes, rental partners and phone numbers)",
+          "url": "https://www.massport.com/logan-airport/getting-to-logan/car-rentals"
+        }
+      ],
+      "lastChecked": "2026-12-15"
+    },
+    {
+      "name": "Dollar — Boston Logan Rental Car Center",
+      "website": "https://www.dollar.com/",
+      "address": {
+        "street": "15 Transportation Way",
+        "locality": "East Boston",
+        "region": "MA",
+        "postalCode": "02128"
+      },
+      "phone": "(800) 800-5252 (Massport page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Free Massport On-Airport Shuttle Routes 22, 33 or 55 from the lower-level terminal curbs; Massport says RCC shuttles generally run every 5 to 6 minutes"
+        }
+      ],
+      "notes": "Hours not published on a page we could read; call to confirm.",
+      "sources": [
+        {
+          "label": "Massport Boston Logan rental cars page (Rental Car Center address, shuttle routes, rental partners and phone numbers)",
+          "url": "https://www.massport.com/logan-airport/getting-to-logan/car-rentals"
+        }
+      ],
+      "lastChecked": "2026-12-15"
+    },
+    {
+      "name": "Thrifty — Boston Logan Rental Car Center",
+      "website": "https://www.thrifty.com/",
+      "address": {
+        "street": "15 Transportation Way",
+        "locality": "East Boston",
+        "region": "MA",
+        "postalCode": "02128"
+      },
+      "phone": "(800) 334-1705 (Massport page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Free Massport On-Airport Shuttle Routes 22, 33 or 55 from the lower-level terminal curbs; Massport says RCC shuttles generally run every 5 to 6 minutes"
+        }
+      ],
+      "notes": "Hours not published on a page we could read; call to confirm.",
+      "sources": [
+        {
+          "label": "Massport Boston Logan rental cars page (Rental Car Center address, shuttle routes, rental partners and phone numbers)",
+          "url": "https://www.massport.com/logan-airport/getting-to-logan/car-rentals"
+        }
+      ],
+      "lastChecked": "2026-12-15"
+    },
+    {
+      "name": "Zipcar — Boston Logan Rental Car Center",
+      "website": "https://www.zipcar.com/",
+      "address": {
+        "street": "15 Transportation Way",
+        "locality": "East Boston",
+        "region": "MA",
+        "postalCode": "02128"
+      },
+      "phone": "(866) 494-7227 (Massport page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Free Massport On-Airport Shuttle Routes 22, 33 or 55 from the lower-level terminal curbs; Massport says RCC shuttles generally run every 5 to 6 minutes"
+        }
+      ],
+      "notes": "Zipcar is a membership car-sharing service; Massport lists it among Logan's rental car partners.",
+      "sources": [
+        {
+          "label": "Massport Boston Logan rental cars page (Rental Car Center address, shuttle routes, rental partners and phone numbers)",
+          "url": "https://www.massport.com/logan-airport/getting-to-logan/car-rentals"
+        }
+      ],
+      "lastChecked": "2026-12-15"
+    }
+  ],
+  "tips": [
+    "Landing after 1:00 a.m.? Only Avis and Budget list 24-hour counters at Logan (checked December 15, 2026). SIXT is open 6:00 a.m. to 1:00 a.m. and Payless 7:00 a.m. to 11:00 p.m.",
+    "From Terminals A and B take Route 22; from Terminals C and E take Route 33; Route 55 also serves the Rental Car Center. Look for 'Shuttle Bus' on the lower-level curb.",
+    "Alamo's Logan page says after-hours drop service is not available, while Enterprise and National list after-hours returns as available.",
+    "SIXT has its own return entrance on the far side of the Rental Car Center; follow the SIXT Return signs and stay in the left lane on approach.",
+    "Massachusetts tolls are all electronic, so ask about the company's toll program before you drive off."
+  ],
+  "faqs": [
+    {
+      "q": "Where are the rental cars at Boston Logan airport?",
+      "a": "At the Rental Car Center, 15 Transportation Way, East Boston, MA 02128. Free Massport shuttles (Routes 22, 33 and 55) run from the terminals' lower-level curbs, generally every 5 to 6 minutes."
+    },
+    {
+      "q": "Which rental car companies are at Logan?",
+      "a": "Massport lists Alamo, Avis, Budget, Dollar, Enterprise, Hertz, National, Payless, SIXT, Thrifty and Zipcar (checked December 15, 2026)."
+    },
+    {
+      "q": "Which rental car counters at Logan are open 24 hours?",
+      "a": "Avis and Budget list their Logan counters as open 24 hours on their location pages (checked December 15, 2026). SIXT closes at 1:00 a.m. and Payless at 11:00 p.m."
+    }
+  ]
+}
