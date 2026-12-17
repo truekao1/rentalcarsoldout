@@ -1,0 +1,360 @@
+{
+  "city": "Seattle",
+  "state": "WA",
+  "stateName": "Washington",
+  "citySlug": "seattle",
+  "lastUpdated": "2026-12-16",
+  "metaDescription": "Seattle–Tacoma (SEA) rental cars: the 12 companies the Port of Seattle lists, the Rental Car Facility at 3150 S. 160th St. in SeaTac, the free 24-hour shuttle, phone numbers and posted hours, including which counter is open 24 hours.",
+  "intro": "This page covers Seattle–Tacoma International Airport (SEA). There are no rental counters at the terminal: the Port of Seattle says all rental car companies operate from an off-site Rental Car Facility at 3150 S. 160th St., SeaTac, WA 98188. Free shuttles leave from the lower drive outside baggage claim, at the north end near Alaska Airlines and the south end near the international airlines, and the Port says they run 24 hours a day, 365 days a year; the ride is about five minutes. The Port lists 12 companies. Budget lists its counter as open 24 hours, SIXT is open 6:00 a.m. to 1:00 a.m., and Payless 9:00 a.m. to 9 or 10 p.m. Rent-A-Wreck is off-site and closed on weekends. Hours come from each company's own location page, checked on December 16, 2026. They are not live availability.",
+  "listings": [
+    {
+      "name": "Alamo — SEA Rental Car Facility",
+      "website": "https://www.alamo.com/en_US/car-rental/home.html",
+      "address": {
+        "street": "3150 S. 160th St.",
+        "locality": "SeaTac",
+        "region": "WA",
+        "postalCode": "98188"
+      },
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Free Rental Car Facility shuttle from the lower drive outside baggage claim (north end near Alaska Airlines, south end near the international airlines); the Port says shuttles run 24 hours a day, 365 days a year"
+        }
+      ],
+      "notes": "Hours not published on a page we could read; call to confirm.",
+      "sources": [
+        {
+          "label": "Port of Seattle SEA rental cars page (Rental Car Facility address, 24-hour shuttle, rental companies and phone numbers)",
+          "url": "https://www.portseattle.org/sea/ground-transportation/rental-car"
+        }
+      ],
+      "lastChecked": "2026-12-16"
+    },
+    {
+      "name": "Avis — SEA Rental Car Facility",
+      "website": "https://www.avis.com/en/locations/nam/us/wa/seatac/sea",
+      "address": {
+        "street": "3150 S. 160th St.",
+        "locality": "SeaTac",
+        "region": "WA",
+        "postalCode": "98188"
+      },
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Free Rental Car Facility shuttle from the lower drive outside baggage claim (north end near Alaska Airlines, south end near the international airlines); the Port says shuttles run 24 hours a day, 365 days a year"
+        }
+      ],
+      "notes": "The Avis SEA location page the Port links to did not load when checked (it redirected in a loop), so hours are not shown here; call to confirm.",
+      "sources": [
+        {
+          "label": "Port of Seattle SEA rental cars page (Rental Car Facility address, 24-hour shuttle, rental companies and phone numbers)",
+          "url": "https://www.portseattle.org/sea/ground-transportation/rental-car"
+        }
+      ],
+      "lastChecked": "2026-12-16"
+    },
+    {
+      "name": "Budget — SEA Rental Car Facility",
+      "website": "https://www.budget.com/en/locations/us/wa/seattle/sea",
+      "address": {
+        "street": "3150 S. 160th St.",
+        "locality": "SeaTac",
+        "region": "WA",
+        "postalCode": "98188"
+      },
+      "phone": "1-800-527-7000 (local reservations, Port page); location (206) 444-7510",
+      "hours": "Sunday–Saturday, open 24 hours (per Budget location page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Free Rental Car Facility shuttle from the lower drive outside baggage claim (north end near Alaska Airlines, south end near the international airlines); the Port says shuttles run 24 hours a day, 365 days a year"
+        },
+        {
+          "label": "After-hours returns",
+          "value": "Park in the car return area on Level 1 of the parking garage and leave the completed contract and keys in the key drop box at the return counter (per Budget page)"
+        },
+        {
+          "label": "Counter",
+          "value": "Take the escalator to Level 2 of the Rental Car Facility (per Budget page)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Port of Seattle SEA rental cars page (Rental Car Facility address, 24-hour shuttle, rental companies and phone numbers)",
+          "url": "https://www.portseattle.org/sea/ground-transportation/rental-car"
+        },
+        {
+          "label": "Budget SEA location page",
+          "url": "https://www.budget.com/en/locations/us/wa/seattle/sea"
+        }
+      ],
+      "lastChecked": "2026-12-16"
+    },
+    {
+      "name": "Dollar — SEA Rental Car Facility",
+      "website": "https://www.dollar.com/",
+      "address": {
+        "street": "3150 S. 160th St.",
+        "locality": "SeaTac",
+        "region": "WA",
+        "postalCode": "98188"
+      },
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Free Rental Car Facility shuttle from the lower drive outside baggage claim (north end near Alaska Airlines, south end near the international airlines); the Port says shuttles run 24 hours a day, 365 days a year"
+        }
+      ],
+      "notes": "Hours not published on a page we could read; call to confirm.",
+      "sources": [
+        {
+          "label": "Port of Seattle SEA rental cars page (Rental Car Facility address, 24-hour shuttle, rental companies and phone numbers)",
+          "url": "https://www.portseattle.org/sea/ground-transportation/rental-car"
+        }
+      ],
+      "lastChecked": "2026-12-16"
+    },
+    {
+      "name": "Enterprise — SEA Rental Car Facility",
+      "website": "https://www.enterprise.com/",
+      "address": {
+        "street": "3150 S. 160th St.",
+        "locality": "SeaTac",
+        "region": "WA",
+        "postalCode": "98188"
+      },
+      "phone": "(206) 246-1953 (Port page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Free Rental Car Facility shuttle from the lower drive outside baggage claim (north end near Alaska Airlines, south end near the international airlines); the Port says shuttles run 24 hours a day, 365 days a year"
+        }
+      ],
+      "notes": "Hours not published on a page we could read; call to confirm.",
+      "sources": [
+        {
+          "label": "Port of Seattle SEA rental cars page (Rental Car Facility address, 24-hour shuttle, rental companies and phone numbers)",
+          "url": "https://www.portseattle.org/sea/ground-transportation/rental-car"
+        }
+      ],
+      "lastChecked": "2026-12-16"
+    },
+    {
+      "name": "Fox Rent A Car — SEA Rental Car Facility",
+      "website": "https://www.foxrentacar.com/en/locations.html",
+      "address": {
+        "street": "3150 S. 160th St.",
+        "locality": "SeaTac",
+        "region": "WA",
+        "postalCode": "98188"
+      },
+      "phone": "(800) 225-4369 (Port page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Free Rental Car Facility shuttle from the lower drive outside baggage claim (north end near Alaska Airlines, south end near the international airlines); the Port says shuttles run 24 hours a day, 365 days a year"
+        }
+      ],
+      "notes": "Hours not published on a page we could read; call to confirm.",
+      "sources": [
+        {
+          "label": "Port of Seattle SEA rental cars page (Rental Car Facility address, 24-hour shuttle, rental companies and phone numbers)",
+          "url": "https://www.portseattle.org/sea/ground-transportation/rental-car"
+        }
+      ],
+      "lastChecked": "2026-12-16"
+    },
+    {
+      "name": "Hertz — SEA Rental Car Facility",
+      "website": "https://www.hertz.com/rentacar/reservation/",
+      "address": {
+        "street": "3150 S. 160th St.",
+        "locality": "SeaTac",
+        "region": "WA",
+        "postalCode": "98188"
+      },
+      "phone": "1-800-654-3131 (Port page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Free Rental Car Facility shuttle from the lower drive outside baggage claim (north end near Alaska Airlines, south end near the international airlines); the Port says shuttles run 24 hours a day, 365 days a year"
+        }
+      ],
+      "notes": "Hours not published on a page we could read; call to confirm.",
+      "sources": [
+        {
+          "label": "Port of Seattle SEA rental cars page (Rental Car Facility address, 24-hour shuttle, rental companies and phone numbers)",
+          "url": "https://www.portseattle.org/sea/ground-transportation/rental-car"
+        }
+      ],
+      "lastChecked": "2026-12-16"
+    },
+    {
+      "name": "National — SEA Rental Car Facility",
+      "website": "https://beta.nationalcar.com/en/home.html",
+      "address": {
+        "street": "3150 S. 160th St.",
+        "locality": "SeaTac",
+        "region": "WA",
+        "postalCode": "98188"
+      },
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Free Rental Car Facility shuttle from the lower drive outside baggage claim (north end near Alaska Airlines, south end near the international airlines); the Port says shuttles run 24 hours a day, 365 days a year"
+        }
+      ],
+      "notes": "Hours not published on a page we could read; call to confirm.",
+      "sources": [
+        {
+          "label": "Port of Seattle SEA rental cars page (Rental Car Facility address, 24-hour shuttle, rental companies and phone numbers)",
+          "url": "https://www.portseattle.org/sea/ground-transportation/rental-car"
+        }
+      ],
+      "lastChecked": "2026-12-16"
+    },
+    {
+      "name": "Payless — SEA Rental Car Facility",
+      "website": "https://www.paylesscar.com/en/locations/us/wa/seattle/sea",
+      "address": {
+        "street": "3150 S. 160th St.",
+        "locality": "SeaTac",
+        "region": "WA",
+        "postalCode": "98188"
+      },
+      "phone": "(206) 496-1174 (location page)",
+      "hours": "Sunday–Wednesday 9:00 a.m. to 9:00 p.m., Thursday–Friday 9:00 a.m. to 10:00 p.m., Saturday 9:00 a.m. to 9:00 p.m. (per Payless location page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Free Rental Car Facility shuttle from the lower drive outside baggage claim (north end near Alaska Airlines, south end near the international airlines); the Port says shuttles run 24 hours a day, 365 days a year"
+        },
+        {
+          "label": "Young renters",
+          "value": "Minimum age 21; Payless lists a $25 per day surcharge for renters 21 to 24, as listed on Dec 16, 2026"
+        }
+      ],
+      "notes": "The shortest posted hours at the facility; closed for pickups overnight.",
+      "sources": [
+        {
+          "label": "Port of Seattle SEA rental cars page (Rental Car Facility address, 24-hour shuttle, rental companies and phone numbers)",
+          "url": "https://www.portseattle.org/sea/ground-transportation/rental-car"
+        },
+        {
+          "label": "Payless SEA location page",
+          "url": "https://www.paylesscar.com/en/locations/us/wa/seattle/sea"
+        }
+      ],
+      "lastChecked": "2026-12-16"
+    },
+    {
+      "name": "SIXT — SEA Rental Car Facility",
+      "website": "https://www.sixt.com/car-rental/usa/seattle/seattle-tacoma-int-airport/",
+      "address": {
+        "street": "3150 S. 160th St.",
+        "locality": "SeaTac",
+        "region": "WA",
+        "postalCode": "98188"
+      },
+      "hours": "Daily 6:00 a.m. to 1:00 a.m., including public holidays; 24-hour returns (per SIXT branch page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Free Rental Car Facility shuttle from the lower drive outside baggage claim (north end near Alaska Airlines, south end near the international airlines); the Port says shuttles run 24 hours a day, 365 days a year"
+        },
+        {
+          "label": "Returns",
+          "value": "Follow the SIXT Return signs to Level 3; after hours, lock the car and use the SIXT key drop box (per SIXT page)"
+        }
+      ],
+      "notes": "Closed for pickups from 1:00 to 6:00 a.m.",
+      "sources": [
+        {
+          "label": "Port of Seattle SEA rental cars page (Rental Car Facility address, 24-hour shuttle, rental companies and phone numbers)",
+          "url": "https://www.portseattle.org/sea/ground-transportation/rental-car"
+        },
+        {
+          "label": "SIXT Seattle-Tacoma Airport branch page",
+          "url": "https://www.sixt.com/car-rental/usa/seattle/seattle-tacoma-int-airport/"
+        }
+      ],
+      "lastChecked": "2026-12-16"
+    },
+    {
+      "name": "Thrifty — SEA Rental Car Facility",
+      "website": "https://www.thrifty.com/",
+      "address": {
+        "street": "3150 S. 160th St.",
+        "locality": "SeaTac",
+        "region": "WA",
+        "postalCode": "98188"
+      },
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Free Rental Car Facility shuttle from the lower drive outside baggage claim (north end near Alaska Airlines, south end near the international airlines); the Port says shuttles run 24 hours a day, 365 days a year"
+        }
+      ],
+      "notes": "Hours not published on a page we could read; call to confirm.",
+      "sources": [
+        {
+          "label": "Port of Seattle SEA rental cars page (Rental Car Facility address, 24-hour shuttle, rental companies and phone numbers)",
+          "url": "https://www.portseattle.org/sea/ground-transportation/rental-car"
+        }
+      ],
+      "lastChecked": "2026-12-16"
+    },
+    {
+      "name": "Rent-A-Wreck (off-site) — SEA Rental Car Facility",
+      "website": "https://www.rentawreck.com/cheap-car-rental-seattle-WA.htm",
+      "address": {
+        "street": "3000 South 176th Street",
+        "locality": "SeaTac",
+        "region": "WA",
+        "postalCode": "98188"
+      },
+      "phone": "(206) 922-3713 (location page)",
+      "hours": "Monday–Friday 9:00 a.m. to 6:00 p.m.; closed Saturday and Sunday (per Rent-A-Wreck location page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "The Port says to take the Rental Car Facility shuttle and transfer to Rent-A-Wreck's own shuttle at the facility"
+        }
+      ],
+      "notes": "Not inside the Rental Car Facility, and closed on weekends.",
+      "sources": [
+        {
+          "label": "Port of Seattle SEA rental cars page (Rental Car Facility address, 24-hour shuttle, rental companies and phone numbers)",
+          "url": "https://www.portseattle.org/sea/ground-transportation/rental-car"
+        },
+        {
+          "label": "Rent-A-Wreck of Seattle location page",
+          "url": "https://www.rentawreck.com/cheap-car-rental-seattle-WA.htm"
+        }
+      ],
+      "lastChecked": "2026-12-16"
+    }
+  ],
+  "tips": [
+    "Landing after 1:00 a.m.? Budget is the only SEA counter we could confirm as open 24 hours (checked December 16, 2026). SIXT is open 6:00 a.m. to 1:00 a.m. and Payless closes at 9:00 p.m. most nights (10:00 p.m. Thursday and Friday).",
+    "Shuttle stops are on the lower drive outside baggage claim: north end near Alaska Airlines, south end near the international airlines. Going back, board the North or South terminal bus for your airline.",
+    "Rent-A-Wreck is not in the Rental Car Facility: ride the facility shuttle, then transfer to Rent-A-Wreck's own shuttle. It lists weekday hours only.",
+    "Returning a car? Follow the Rental Car Return signs to International Blvd / SR 99 south from I-5 or I-405, or to Air Cargo Rd from SR 509."
+  ],
+  "faqs": [
+    {
+      "q": "Where are the rental cars at Sea-Tac airport?",
+      "a": "At the Rental Car Facility, 3150 S. 160th St., SeaTac, WA 98188. Free shuttles run 24 hours a day from the lower drive outside baggage claim, and the ride is about five minutes."
+    },
+    {
+      "q": "Which rental car companies are at SEA?",
+      "a": "The Port of Seattle lists Alamo, Avis, Budget, Dollar, Enterprise, Fox, Hertz, National, Payless, Rent-A-Wreck, SIXT and Thrifty (checked December 16, 2026). Rent-A-Wreck is off-site and reached by a second shuttle."
+    },
+    {
+      "q": "Which rental car counters at Sea-Tac are open 24 hours?",
+      "a": "Budget lists its SEA counter as open 24 hours, Sunday to Saturday (checked December 16, 2026). SIXT closes at 1:00 a.m. Other companies' hours were not published on pages we could read, so call first."
+    }
+  ]
+}
