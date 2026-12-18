@@ -1,0 +1,417 @@
+{
+  "city": "Tampa",
+  "state": "FL",
+  "stateName": "Florida",
+  "citySlug": "tampa",
+  "lastUpdated": "2026-12-17",
+  "metaDescription": "Tampa International Airport (TPA) rental cars: the 14 on-airport companies in the Rental Car Center via the 24-hour SkyConnect train, phone numbers, and posted hours including 24-hour counters.",
+  "intro": "This page covers Tampa International Airport (TPA). All 14 on-airport rental car companies operate from the Rental Car Center (5405–5409 Airport Service Rd, Tampa, FL 33607), reached from the Main Terminal via the SkyConnect people-mover train. Tampa International Airport's FAQ says SkyConnect operates 24 hours a day, 7 days a week (with decreased frequency overnight) and takes a few minutes. Avis and Budget list their TPA counters as open 24 hours, SIXT is open 6:00 a.m. to 1:00 a.m. (with 24-hour returns), and Payless is open 5:00 a.m. to 1:00 a.m. TPA also lists 11 off-airport companies whose courtesy shuttles pick up at the remote curb adjacent to the Rental Car Center. Hours come from each company's own location page, checked on December 17, 2026. They are not live availability.",
+  "listings": [
+    {
+      "name": "Alamo — TPA Rental Car Center",
+      "website": "https://www.alamo.com/",
+      "address": {
+        "street": "5405 Airport Service Rd",
+        "locality": "Tampa",
+        "region": "FL",
+        "postalCode": "33607"
+      },
+      "phone": "(888) 826-6893; local (813) 396-4140 (per TPA page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take the SkyConnect train from the Main Terminal to the Rental Car Center (second stop); SkyConnect runs 24/7"
+        }
+      ],
+      "notes": "Hours not published on a page we could read; call to confirm.",
+      "sources": [
+        {
+          "label": "Tampa International Airport Ground Transportation page (on-airport rental companies and phone numbers)",
+          "url": "https://www.tampaairport.com/ground-transportation"
+        },
+        {
+          "label": "Tampa International Airport FAQ (24/7 SkyConnect train)",
+          "url": "https://www.tampaairport.com/about-us/airport-faq"
+        }
+      ],
+      "lastChecked": "2026-12-17"
+    },
+    {
+      "name": "Avis — TPA Rental Car Center",
+      "website": "https://www.avis.com/en/locations/us/fl/tampa/tpa",
+      "address": {
+        "street": "5409 Airport Service Rd",
+        "locality": "Tampa",
+        "region": "FL",
+        "postalCode": "33607"
+      },
+      "phone": "(800) 831-2847 (per TPA page); local (813) 396-3500",
+      "hours": "Sunday–Saturday, open 24 hours (per Avis location page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take the SkyConnect train from the Main Terminal to the Rental Car Center (~3–4 minutes); SkyConnect runs 24/7"
+        },
+        {
+          "label": "After-hours returns",
+          "value": "24-hour drop off; key drop box available in the return area (per Avis page)"
+        },
+        {
+          "label": "Preferred service",
+          "value": "Exit the SkyConnect train on the 4th floor and proceed to the 3rd floor for the Preferred counter (per Avis page)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Tampa International Airport Ground Transportation page",
+          "url": "https://www.tampaairport.com/ground-transportation"
+        },
+        {
+          "label": "Avis TPA location page",
+          "url": "https://www.avis.com/en/locations/us/fl/tampa/tpa"
+        }
+      ],
+      "lastChecked": "2026-12-17"
+    },
+    {
+      "name": "Budget — TPA Rental Car Center",
+      "website": "https://www.budget.com/en/locations/us/fl/tampa/tpa",
+      "address": {
+        "street": "5409 Airport Service Rd",
+        "locality": "Tampa",
+        "region": "FL",
+        "postalCode": "33607"
+      },
+      "phone": "(800) 527-0700 (per TPA page); local (813) 396-3126",
+      "hours": "Sunday–Saturday, open 24 hours (per Budget location page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take the SkyConnect train from the Main Terminal to the Rental Car Center (~3–4 minutes); SkyConnect runs 24/7"
+        },
+        {
+          "label": "After-hours returns",
+          "value": "Open 24 hours (per Budget page)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Tampa International Airport Ground Transportation page",
+          "url": "https://www.tampaairport.com/ground-transportation"
+        },
+        {
+          "label": "Budget TPA location page",
+          "url": "https://www.budget.com/en/locations/us/fl/tampa/tpa"
+        }
+      ],
+      "lastChecked": "2026-12-17"
+    },
+    {
+      "name": "Dollar — TPA Rental Car Center",
+      "website": "https://www.dollar.com/",
+      "address": {
+        "street": "5405 Airport Service Rd",
+        "locality": "Tampa",
+        "region": "FL",
+        "postalCode": "33607"
+      },
+      "phone": "(800) 800-4000; local (813) 396-3640 (per TPA page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take the SkyConnect train from the Main Terminal to the Rental Car Center (second stop); SkyConnect runs 24/7"
+        }
+      ],
+      "notes": "Hours not published on a page we could read; call to confirm.",
+      "sources": [
+        {
+          "label": "Tampa International Airport Ground Transportation page",
+          "url": "https://www.tampaairport.com/ground-transportation"
+        }
+      ],
+      "lastChecked": "2026-12-17"
+    },
+    {
+      "name": "Enterprise — TPA Rental Car Center",
+      "website": "https://www.enterprise.com/",
+      "address": {
+        "street": "5405 Airport Service Rd",
+        "locality": "Tampa",
+        "region": "FL",
+        "postalCode": "33607"
+      },
+      "phone": "(800) 736-8222; (833) 892-9213 (per TPA page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take the SkyConnect train from the Main Terminal to the Rental Car Center (second stop); SkyConnect runs 24/7"
+        }
+      ],
+      "notes": "Hours not published on a page we could read; call to confirm.",
+      "sources": [
+        {
+          "label": "Tampa International Airport Ground Transportation page",
+          "url": "https://www.tampaairport.com/ground-transportation"
+        }
+      ],
+      "lastChecked": "2026-12-17"
+    },
+    {
+      "name": "Hertz — TPA Rental Car Center",
+      "website": "https://www.hertz.com/",
+      "address": {
+        "street": "5405 Airport Service Rd",
+        "locality": "Tampa",
+        "region": "FL",
+        "postalCode": "33607"
+      },
+      "phone": "(800) 654-3131 (per TPA page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take the SkyConnect train from the Main Terminal to the Rental Car Center (second stop); SkyConnect runs 24/7"
+        }
+      ],
+      "notes": "Hours not published on a page we could read; call to confirm.",
+      "sources": [
+        {
+          "label": "Tampa International Airport Ground Transportation page",
+          "url": "https://www.tampaairport.com/ground-transportation"
+        }
+      ],
+      "lastChecked": "2026-12-17"
+    },
+    {
+      "name": "National — TPA Rental Car Center",
+      "website": "https://www.nationalcar.com/",
+      "address": {
+        "street": "5405 Airport Service Rd",
+        "locality": "Tampa",
+        "region": "FL",
+        "postalCode": "33607"
+      },
+      "phone": "(888) 826-6890; local (813) 396-4140 (per TPA page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take the SkyConnect train from the Main Terminal to the Rental Car Center (second stop); SkyConnect runs 24/7"
+        }
+      ],
+      "notes": "Hours not published on a page we could read; call to confirm.",
+      "sources": [
+        {
+          "label": "Tampa International Airport Ground Transportation page",
+          "url": "https://www.tampaairport.com/ground-transportation"
+        }
+      ],
+      "lastChecked": "2026-12-17"
+    },
+    {
+      "name": "Thrifty — TPA Rental Car Center",
+      "website": "https://www.thrifty.com/",
+      "address": {
+        "street": "5405 Airport Service Rd",
+        "locality": "Tampa",
+        "region": "FL",
+        "postalCode": "33607"
+      },
+      "phone": "(800) 847-4389 (per TPA page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take the SkyConnect train from the Main Terminal to the Rental Car Center (second stop); SkyConnect runs 24/7"
+        }
+      ],
+      "notes": "Hours not published on a page we could read; call to confirm.",
+      "sources": [
+        {
+          "label": "Tampa International Airport Ground Transportation page",
+          "url": "https://www.tampaairport.com/ground-transportation"
+        }
+      ],
+      "lastChecked": "2026-12-17"
+    },
+    {
+      "name": "SIXT — TPA Rental Car Center",
+      "website": "https://www.sixt.com/car-rental/usa/tampa/tampa-airport/",
+      "address": {
+        "street": "5405 Airport Service Road",
+        "locality": "Tampa",
+        "region": "FL",
+        "postalCode": "33607-1419"
+      },
+      "phone": "(813) 666-8606 (per TPA page)",
+      "hours": "Monday–Sunday (and public holidays), 6:00 a.m. to 1:00 a.m. (06:00–00:00 and 00:00–01:00, per SIXT location page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take the SkyConnect train from the Main Terminal to the Rental Car Center; proceed to the main hall (SIXT is on the left)"
+        },
+        {
+          "label": "After-hours returns",
+          "value": "24-hour returns supported; take the ramp to the 3rd level of the Rental Car Center (return address listed as 5403 Airport Service Rd) and use the key drop box after hours"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Tampa International Airport Ground Transportation page",
+          "url": "https://www.tampaairport.com/ground-transportation"
+        },
+        {
+          "label": "SIXT Tampa Airport (TPA) location page",
+          "url": "https://www.sixt.com/car-rental/usa/tampa/tampa-airport/"
+        }
+      ],
+      "lastChecked": "2026-12-17"
+    },
+    {
+      "name": "Payless — TPA Rental Car Center",
+      "website": "https://www.paylesscar.com/en/locations/us/fl/tampa/tpa",
+      "address": {
+        "street": "5409 Airport Service Road",
+        "locality": "Tampa",
+        "region": "FL",
+        "postalCode": "33607"
+      },
+      "phone": "(813) 289-6554",
+      "hours": "Sunday–Saturday, 5:00 a.m. to 1:00 a.m. (per Payless location page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take the SkyConnect train from the Main Terminal to the Rental Car Center; SkyConnect runs 24/7"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Tampa International Airport Ground Transportation page",
+          "url": "https://www.tampaairport.com/ground-transportation"
+        },
+        {
+          "label": "Payless TPA location page",
+          "url": "https://www.paylesscar.com/en/locations/us/fl/tampa/tpa"
+        }
+      ],
+      "lastChecked": "2026-12-17"
+    },
+    {
+      "name": "Ace — TPA Rental Car Center",
+      "website": "https://www.acerentacar.com/",
+      "address": {
+        "street": "5405 Airport Service Rd",
+        "locality": "Tampa",
+        "region": "FL",
+        "postalCode": "33607"
+      },
+      "phone": "(813) 636-8999 (per TPA page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take the SkyConnect train from the Main Terminal to the Rental Car Center; SkyConnect runs 24/7"
+        }
+      ],
+      "notes": "Listed as an on-airport company by TPA. Hours not published on a page we could read; call to confirm.",
+      "sources": [
+        {
+          "label": "Tampa International Airport Ground Transportation page",
+          "url": "https://www.tampaairport.com/ground-transportation"
+        }
+      ],
+      "lastChecked": "2026-12-17"
+    },
+    {
+      "name": "American — TPA Rental Car Center",
+      "address": {
+        "street": "5405 Airport Service Rd",
+        "locality": "Tampa",
+        "region": "FL",
+        "postalCode": "33607"
+      },
+      "phone": "(734) 494-2444 (per TPA page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take the SkyConnect train from the Main Terminal to the Rental Car Center; SkyConnect runs 24/7"
+        }
+      ],
+      "notes": "Listed as an on-airport company by TPA. Hours not published on a page we could read; call to confirm.",
+      "sources": [
+        {
+          "label": "Tampa International Airport Ground Transportation page",
+          "url": "https://www.tampaairport.com/ground-transportation"
+        }
+      ],
+      "lastChecked": "2026-12-17"
+    },
+    {
+      "name": "Fox — TPA Rental Car Center",
+      "website": "https://www.foxrentacar.com/",
+      "address": {
+        "street": "5405 Airport Service Rd",
+        "locality": "Tampa",
+        "region": "FL",
+        "postalCode": "33607"
+      },
+      "phone": "(323) 593-7486 (per TPA page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take the SkyConnect train from the Main Terminal to the Rental Car Center; SkyConnect runs 24/7"
+        }
+      ],
+      "notes": "Listed as an on-airport company by TPA. Hours not published on a page we could read; call to confirm.",
+      "sources": [
+        {
+          "label": "Tampa International Airport Ground Transportation page",
+          "url": "https://www.tampaairport.com/ground-transportation"
+        }
+      ],
+      "lastChecked": "2026-12-17"
+    },
+    {
+      "name": "Zipcar — TPA Rental Car Center",
+      "website": "https://www.zipcar.com/",
+      "address": {
+        "street": "5405 Airport Service Rd",
+        "locality": "Tampa",
+        "region": "FL",
+        "postalCode": "33607"
+      },
+      "phone": "(866) 494-7227 (per TPA page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Take the SkyConnect train from the Main Terminal to the Rental Car Center; SkyConnect runs 24/7"
+        }
+      ],
+      "notes": "Car-sharing service listed among TPA's on-airport companies; requires Zipcar membership.",
+      "sources": [
+        {
+          "label": "Tampa International Airport Ground Transportation page",
+          "url": "https://www.tampaairport.com/ground-transportation"
+        }
+      ],
+      "lastChecked": "2026-12-17"
+    }
+  ],
+  "tips": [
+    "Landing after 1:00 a.m.? Avis and Budget both list their TPA counters as open 24 hours (checked December 17, 2026). SIXT and Payless close at 1:00 a.m.",
+    "The SkyConnect train from the Main Terminal stops first at Economy Parking and second at the Rental Car Center; TPA says it runs 24/7 with reduced overnight frequency.",
+    "If on-airport counters are sold out, TPA lists 11 off-airport companies (Carl's Van, Carwiz, DFG, Florida Van, Easirent, GreenMotion Tampa, OC, One Switch, Priceless, Routes, and Via) whose courtesy shuttles pick up at the remote curb adjacent to the Rental Car Center.",
+    "Peer-to-peer car sharing (such as Turo) is only permitted in the Economy Parking Garage (first stop on SkyConnect), per TPA's ground transportation page.",
+    "Remote bag check at the Rental Car Center is available 5:00 a.m. to 5:00 p.m. daily for most domestic passengers (must check in at least 90 minutes before departure)."
+  ],
+  "faqs": [
+    {
+      "q": "Where are the rental cars at Tampa International Airport (TPA)?",
+      "a": "All 14 on-airport rental car companies are in the Rental Car Center (5405–5409 Airport Service Rd, Tampa, FL 33607). Take the SkyConnect people-mover train from the Main Terminal to the second stop (Rental Car Center); SkyConnect runs 24/7."
+    },
+    {
+      "q": "Which rental car counters at TPA are open 24 hours?",
+      "a": "Avis and Budget list their TPA counters as open 24 hours, Sunday through Saturday (checked December 17, 2026). SIXT is open 6:00 a.m. to 1:00 a.m. and Payless is open 5:00 a.m. to 1:00 a.m. Other counters' hours were not published on pages we could read, so call ahead."
+    },
+    {
+      "q": "What if on-airport rental cars at TPA are sold out?",
+      "a": "TPA's ground transportation page lists 11 off-airport rental companies with courtesy shuttles picking up at the remote curb next to the Rental Car Center, plus peer-to-peer car sharing (Turo) in the Economy Parking Garage (first SkyConnect stop)."
+    }
+  ]
+}
