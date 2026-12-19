@@ -1,0 +1,346 @@
+{
+  "city": "Detroit",
+  "state": "MI",
+  "stateName": "Michigan",
+  "citySlug": "detroit",
+  "lastUpdated": "2026-12-18",
+  "metaDescription": "Detroit Metro Airport (DTW) rental cars: the agencies on DTW's Rental Car Center page on Lucas Drive, 24/7 shuttle pickups from both terminals, phone numbers, and posted hours including 24-hour Avis and Budget.",
+  "intro": "This page covers Detroit Metropolitan Wayne County Airport (DTW). DTW's Rental Car Center page lists ten rental agencies: nine on the Rental Car Campus along Lucas Drive (Alamo, National, Enterprise, Avis, Budget, Payless, Hertz, Dollar, and Thrifty) plus American Rent-A-Car, which DTW lists with an off-airport address in Romulus. Rental desks are not inside the terminals; after baggage claim, follow signs to Ground Transportation and take a courtesy shuttle, which DTW says runs 24/7 from the Ground Transportation Centers every 5-10 minutes. Avis and Budget list their DTW counters as open 24 hours, Enterprise lists 5:30 a.m. to 11:59 p.m., and Payless lists 7:00 a.m. to 11:00 p.m. Hours come from each company's own location page, checked on December 18, 2026. They are not live availability.",
+  "listings": [
+    {
+      "name": "Alamo — DTW Rental Car Campus",
+      "website": "https://www.alamo.com/en/car-rental-locations/us/mi/detroit-metropolitan-airport-203b.html",
+      "address": {
+        "street": "338 Lucas Dr",
+        "locality": "Detroit",
+        "region": "MI",
+        "postalCode": "48242"
+      },
+      "phone": "1-800-327-9633 (per DTW page); location +1 844-934-1086 (per Alamo page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Rental car desks are not inside the terminals. Follow signs to Ground Transportation and take a courtesy shuttle to the Rental Car Campus at the northeast corner of the airport along Lucas Drive; DTW lists shuttle hours as 24/7 from the Ground Transportation Centers, every 5-10 minutes"
+        },
+        {
+          "label": "After-hours returns",
+          "value": "Alamo's page lists After Hours Return: park where directed and drop the keys in the dropbox"
+        }
+      ],
+      "notes": "Hours not published on a page we could read; call to confirm.",
+      "sources": [
+        {
+          "label": "Detroit Metro Airport (DTW) Rental Car Center page",
+          "url": "https://www.metroairport.com/to-from-dtw/rental-cars"
+        },
+        {
+          "label": "Alamo Detroit Metropolitan Airport (DTW) location page",
+          "url": "https://www.alamo.com/en/car-rental-locations/us/mi/detroit-metropolitan-airport-203b.html"
+        }
+      ],
+      "lastChecked": "2026-12-18"
+    },
+    {
+      "name": "National — DTW Rental Car Campus",
+      "website": "https://www.nationalcar.com/en/car-rental-locations/us/mi/detroit-metropolitan-airport-203a.html",
+      "address": {
+        "street": "338 Lucas Dr",
+        "locality": "Detroit",
+        "region": "MI",
+        "postalCode": "48242"
+      },
+      "phone": "1-800-227-7368 (per DTW page); location +1 844-934-1087 (per National page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Rental car desks are not inside the terminals. Follow signs to Ground Transportation and take a courtesy shuttle to the Rental Car Campus at the northeast corner of the airport along Lucas Drive; DTW lists shuttle hours as 24/7 from the Ground Transportation Centers, every 5-10 minutes"
+        },
+        {
+          "label": "Services",
+          "value": "National's page lists After Hours Return, Drop & Go, and Emerald Aisle as available"
+        }
+      ],
+      "notes": "Hours not published on a page we could read; call to confirm.",
+      "sources": [
+        {
+          "label": "Detroit Metro Airport (DTW) Rental Car Center page",
+          "url": "https://www.metroairport.com/to-from-dtw/rental-cars"
+        },
+        {
+          "label": "National Detroit Metropolitan Airport (DTW) location page",
+          "url": "https://www.nationalcar.com/en/car-rental-locations/us/mi/detroit-metropolitan-airport-203a.html"
+        }
+      ],
+      "lastChecked": "2026-12-18"
+    },
+    {
+      "name": "Enterprise — DTW Rental Car Campus",
+      "website": "https://www.enterprise.com/en/car-rental-locations/us/mi/detroit-metropolitan-airport-203c.html",
+      "address": {
+        "street": "330 Lucas Dr",
+        "locality": "Detroit",
+        "region": "MI",
+        "postalCode": "48242"
+      },
+      "phone": "1-800-325-8007 (per DTW page); location +1 844-934-1085 (per Enterprise page)",
+      "hours": "Sunday–Saturday, 5:30 a.m. to 11:59 p.m. (per Enterprise location page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Rental car desks are not inside the terminals. Follow signs to Ground Transportation and take a courtesy shuttle to the Rental Car Campus at the northeast corner of the airport along Lucas Drive; DTW lists shuttle hours as 24/7 from the Ground Transportation Centers, every 5-10 minutes"
+        },
+        {
+          "label": "After-hours returns",
+          "value": "After-hours returns available (per Enterprise page)"
+        },
+        {
+          "label": "Pick-up service",
+          "value": "Pick-up service unavailable (per Enterprise page)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Detroit Metro Airport (DTW) Rental Car Center page",
+          "url": "https://www.metroairport.com/to-from-dtw/rental-cars"
+        },
+        {
+          "label": "Enterprise Detroit Metropolitan Airport (DTW) location page",
+          "url": "https://www.enterprise.com/en/car-rental-locations/us/mi/detroit-metropolitan-airport-203c.html"
+        }
+      ],
+      "lastChecked": "2026-12-18"
+    },
+    {
+      "name": "Avis — DTW Rental Car Campus",
+      "website": "https://www.avis.com/en/locations/us/mi/detroit/dtw",
+      "address": {
+        "street": "295 Lucas Dr",
+        "locality": "Detroit",
+        "region": "MI",
+        "postalCode": "48242"
+      },
+      "phone": "1-800-331-1212 (per DTW page); local (734) 942-3450 (per Avis page)",
+      "hours": "Sunday–Saturday, open 24 hrs (per Avis location page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Rental car desks are not inside the terminals. Follow signs to Ground Transportation and take a courtesy shuttle to the Rental Car Campus at the northeast corner of the airport along Lucas Drive; DTW lists shuttle hours as 24/7 from the Ground Transportation Centers, every 5-10 minutes"
+        },
+        {
+          "label": "After-hours returns",
+          "value": "24 hour drop off (per Avis page)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Detroit Metro Airport (DTW) Rental Car Center page",
+          "url": "https://www.metroairport.com/to-from-dtw/rental-cars"
+        },
+        {
+          "label": "Avis DTW location page",
+          "url": "https://www.avis.com/en/locations/us/mi/detroit/dtw"
+        }
+      ],
+      "lastChecked": "2026-12-18"
+    },
+    {
+      "name": "Budget — DTW Rental Car Campus",
+      "website": "https://www.budget.com/en/locations/us/mi/detroit/dtw",
+      "address": {
+        "street": "295 Lucas Dr",
+        "locality": "Detroit",
+        "region": "MI",
+        "postalCode": "48242"
+      },
+      "phone": "1-800-527-0700 (per DTW page); local (734) 941-3632 (per Budget page)",
+      "hours": "Sunday–Saturday, open 24 hrs (per Budget location page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Rental car desks are not inside the terminals. Follow signs to Ground Transportation and take a courtesy shuttle to the Rental Car Campus at the northeast corner of the airport along Lucas Drive; DTW lists shuttle hours as 24/7 from the Ground Transportation Centers, every 5-10 minutes. Budget's page notes that if flying in, a shuttle goes to both the rental counter and car lot"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Detroit Metro Airport (DTW) Rental Car Center page",
+          "url": "https://www.metroairport.com/to-from-dtw/rental-cars"
+        },
+        {
+          "label": "Budget DTW location page",
+          "url": "https://www.budget.com/en/locations/us/mi/detroit/dtw"
+        }
+      ],
+      "lastChecked": "2026-12-18"
+    },
+    {
+      "name": "Payless — DTW Rental Car Campus",
+      "website": "https://www.paylesscar.com/en/locations/us/mi/detroit/dtw",
+      "address": {
+        "street": "295 Lucas Dr",
+        "locality": "Detroit",
+        "region": "MI",
+        "postalCode": "48242"
+      },
+      "phone": "1-800-729-5377 (per DTW page); local (734) 941-0719 (per Payless page)",
+      "hours": "Sunday–Saturday, 7:00 a.m. to 11:00 p.m. (per Payless location page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Rental car desks are not inside the terminals. Follow signs to Ground Transportation and take a courtesy shuttle to the Rental Car Campus at the northeast corner of the airport along Lucas Drive; DTW lists shuttle hours as 24/7 from the Ground Transportation Centers, every 5-10 minutes"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Detroit Metro Airport (DTW) Rental Car Center page",
+          "url": "https://www.metroairport.com/to-from-dtw/rental-cars"
+        },
+        {
+          "label": "Payless DTW location page",
+          "url": "https://www.paylesscar.com/en/locations/us/mi/detroit/dtw"
+        }
+      ],
+      "lastChecked": "2026-12-18"
+    },
+    {
+      "name": "Hertz — DTW Rental Car Campus",
+      "website": "https://www.hertz.com/",
+      "address": {
+        "street": "289 Lucas Dr",
+        "locality": "Detroit",
+        "region": "MI",
+        "postalCode": "48242"
+      },
+      "phone": "1-800-654-3131 (per DTW page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Rental car desks are not inside the terminals. Follow signs to Ground Transportation and take a courtesy shuttle to the Rental Car Campus at the northeast corner of the airport along Lucas Drive; DTW lists shuttle hours as 24/7 from the Ground Transportation Centers, every 5-10 minutes"
+        }
+      ],
+      "notes": "Hours not published on a page we could read; call to confirm.",
+      "sources": [
+        {
+          "label": "Detroit Metro Airport (DTW) Rental Car Center page",
+          "url": "https://www.metroairport.com/to-from-dtw/rental-cars"
+        }
+      ],
+      "lastChecked": "2026-12-18"
+    },
+    {
+      "name": "Dollar — DTW Rental Car Campus",
+      "website": "https://www.dollar.com/us/en/location/unitedstates/michigan/detroit/dtw",
+      "address": {
+        "street": "289 Lucas Dr",
+        "locality": "Detroit",
+        "region": "MI",
+        "postalCode": "48242"
+      },
+      "phone": "1-800-421-6878 (per DTW page); +1 866-434-2226 (per Dollar page)",
+      "hours": "Monday–Wednesday and Saturday–Sunday, 9:00 a.m. to 6:00 p.m.; Thursday–Friday, 8:00 a.m. to 9:00 p.m. (per Dollar location page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Rental car desks are not inside the terminals. Follow signs to Ground Transportation and take a courtesy shuttle to the Rental Car Campus at the northeast corner of the airport along Lucas Drive; DTW lists shuttle hours as 24/7 from the Ground Transportation Centers, every 5-10 minutes"
+        },
+        {
+          "label": "Address note",
+          "value": "DTW's page lists Dollar at 334 Lucas Dr; Dollar's own location page lists 289 Lucas Dr"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Detroit Metro Airport (DTW) Rental Car Center page",
+          "url": "https://www.metroairport.com/to-from-dtw/rental-cars"
+        },
+        {
+          "label": "Dollar Detroit Metropolitan Wayne County Airport location page",
+          "url": "https://www.dollar.com/us/en/location/unitedstates/michigan/detroit/dtw"
+        }
+      ],
+      "lastChecked": "2026-12-18"
+    },
+    {
+      "name": "Thrifty — DTW Rental Car Campus",
+      "website": "https://www.thrifty.com/us/en/location/unitedstates/michigan/detroit/dtw",
+      "address": {
+        "street": "289 Lucas Dr",
+        "locality": "Detroit",
+        "region": "MI",
+        "postalCode": "48242"
+      },
+      "phone": "1-800-367-2277 (per DTW page); +1 877-283-0898 (per Thrifty page)",
+      "hours": "Monday–Wednesday and Saturday–Sunday, 9:00 a.m. to 6:00 p.m.; Thursday–Friday, 8:00 a.m. to 9:00 p.m. (per Thrifty location page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Rental car desks are not inside the terminals. Follow signs to Ground Transportation and take a courtesy shuttle to the Rental Car Campus at the northeast corner of the airport along Lucas Drive; DTW lists shuttle hours as 24/7 from the Ground Transportation Centers, every 5-10 minutes"
+        },
+        {
+          "label": "Address note",
+          "value": "DTW's page lists Thrifty at 334 Lucas Dr; Thrifty's own location page lists 289 Lucas Dr"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Detroit Metro Airport (DTW) Rental Car Center page",
+          "url": "https://www.metroairport.com/to-from-dtw/rental-cars"
+        },
+        {
+          "label": "Thrifty Detroit Metropolitan Wayne County Airport location page",
+          "url": "https://www.thrifty.com/us/en/location/unitedstates/michigan/detroit/dtw"
+        }
+      ],
+      "lastChecked": "2026-12-18"
+    },
+    {
+      "name": "American Rent-A-Car (off-airport, Romulus) — listed by DTW",
+      "website": "https://www.americanrentacar.com/",
+      "address": {
+        "street": "29111 Wick Rd",
+        "locality": "Romulus",
+        "region": "MI",
+        "postalCode": "48174"
+      },
+      "phone": "1-734-494-2444 (per DTW page and American Rent-A-Car site)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "DTW lists American Rent-A-Car among the agencies on its Rental Car Center page, but gives an off-airport address on Wick Road in Romulus. DTW notes that off-airport agencies may use a separate shuttle pickup, so follow signs for off-airport rental car shuttles"
+        }
+      ],
+      "notes": "Off-airport location. Branch hours not published on a page we could read; call to confirm.",
+      "sources": [
+        {
+          "label": "Detroit Metro Airport (DTW) Rental Car Center page",
+          "url": "https://www.metroairport.com/to-from-dtw/rental-cars"
+        },
+        {
+          "label": "American Rent-A-Car official site (Romulus location address)",
+          "url": "https://www.americanrentacar.com/"
+        }
+      ],
+      "lastChecked": "2026-12-18"
+    }
+  ],
+  "tips": [
+    "Landing late? Avis and Budget list their DTW counters as open 24 hours, Sunday through Saturday (checked December 18, 2026). Enterprise lists 5:30 a.m. to 11:59 p.m. and Payless 7:00 a.m. to 11:00 p.m.",
+    "Dollar and Thrifty list shorter DTW hours: 9:00 a.m. to 6:00 p.m. Monday–Wednesday and Saturday–Sunday, and 8:00 a.m. to 9:00 p.m. Thursday–Friday (checked December 18, 2026).",
+    "From the McNamara Terminal, DTW says the shuttle stop is in the Ground Transportation Center on the lower level near baggage claim; from the Evans Terminal, it is in the Ground Transportation area near arrivals curbside (Big Blue Deck).",
+    "Rental car desks are not located inside the terminals. DTW says phones for contacting each agency can be found in baggage claim and the Ground Transportation Center at each terminal.",
+    "Off-airport agencies may use a separate shuttle pickup; DTW says to follow signs for off-airport rental car shuttles."
+  ],
+  "faqs": [
+    {
+      "q": "Where are the rental cars at Detroit Metro Airport (DTW)?",
+      "a": "On the Rental Car Campus at the northeast corner of the airport along Lucas Drive (DTW lists the Rental Car Center address as 330 Lucas Dr, Detroit, MI 48242). Take a courtesy shuttle from the Ground Transportation Center at either terminal; DTW lists shuttle hours as 24/7, every 5-10 minutes."
+    },
+    {
+      "q": "Which rental car counters at DTW are open 24 hours?",
+      "a": "Avis and Budget list their DTW counters as open 24 hours, Sunday through Saturday (checked December 18, 2026). Enterprise lists 5:30 a.m. to 11:59 p.m., Payless 7:00 a.m. to 11:00 p.m., and Dollar and Thrifty close at 6:00 p.m. most days. Other counters' hours were not published on pages we could read, so call ahead."
+    },
+    {
+      "q": "What if rental cars at DTW are sold out?",
+      "a": "DTW lists ten agencies on its Rental Car Center page, so check the other counters on the Lucas Drive campus. DTW recommends making a reservation with your rental car agency to stay ahead of the crowd."
+    }
+  ]
+}
