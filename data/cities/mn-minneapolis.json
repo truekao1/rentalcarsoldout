@@ -1,0 +1,406 @@
+{
+  "city": "Minneapolis",
+  "state": "MN",
+  "stateName": "Minnesota",
+  "citySlug": "minneapolis",
+  "lastUpdated": "2026-12-19",
+  "metaDescription": "Minneapolis–St. Paul International Airport (MSP) rental cars: the companies on MSP's car rentals page at Terminal 1 and Terminal 2, counter hours by terminal, phone numbers, and the off-airport ACE shuttle.",
+  "intro": "This page covers Minneapolis–St. Paul International Airport (MSP). MSP's car rentals page lists on-airport counters for Alamo, Avis, Budget, Dollar, Enterprise, Hertz, National, Payless, Sixt, and Thrifty at both Terminal 1 (Lindbergh) and Terminal 2 (Humphrey), plus ACE Rent A Car, which runs a 24/7 shuttle from the Ground Transportation Area, and Turo prearranged pickups. At Terminal 1, counters are on the ground level of the Silver Parking Ramp, reached by the underground tram; at Terminal 2, they are in the Ground Transportation Center on the ground level of the Purple Ramp. MSP lists Alamo and National Terminal 1 counters as open 24 hours; most other Terminal 1 counters open at 6 a.m. Hours below come from MSP's car rentals page and, where readable, each company's own location page, checked on December 19, 2026. They are not live availability.",
+  "listings": [
+    {
+      "name": "Alamo — MSP airport",
+      "website": "https://www.mspairport.com/directions/ground-transportation/car-rentals",
+      "locationNote": "on-airport counters at both Terminal 1 (4300 Glumack Drive, St. Paul, MN 55111) and Terminal 2 (7150 Humphrey Drive, Minneapolis, MN 55450), per MSP",
+      "phone": "1-800-327-9633 (per MSP page)",
+      "hours": "MSP lists Terminal 1: Open 24 Hours; Terminal 2: 6 a.m. - 12 a.m. (per MSP car rentals page)",
+      "facts": [
+        {
+          "label": "Terminal 1",
+          "value": "Terminal 1: counters are on the ground level of the Silver Parking Ramp; take the underground tram to the ramp and follow signs to the rental area"
+        },
+        {
+          "label": "Terminal 2",
+          "value": "Terminal 2: counters are in the Ground Transportation Center on the ground level of the Purple Ramp directly across from the terminal building"
+        },
+        {
+          "label": "Returns",
+          "value": "MSP says rental cars can be returned to either terminal and all on-airport rental car companies have counters at both terminals"
+        }
+      ],
+      "sources": [
+        {
+          "label": "MSP Airport car rentals page",
+          "url": "https://www.mspairport.com/directions/ground-transportation/car-rentals"
+        }
+      ],
+      "notes": "Alamo's own location page could not be read (access denied), so hours are from MSP's page.",
+      "lastChecked": "2026-12-19"
+    },
+    {
+      "name": "National — MSP airport",
+      "website": "https://www.mspairport.com/directions/ground-transportation/car-rentals",
+      "locationNote": "on-airport counters at both Terminal 1 (4300 Glumack Drive, St. Paul, MN 55111) and Terminal 2 (7150 Humphrey Drive, Minneapolis, MN 55450), per MSP",
+      "phone": "1-800-227-7368 (per MSP page)",
+      "hours": "MSP lists Terminal 1: Open 24 hours; Terminal 2: 9 a.m. - 8:30 p.m. (per MSP car rentals page)",
+      "facts": [
+        {
+          "label": "Terminal 1",
+          "value": "Terminal 1: counters are on the ground level of the Silver Parking Ramp; take the underground tram to the ramp and follow signs to the rental area"
+        },
+        {
+          "label": "Terminal 2",
+          "value": "Terminal 2: counters are in the Ground Transportation Center on the ground level of the Purple Ramp directly across from the terminal building"
+        },
+        {
+          "label": "Returns",
+          "value": "MSP says rental cars can be returned to either terminal and all on-airport rental car companies have counters at both terminals"
+        }
+      ],
+      "sources": [
+        {
+          "label": "MSP Airport car rentals page",
+          "url": "https://www.mspairport.com/directions/ground-transportation/car-rentals"
+        }
+      ],
+      "notes": "National's own location page could not be read, so hours are from MSP's page. National's Terminal 2 counter closes earlier than most (8:30 p.m. per MSP).",
+      "lastChecked": "2026-12-19"
+    },
+    {
+      "name": "Enterprise — MSP airport",
+      "website": "https://www.mspairport.com/directions/ground-transportation/car-rentals",
+      "locationNote": "on-airport counters at both Terminal 1 (4300 Glumack Drive, St. Paul, MN 55111) and Terminal 2 (7150 Humphrey Drive, Minneapolis, MN 55450), per MSP",
+      "phone": "1-800-325-8007 (per MSP page)",
+      "hours": "MSP lists Terminal 1: 6 a.m. - 12 a.m.; Terminal 2: 6 a.m. - 12 a.m. (per MSP car rentals page)",
+      "facts": [
+        {
+          "label": "Terminal 1",
+          "value": "Terminal 1: counters are on the ground level of the Silver Parking Ramp; take the underground tram to the ramp and follow signs to the rental area"
+        },
+        {
+          "label": "Terminal 2",
+          "value": "Terminal 2: counters are in the Ground Transportation Center on the ground level of the Purple Ramp directly across from the terminal building"
+        },
+        {
+          "label": "Returns",
+          "value": "MSP says rental cars can be returned to either terminal and all on-airport rental car companies have counters at both terminals"
+        }
+      ],
+      "sources": [
+        {
+          "label": "MSP Airport car rentals page",
+          "url": "https://www.mspairport.com/directions/ground-transportation/car-rentals"
+        }
+      ],
+      "notes": "Enterprise's own location page could not be read (access denied), so hours are from MSP's page.",
+      "lastChecked": "2026-12-19"
+    },
+    {
+      "name": "Avis — MSP airport",
+      "website": "https://www.avis.com/en/locations/nam/us/mn/saint-paul/msp",
+      "phone": "1-800-831-2847 (per MSP page); location (1) 612-726-5220 (per Avis page)",
+      "hours": "MSP lists Terminal 1: 6 a.m. - 1 a.m.; Terminal 2: 8 a.m. - 12 a.m. (per MSP car rentals page). Avis's location page (\"Minneapolis-St Paul Intl Apo Term 1 & 2\") lists Sun–Sat 06:00 AM – 01:00 AM and 24 hour drop off",
+      "facts": [
+        {
+          "label": "Terminal 1",
+          "value": "Terminal 1: counters are on the ground level of the Silver Parking Ramp; take the underground tram to the ramp and follow signs to the rental area"
+        },
+        {
+          "label": "Terminal 2",
+          "value": "Terminal 2: counters are in the Ground Transportation Center on the ground level of the Purple Ramp directly across from the terminal building"
+        },
+        {
+          "label": "Returns",
+          "value": "MSP says rental cars can be returned to either terminal and all on-airport rental car companies have counters at both terminals"
+        }
+      ],
+      "sources": [
+        {
+          "label": "MSP Airport car rentals page",
+          "url": "https://www.mspairport.com/directions/ground-transportation/car-rentals"
+        },
+        {
+          "label": "Avis Minneapolis-St Paul Intl Airport location page",
+          "url": "https://www.avis.com/en/locations/nam/us/mn/saint-paul/msp"
+        }
+      ],
+      "address": {
+        "street": "4901 Glumack Dr",
+        "locality": "Saint Paul",
+        "region": "MN",
+        "postalCode": "55111"
+      },
+      "lastChecked": "2026-12-19"
+    },
+    {
+      "name": "Budget — MSP airport",
+      "website": "https://www.budget.com/en/locations/us/mn/saint-paul/msp",
+      "phone": "1-800-527-0700 (per MSP page); location 6127265237 (per Budget page)",
+      "hours": "MSP lists Terminal 1: 6 a.m. - 1 a.m.; Terminal 2: 8 a.m. - 12 a.m. (per MSP car rentals page). Budget's location page (\"Minneapolis-St Paul Term 1 & 2\") lists Sun - Sat 6:00 AM - 1:00 AM",
+      "facts": [
+        {
+          "label": "Terminal 1",
+          "value": "Terminal 1: counters are on the ground level of the Silver Parking Ramp; take the underground tram to the ramp and follow signs to the rental area"
+        },
+        {
+          "label": "Terminal 2",
+          "value": "Terminal 2: counters are in the Ground Transportation Center on the ground level of the Purple Ramp directly across from the terminal building"
+        },
+        {
+          "label": "Returns",
+          "value": "MSP says rental cars can be returned to either terminal and all on-airport rental car companies have counters at both terminals"
+        }
+      ],
+      "sources": [
+        {
+          "label": "MSP Airport car rentals page",
+          "url": "https://www.mspairport.com/directions/ground-transportation/car-rentals"
+        },
+        {
+          "label": "Budget Minneapolis-St Paul Term 1 & 2 location page",
+          "url": "https://www.budget.com/en/locations/us/mn/saint-paul/msp"
+        }
+      ],
+      "address": {
+        "street": "4901 Glumack Dr",
+        "locality": "Saint Paul",
+        "region": "MN",
+        "postalCode": "55111"
+      },
+      "lastChecked": "2026-12-19"
+    },
+    {
+      "name": "Payless — MSP airport",
+      "website": "https://www.paylesscar.com/en/locations/us/mn/saint-paul/msp",
+      "phone": "1-800-729-5377 (per MSP page); location 6128664918 (per Payless page)",
+      "hours": "MSP lists Terminal 1: 6 a.m. - 1 a.m.; Terminal 2: 8 a.m. - 12 a.m. (per MSP car rentals page). Payless's location page lists Hours: Sun - Sat 6:00 AM - 12:00 AM, but its directions text says hours at Terminal 1 are 6am to 1am and describes Terminal 2 modified hours of 9 a.m. to 10 p.m.; confirm with the counter",
+      "facts": [
+        {
+          "label": "Terminal 1",
+          "value": "Terminal 1: counters are on the ground level of the Silver Parking Ramp; take the underground tram to the ramp and follow signs to the rental area"
+        },
+        {
+          "label": "Terminal 2",
+          "value": "Terminal 2: counters are in the Ground Transportation Center on the ground level of the Purple Ramp directly across from the terminal building"
+        },
+        {
+          "label": "Returns",
+          "value": "MSP says rental cars can be returned to either terminal and all on-airport rental car companies have counters at both terminals"
+        }
+      ],
+      "sources": [
+        {
+          "label": "MSP Airport car rentals page",
+          "url": "https://www.mspairport.com/directions/ground-transportation/car-rentals"
+        },
+        {
+          "label": "Payless Minneapolis–St. Paul Intl Airport location page",
+          "url": "https://www.paylesscar.com/en/locations/us/mn/saint-paul/msp"
+        }
+      ],
+      "address": {
+        "street": "4901 Glumack Dr",
+        "locality": "Saint Paul",
+        "region": "MN",
+        "postalCode": "55111"
+      },
+      "lastChecked": "2026-12-19"
+    },
+    {
+      "name": "Hertz — MSP airport",
+      "website": "https://www.hertz.com/us/en/location/unitedstates/minnesota/saintpaul/mspt11",
+      "phone": "1-800-654-3131 (per MSP page); location +1 651-695-3300 (per Hertz page)",
+      "hours": "MSP lists Terminal 1: 6 a.m. - 12 a.m.; Terminal 2: 6 a.m. - 12 a.m. (per MSP car rentals page). Hertz's location page lists Monday–Sunday 06:00 am - 11:59 pm",
+      "facts": [
+        {
+          "label": "Terminal 1",
+          "value": "Terminal 1: counters are on the ground level of the Silver Parking Ramp; take the underground tram to the ramp and follow signs to the rental area"
+        },
+        {
+          "label": "Terminal 2",
+          "value": "Terminal 2: counters are in the Ground Transportation Center on the ground level of the Purple Ramp directly across from the terminal building"
+        },
+        {
+          "label": "Returns",
+          "value": "MSP says rental cars can be returned to either terminal and all on-airport rental car companies have counters at both terminals"
+        }
+      ],
+      "sources": [
+        {
+          "label": "MSP Airport car rentals page",
+          "url": "https://www.mspairport.com/directions/ground-transportation/car-rentals"
+        },
+        {
+          "label": "Hertz Minneapolis St. Paul International Airport (MSP) location page",
+          "url": "https://www.hertz.com/us/en/location/unitedstates/minnesota/saintpaul/mspt11"
+        }
+      ],
+      "address": {
+        "street": "4300 Glumack Dr",
+        "locality": "Saint Paul",
+        "region": "MN",
+        "postalCode": "55111"
+      },
+      "lastChecked": "2026-12-19"
+    },
+    {
+      "name": "Dollar — MSP airport",
+      "website": "https://www.dollar.com/us/en/location/unitedstates/minnesota/saintpaul/msp",
+      "phone": "1-800-800-4000 (per MSP page); location +1 866-434-2226 (per Dollar page)",
+      "hours": "MSP lists Terminal 1: 6 a.m. - 11 p.m.; Terminal 2: 11 a.m. - 7 p.m. (per MSP car rentals page). Dollar's location page lists Monday–Sunday 06:00 am - 11:59 pm",
+      "facts": [
+        {
+          "label": "Terminal 1",
+          "value": "Terminal 1: counters are on the ground level of the Silver Parking Ramp; take the underground tram to the ramp and follow signs to the rental area"
+        },
+        {
+          "label": "Terminal 2",
+          "value": "Terminal 2: counters are in the Ground Transportation Center on the ground level of the Purple Ramp directly across from the terminal building"
+        },
+        {
+          "label": "Returns",
+          "value": "MSP says rental cars can be returned to either terminal and all on-airport rental car companies have counters at both terminals"
+        }
+      ],
+      "sources": [
+        {
+          "label": "MSP Airport car rentals page",
+          "url": "https://www.mspairport.com/directions/ground-transportation/car-rentals"
+        },
+        {
+          "label": "Dollar Minneapolis International Airport location page",
+          "url": "https://www.dollar.com/us/en/location/unitedstates/minnesota/saintpaul/msp"
+        }
+      ],
+      "address": {
+        "street": "4300 Glumack Dr",
+        "locality": "Saint Paul",
+        "region": "MN",
+        "postalCode": "55111"
+      },
+      "lastChecked": "2026-12-19"
+    },
+    {
+      "name": "Thrifty — MSP airport",
+      "website": "https://www.thrifty.com/us/en/location/unitedstates/minnesota/saintpaul/msp",
+      "phone": "1-800-847-4389 (per MSP page); location +1 877-283-0898 (per Thrifty page)",
+      "hours": "MSP lists Terminal 1: 6 a.m. - 11 p.m.; Terminal 2: 11 a.m. - 7 p.m. (per MSP car rentals page). Thrifty's location page lists Monday–Sunday 06:00 am - 11:59 pm",
+      "facts": [
+        {
+          "label": "Terminal 1",
+          "value": "Terminal 1: counters are on the ground level of the Silver Parking Ramp; take the underground tram to the ramp and follow signs to the rental area"
+        },
+        {
+          "label": "Terminal 2",
+          "value": "Terminal 2: counters are in the Ground Transportation Center on the ground level of the Purple Ramp directly across from the terminal building"
+        },
+        {
+          "label": "Returns",
+          "value": "MSP says rental cars can be returned to either terminal and all on-airport rental car companies have counters at both terminals"
+        }
+      ],
+      "sources": [
+        {
+          "label": "MSP Airport car rentals page",
+          "url": "https://www.mspairport.com/directions/ground-transportation/car-rentals"
+        },
+        {
+          "label": "Thrifty Minneapolis International Airport location page",
+          "url": "https://www.thrifty.com/us/en/location/unitedstates/minnesota/saintpaul/msp"
+        }
+      ],
+      "address": {
+        "street": "4300 Glumack Dr",
+        "locality": "Saint Paul",
+        "region": "MN",
+        "postalCode": "55111"
+      },
+      "lastChecked": "2026-12-19"
+    },
+    {
+      "name": "Sixt — MSP airport",
+      "website": "https://www.sixt.com/car-rental/usa/minneapolis-mn/minneapolis-st-paul-airport/",
+      "phone": "1-888-749-8227 (per MSP page)",
+      "hours": "MSP lists Terminal 1: 8 a.m. - 1 a.m.; Terminal 2: 8 a.m. - 1 a.m. (per MSP car rentals page). SIXT's branch page lists business hours Mon - Sun 00:00 - 01:00 and 06:00 - 00:00, and says vehicles can be returned to Terminal 1 or 2 at any time, 24 hours a day",
+      "facts": [
+        {
+          "label": "Terminal 1",
+          "value": "Terminal 1: counters are on the ground level of the Silver Parking Ramp; take the underground tram to the ramp and follow signs to the rental area"
+        },
+        {
+          "label": "Terminal 2",
+          "value": "Terminal 2: counters are in the Ground Transportation Center on the ground level of the Purple Ramp directly across from the terminal building"
+        },
+        {
+          "label": "Returns",
+          "value": "MSP says rental cars can be returned to either terminal and all on-airport rental car companies have counters at both terminals"
+        },
+        {
+          "label": "After-hours returns",
+          "value": "SIXT says vehicles can be returned to Terminal 1 or 2 at any time, 24 hours a day (per SIXT page)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "MSP Airport car rentals page",
+          "url": "https://www.mspairport.com/directions/ground-transportation/car-rentals"
+        },
+        {
+          "label": "SIXT Minneapolis–Saint Paul Int Airport (MSP) branch page",
+          "url": "https://www.sixt.com/car-rental/usa/minneapolis-mn/minneapolis-st-paul-airport/"
+        }
+      ],
+      "address": {
+        "street": "4300 Glumack Drive",
+        "locality": "Saint Paul",
+        "region": "MN",
+        "postalCode": "55111-3002"
+      },
+      "lastChecked": "2026-12-19"
+    },
+    {
+      "name": "ACE Rent A Car — MSP (shuttle)",
+      "website": "https://www.mspairport.com/directions/ground-transportation/car-rentals",
+      "locationNote": "Off-airport company listed by MSP; MSP says to call for a 24/7 shuttle pick-up in the Ground Transportation Area at either terminal",
+      "phone": "952-345-4017 (per MSP page)",
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Call for a 24/7 shuttle pick-up in the Ground Transportation Area at either terminal (per MSP car rentals page)"
+        }
+      ],
+      "notes": "ACE's own location page loads its details dynamically and could not be read, so the address and hours are not listed; call to confirm.",
+      "sources": [
+        {
+          "label": "MSP Airport car rentals page",
+          "url": "https://www.mspairport.com/directions/ground-transportation/car-rentals"
+        }
+      ],
+      "lastChecked": "2026-12-19"
+    }
+  ],
+  "tips": [
+    "Landing late at Terminal 1? MSP lists Alamo and National Terminal 1 counters as open 24 hours (checked December 19, 2026).",
+    "Terminal 2 counters close earlier: MSP lists Dollar and Thrifty at Terminal 2 as 11 a.m. - 7 p.m., and National as 9 a.m. - 8:30 p.m. If your Terminal 2 counter is closed, MSP says all on-airport companies have counters at both terminals.",
+    "Know your terminal: MSP lists Terminal 1 airlines including Delta, United, American, Alaska, Air Canada, and Air France; Terminal 2 airlines include Frontier, Icelandair, Southwest, and Sun Country.",
+    "MSP recommends adding an extra 30-45 minutes for rental car return to minimize the risk of delays in either terminal.",
+    "ACE Rent A Car is picked up by shuttle: MSP says to call 952-345-4017 for a 24/7 shuttle pick-up in the Ground Transportation Area at either terminal."
+  ],
+  "faqs": [
+    {
+      "q": "Where are the rental car counters at Minneapolis–St. Paul airport (MSP)?",
+      "a": "At Terminal 1, on-airport counters are on the ground level of the Silver Parking Ramp, reached by the underground tram. At Terminal 2, they are in the Ground Transportation Center on the ground level of the Purple Ramp directly across from the terminal building, per MSP's car rentals page."
+    },
+    {
+      "q": "Which rental car companies are at MSP?",
+      "a": "MSP's car rentals page lists Alamo, Avis, Budget, Dollar, Enterprise, Hertz, National, Payless, Sixt, and Thrifty with counters at both terminals, plus ACE Rent A Car (24/7 shuttle) and Turo (prearranged pickups on Level 6 of the Red Parking Ramp at Terminal 1)."
+    },
+    {
+      "q": "Which MSP rental counters are open 24 hours?",
+      "a": "MSP lists the Alamo and National counters at Terminal 1 as open 24 hours (checked December 19, 2026). Most other Terminal 1 counters open at 6 a.m. and close between 11 p.m. and 1 a.m."
+    },
+    {
+      "q": "What if rental cars at MSP are sold out?",
+      "a": "MSP lists ten on-airport companies plus ACE Rent A Car, so check the other counters at your terminal. If your flight arrives at Terminal 2 after its counters close, the Terminal 1 counters generally stay open later."
+    }
+  ]
+}
