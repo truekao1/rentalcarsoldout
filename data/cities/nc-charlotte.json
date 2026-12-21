@@ -1,0 +1,367 @@
+{
+  "city": "Charlotte",
+  "state": "NC",
+  "stateName": "North Carolina",
+  "citySlug": "charlotte",
+  "lastUpdated": "2026-12-20",
+  "metaDescription": "Charlotte Douglas International Airport (CLT) rental cars: the eight companies on CLT's rental cars page in the Rental Car Facility, counter hours from each company's own page, phone numbers, and pickup and return directions.",
+  "intro": "This page covers Charlotte Douglas International Airport (CLT). CLT's rental cars page lists eight rental car companies — Alamo, Avis, Budget, Dollar, Enterprise, Hertz, National, and Sixt — with counters in the Rental Car Facility in the Level 2 lobby of the Hourly Deck in front of the terminal, so there is no shuttle. From baggage claim, CLT says to take the Lower Level Walkway and then the elevator to the Level 2 Lobby. Hours below come from each company's own location page where readable, checked on December 20, 2026. They are not live availability.",
+  "listings": [
+    {
+      "name": "Alamo — CLT Rental Car Facility",
+      "website": "https://www.alamo.com/en_US/car-rental/locations/us/cltt71-charlotte-douglas-airport.html",
+      "phone": "+1-877-222-9075 (per CLT page); location +1 844-366-8844 (per Alamo page)",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Rental Car Facility, Level 2 lobby of the Hourly Deck in front of the terminal (per CLT rental cars page)"
+        },
+        {
+          "label": "Pickup directions",
+          "value": "Pickup: on the Arrivals/Baggage Claim Level, take the escalator or elevator to the Lower Level Walkway, go through it, and take the elevator to the Level 2 Lobby, then go to your rental company's counter (per CLT)"
+        },
+        {
+          "label": "Return directions",
+          "value": "Returns: follow signage toward the Hourly Deck, drive past the Hourly Deck entrance and take the next entrance on the left for Rental Car Returns; then take the elevators on the south side of the Deck to Level 5 (Bridge) or Level 1 (Lower Level Walkway) to reach the terminal (per CLT)"
+        },
+        {
+          "label": "Arrival directions",
+          "value": "From baggage claim take the elevator to level 5, walk across the skybridge, take the elevator to level 2, and proceed to the Alamo counter inside the main lobby (per Alamo page)"
+        },
+        {
+          "label": "After-hours returns",
+          "value": "Alamo lists After Hours Return as available (per Alamo page)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CLT Airport rental cars page",
+          "url": "https://www.cltairport.com/to-and-from/rental-cars/"
+        },
+        {
+          "label": "Alamo Charlotte Douglas International Airport (CLT) location page",
+          "url": "https://www.alamo.com/en_US/car-rental/locations/us/cltt71-charlotte-douglas-airport.html"
+        }
+      ],
+      "notes": "Alamo's location page does not show counter hours in readable text, and CLT's page does not list hours, so hours are not listed; call to confirm.",
+      "address": {
+        "street": "5489 R C Josh Birmingham Pkwy",
+        "locality": "Charlotte",
+        "region": "NC",
+        "postalCode": "28214"
+      },
+      "lastChecked": "2026-12-20"
+    },
+    {
+      "name": "National — CLT Rental Car Facility",
+      "website": "https://www.nationalcar.com/en/car-rental-locations/us/nc/charlotte-douglas-international-airport-53nx.html",
+      "phone": "+1-877-222-9058 (per CLT page); location +1 844-366-8843 (per National page)",
+      "hours": "Daily 04:00-23:59 (per National location page data)",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Rental Car Facility, Level 2 lobby of the Hourly Deck in front of the terminal (per CLT rental cars page)"
+        },
+        {
+          "label": "Pickup directions",
+          "value": "Pickup: on the Arrivals/Baggage Claim Level, take the escalator or elevator to the Lower Level Walkway, go through it, and take the elevator to the Level 2 Lobby, then go to your rental company's counter (per CLT)"
+        },
+        {
+          "label": "Return directions",
+          "value": "Returns: follow signage toward the Hourly Deck, drive past the Hourly Deck entrance and take the next entrance on the left for Rental Car Returns; then take the elevators on the south side of the Deck to Level 5 (Bridge) or Level 1 (Lower Level Walkway) to reach the terminal (per CLT)"
+        },
+        {
+          "label": "Arrival directions",
+          "value": "From baggage claim take the elevator to level 5, walk across the skybridge, take the elevator to level 2, and proceed to the National counter in the main lobby (per National page)"
+        },
+        {
+          "label": "After-hours returns",
+          "value": "After Hours Return, Drop & Go, and Emerald Aisle listed as available; National says to return the vehicle to the Rental Car facility on the 2nd floor and leave the keys inside the vehicle in the return lane (per National page)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CLT Airport rental cars page",
+          "url": "https://www.cltairport.com/to-and-from/rental-cars/"
+        },
+        {
+          "label": "National Charlotte Douglas International Airport (CLT) location page",
+          "url": "https://www.nationalcar.com/en/car-rental-locations/us/nc/charlotte-douglas-international-airport-53nx.html"
+        }
+      ],
+      "address": {
+        "street": "5489 R C Josh Birmingham Pkwy",
+        "locality": "Charlotte",
+        "region": "NC",
+        "postalCode": "28214"
+      },
+      "lastChecked": "2026-12-20"
+    },
+    {
+      "name": "Enterprise — CLT Rental Car Facility",
+      "website": "https://www.enterprise.com/en/car-rental/locations/us/nc/charlotte-douglas-international-airport-53nz.html",
+      "phone": "+1-800-261-7331 (per CLT page); location +1 833-336-0426 (per Enterprise page)",
+      "hours": "Sunday–Saturday, 04:00 AM - 11:59 PM (per Enterprise location page)",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Rental Car Facility, Level 2 lobby of the Hourly Deck in front of the terminal (per CLT rental cars page)"
+        },
+        {
+          "label": "Pickup directions",
+          "value": "Pickup: on the Arrivals/Baggage Claim Level, take the escalator or elevator to the Lower Level Walkway, go through it, and take the elevator to the Level 2 Lobby, then go to your rental company's counter (per CLT)"
+        },
+        {
+          "label": "Return directions",
+          "value": "Returns: follow signage toward the Hourly Deck, drive past the Hourly Deck entrance and take the next entrance on the left for Rental Car Returns; then take the elevators on the south side of the Deck to Level 5 (Bridge) or Level 1 (Lower Level Walkway) to reach the terminal (per CLT)"
+        },
+        {
+          "label": "Arrival directions",
+          "value": "From baggage claim take the elevator to level 5, walk across the skybridge, take the elevator to level 2, and proceed to the Enterprise counter in the main lobby (per Enterprise page)"
+        },
+        {
+          "label": "After-hours returns",
+          "value": "After-Hours Returns Available; Enterprise says to park in the Enterprise return lane and leave the keys inside the vehicle (per Enterprise page)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CLT Airport rental cars page",
+          "url": "https://www.cltairport.com/to-and-from/rental-cars/"
+        },
+        {
+          "label": "Enterprise Charlotte Douglas International Airport (CLT) location page",
+          "url": "https://www.enterprise.com/en/car-rental/locations/us/nc/charlotte-douglas-international-airport-53nz.html"
+        }
+      ],
+      "address": {
+        "street": "5489 R C Josh Birmingham Pkwy",
+        "locality": "Charlotte",
+        "region": "NC",
+        "postalCode": "28214"
+      },
+      "lastChecked": "2026-12-20"
+    },
+    {
+      "name": "Avis — CLT Rental Car Facility",
+      "website": "https://www.avis.com/en/locations/nam/us/nc/charlotte/clt",
+      "phone": "+1-800-633-3469 (per CLT page); location (1) 704-359-4590 (per Avis page)",
+      "hours": "Sun–Sat 05:00 AM - 02:00 AM; 24 hour drop off (per Avis location page)",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Rental Car Facility, Level 2 lobby of the Hourly Deck in front of the terminal (per CLT rental cars page)"
+        },
+        {
+          "label": "Pickup directions",
+          "value": "Pickup: on the Arrivals/Baggage Claim Level, take the escalator or elevator to the Lower Level Walkway, go through it, and take the elevator to the Level 2 Lobby, then go to your rental company's counter (per CLT)"
+        },
+        {
+          "label": "Return directions",
+          "value": "Returns: follow signage toward the Hourly Deck, drive past the Hourly Deck entrance and take the next entrance on the left for Rental Car Returns; then take the elevators on the south side of the Deck to Level 5 (Bridge) or Level 1 (Lower Level Walkway) to reach the terminal (per CLT)"
+        },
+        {
+          "label": "After-hours returns",
+          "value": "Avis says the return area is staffed from 4am to midnight and closed from midnight to 4am; after-hours returns are permitted by parking and locking the vehicle in a return space and placing the contract and keys in the key drop box (per Avis page)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CLT Airport rental cars page",
+          "url": "https://www.cltairport.com/to-and-from/rental-cars/"
+        },
+        {
+          "label": "Avis Charlotte Douglas Intl Airport (CLT) location page",
+          "url": "https://www.avis.com/en/locations/nam/us/nc/charlotte/clt"
+        }
+      ],
+      "notes": "Avis's page gives walk-up directions that mention the Budget elevator core, down 1 level to the rental counter.",
+      "address": {
+        "street": "5489 Josh Birmingham Pkwy",
+        "locality": "Charlotte",
+        "region": "NC",
+        "postalCode": "28208"
+      },
+      "lastChecked": "2026-12-20"
+    },
+    {
+      "name": "Budget — CLT Rental Car Facility",
+      "website": "https://www.budget.com/en/locations/us/nc/charlotte/clt",
+      "phone": "+1-800-218-7992 (per CLT page); location 7043595701 (per Budget page)",
+      "hours": "Sun - Sat 5:00 AM - 2:00 AM (per Budget location page)",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Rental Car Facility, Level 2 lobby of the Hourly Deck in front of the terminal (per CLT rental cars page)"
+        },
+        {
+          "label": "Pickup directions",
+          "value": "Pickup: on the Arrivals/Baggage Claim Level, take the escalator or elevator to the Lower Level Walkway, go through it, and take the elevator to the Level 2 Lobby, then go to your rental company's counter (per CLT)"
+        },
+        {
+          "label": "Return directions",
+          "value": "Returns: follow signage toward the Hourly Deck, drive past the Hourly Deck entrance and take the next entrance on the left for Rental Car Returns; then take the elevators on the south side of the Deck to Level 5 (Bridge) or Level 1 (Lower Level Walkway) to reach the terminal (per CLT)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CLT Airport rental cars page",
+          "url": "https://www.cltairport.com/to-and-from/rental-cars/"
+        },
+        {
+          "label": "Budget Charlotte Douglas Intl Airport (CLT) location page",
+          "url": "https://www.budget.com/en/locations/us/nc/charlotte/clt"
+        }
+      ],
+      "notes": "Budget's page describes the location type as Corporate and lists a Keydrop Location.",
+      "address": {
+        "street": "5489 Josh Birmingham Pkwy",
+        "locality": "Charlotte",
+        "region": "NC",
+        "postalCode": "28208"
+      },
+      "lastChecked": "2026-12-20"
+    },
+    {
+      "name": "Hertz — CLT Rental Car Facility",
+      "website": "https://www.hertz.com/us/en/location/unitedstates/northcarolina/charlotte/cltt12",
+      "phone": "+1-800-654-3131 (per CLT page); location +1 704-359-0114 (per Hertz page)",
+      "hours": "Monday–Saturday, 12:00 am - 01:00 am and 06:00 am - 11:59 pm (per Hertz location page); the page shows no hours for Sunday, so confirm Sunday hours with the counter",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Rental Car Facility, Level 2 lobby of the Hourly Deck in front of the terminal (per CLT rental cars page)"
+        },
+        {
+          "label": "Pickup directions",
+          "value": "Pickup: on the Arrivals/Baggage Claim Level, take the escalator or elevator to the Lower Level Walkway, go through it, and take the elevator to the Level 2 Lobby, then go to your rental company's counter (per CLT)"
+        },
+        {
+          "label": "Return directions",
+          "value": "Returns: follow signage toward the Hourly Deck, drive past the Hourly Deck entrance and take the next entrance on the left for Rental Car Returns; then take the elevators on the south side of the Deck to Level 5 (Bridge) or Level 1 (Lower Level Walkway) to reach the terminal (per CLT)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CLT Airport rental cars page",
+          "url": "https://www.cltairport.com/to-and-from/rental-cars/"
+        },
+        {
+          "label": "Hertz Charlotte Douglas International Airport (CLT) location page",
+          "url": "https://www.hertz.com/us/en/location/unitedstates/northcarolina/charlotte/cltt12"
+        }
+      ],
+      "address": {
+        "street": "5489 Josh Birmingham Pkwy",
+        "locality": "Charlotte",
+        "region": "NC",
+        "postalCode": "28214"
+      },
+      "lastChecked": "2026-12-20"
+    },
+    {
+      "name": "Dollar — CLT airport",
+      "website": "https://www.dollar.com/us/en/location/unitedstates/northcarolina/charlotte/clt",
+      "phone": "+1-800-800-4000 (per CLT page); location +1 866-434-2226 (per Dollar page)",
+      "hours": "Monday–Sunday, 06:00 am - 11:59 pm (per Dollar location page)",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Rental Car Facility, Level 2 lobby of the Hourly Deck in front of the terminal (per CLT rental cars page)"
+        },
+        {
+          "label": "Pickup directions",
+          "value": "Pickup: on the Arrivals/Baggage Claim Level, take the escalator or elevator to the Lower Level Walkway, go through it, and take the elevator to the Level 2 Lobby, then go to your rental company's counter (per CLT)"
+        },
+        {
+          "label": "Return directions",
+          "value": "Returns: follow signage toward the Hourly Deck, drive past the Hourly Deck entrance and take the next entrance on the left for Rental Car Returns; then take the elevators on the south side of the Deck to Level 5 (Bridge) or Level 1 (Lower Level Walkway) to reach the terminal (per CLT)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CLT Airport rental cars page",
+          "url": "https://www.cltairport.com/to-and-from/rental-cars/"
+        },
+        {
+          "label": "Dollar Charlotte Douglas International Airport location page",
+          "url": "https://www.dollar.com/us/en/location/unitedstates/northcarolina/charlotte/clt"
+        }
+      ],
+      "notes": "CLT's rental cars page links Dollar to Dollar's Charlotte site map rather than a single location page.",
+      "address": {
+        "street": "5489 Josh Birmingham Pkwy",
+        "locality": "Charlotte",
+        "region": "NC",
+        "postalCode": "28208"
+      },
+      "lastChecked": "2026-12-20"
+    },
+    {
+      "name": "SIXT — CLT Rental Car Facility",
+      "website": "https://www.sixt.com/car-rental/usa/charlotte/charlotte-airport/",
+      "phone": "+1-888-749-8227 (per CLT page)",
+      "hours": "Business hours Mon - Sun 06:00 - 00:00; Public Holidays 06:00 - 00:00; 24h Return (per SIXT branch page)",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Rental Car Facility, Level 2 lobby of the Hourly Deck in front of the terminal (per CLT rental cars page)"
+        },
+        {
+          "label": "Pickup directions",
+          "value": "Pickup: on the Arrivals/Baggage Claim Level, take the escalator or elevator to the Lower Level Walkway, go through it, and take the elevator to the Level 2 Lobby, then go to your rental company's counter (per CLT)"
+        },
+        {
+          "label": "Return directions",
+          "value": "Returns: follow signage toward the Hourly Deck, drive past the Hourly Deck entrance and take the next entrance on the left for Rental Car Returns; then take the elevators on the south side of the Deck to Level 5 (Bridge) or Level 1 (Lower Level Walkway) to reach the terminal (per CLT)"
+        },
+        {
+          "label": "Arrival directions",
+          "value": "SIXT says to go from Arrivals/Baggage Claim to Level 3, Door 3 by American Airlines ticketing or Checkpoint C, cross to the Hourly Deck, and take the elevator from Level 5 down to Level 2; the SIXT counter is on the right in the Level 2 lobby (per SIXT page)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CLT Airport rental cars page",
+          "url": "https://www.cltairport.com/to-and-from/rental-cars/"
+        },
+        {
+          "label": "SIXT Car rental Charlotte Airport (CLT) branch page",
+          "url": "https://www.sixt.com/car-rental/usa/charlotte/charlotte-airport/"
+        }
+      ],
+      "address": {
+        "street": "5489 Josh Birmingham Parkway",
+        "locality": "Charlotte",
+        "region": "NC",
+        "postalCode": "28208"
+      },
+      "lastChecked": "2026-12-20"
+    }
+  ],
+  "tips": [
+    "All eight companies CLT lists are in the same Rental Car Facility on Level 2 of the Hourly Deck, so if your company is sold out you can walk to the other counters.",
+    "Early arrivals: Enterprise and National list hours starting at 4:00 AM, and Avis and Budget list 5:00 AM - 2:00 AM, per their location pages checked on 2026-12-20.",
+    "Late returns: Avis lists 24 hour drop off, SIXT lists 24h Return, and Alamo, National, and Enterprise list after-hours returns (checked on 2026-12-20). Avis says its return area is closed from midnight to 4am but after-hours returns are still permitted via the key drop box.",
+    "Hertz's location page lists Monday–Saturday hours of 12:00 am - 01:00 am and 06:00 am - 11:59 pm but shows no Sunday hours, so confirm Sunday hours with Hertz.",
+    "CLT says all questions regarding rates, reservations, and availability should be directed to the individual companies."
+  ],
+  "faqs": [
+    {
+      "q": "Where are the rental car counters at Charlotte Douglas airport (CLT)?",
+      "a": "CLT's rental cars page says rental car companies are located in the Rental Car Facility in the Level 2 lobby of the Hourly Deck in front of the terminal. From the Arrivals/Baggage Claim Level, take the escalator or elevator to the Lower Level Walkway, go through it, and take the elevator to the Level 2 Lobby."
+    },
+    {
+      "q": "Which rental car companies are at CLT?",
+      "a": "CLT's rental cars page lists Alamo, Avis, Budget, Dollar, Enterprise, Hertz, National, and Sixt (checked December 20, 2026)."
+    },
+    {
+      "q": "What are the rental counter hours at CLT?",
+      "a": "Per each company's own location page checked December 20, 2026: Enterprise and National 4:00 AM - 11:59 PM daily, Avis and Budget 5:00 AM - 2:00 AM daily, SIXT 6:00 AM - midnight daily, Dollar 6:00 am - 11:59 pm daily, and Hertz Monday–Saturday 12:00 am - 1:00 am and 6:00 am - 11:59 pm (no Sunday hours shown). Alamo's hours were not readable."
+    },
+    {
+      "q": "What if rental cars at CLT are sold out?",
+      "a": "Check the other counters in the same Rental Car Facility on Level 2 of the Hourly Deck; CLT lists eight companies there. CLT says questions about availability should go to the individual companies, so call the counter or check the company's own site."
+    }
+  ]
+}
