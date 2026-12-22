@@ -1,0 +1,453 @@
+{
+  "city": "San Antonio",
+  "state": "TX",
+  "stateName": "Texas",
+  "citySlug": "san-antonio",
+  "lastUpdated": "2026-12-21",
+  "metaDescription": "San Antonio International Airport (SAT) rental cars: the 11 companies on SAT's rental cars page in the Consolidated Car Rental Facility, counter hours from each company's own page, phone numbers, and directions across the Terminal B Sky Bridge.",
+  "intro": "This page covers San Antonio International Airport (SAT). SAT's rental cars page lists 11 rental car companies — Alamo, Avis, Budget, Dollar, Enterprise, Fox, Hertz, National, Payless, Sixt, and Thrifty — with counters in the lobby of the Consolidated Car Rental Facility, reached by taking the elevator or escalator to the Mezzanine Level in Terminal B and crossing the Sky Bridge, so there is no shuttle. Hours below come from each company's own location page where readable, checked on December 21, 2026; SAT's page lists different hours for several companies, and those differences are noted. They are not live availability.",
+  "listings": [
+    {
+      "name": "Alamo — SAT Consolidated Car Rental Facility",
+      "website": "https://www.alamo.com/en_US/car-rental/locations/us/satt71-san-antonio-airport.html",
+      "phone": "210.348.6806 (per SAT page); location +1 833-336-0432 (per Alamo page)",
+      "hours": "24 Hours (per SAT rental cars page); Alamo's own location page does not show hours in readable text",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Consolidated Car Rental Facility lobby, reached from the Mezzanine Level in Terminal B across the Sky Bridge (per SAT rental cars page)"
+        },
+        {
+          "label": "Pickup directions",
+          "value": "Take the elevator or escalator to the Mezzanine Level in Terminal B and cross the Sky Bridge to the Consolidated Car Rental Facility (per SAT rental cars page)"
+        },
+        {
+          "label": "Arrival directions",
+          "value": "From inside the airport, follow the rental car signs across the sky bridge to the Alamo rental counter (per Alamo page)"
+        },
+        {
+          "label": "After-hours returns",
+          "value": "Alamo lists After Hours Return; its policy says to return the vehicle to the consolidated rental return location for Enterprise, National and Alamo and leave the keys in the vehicle (per Alamo page)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "San Antonio International Airport rental cars page",
+          "url": "https://flysanantonio.com/ground-transportation/rental-cars/"
+        },
+        {
+          "label": "Alamo San Antonio International Airport (SAT) location page",
+          "url": "https://www.alamo.com/en_US/car-rental/locations/us/satt71-san-antonio-airport.html"
+        }
+      ],
+      "notes": "Alamo's location page lists a self-service kiosk, Skip the Counter, and Accelerated Check-in.",
+      "address": {
+        "street": "9559 Airport Blvd",
+        "locality": "San Antonio",
+        "region": "TX",
+        "postalCode": "78216"
+      },
+      "lastChecked": "2026-12-21"
+    },
+    {
+      "name": "Enterprise — SAT Consolidated Car Rental Facility",
+      "website": "https://www.enterprise.com/en/car-rental-locations/us/tx/san-antonio-international-airport-52a1.html",
+      "phone": "1.800.736.8222 (per SAT page); location +1 833-336-0430 (per Enterprise page)",
+      "hours": "Sunday–Saturday, 05:00 AM - 11:59 PM (per Enterprise location page); SAT's rental cars page lists Enterprise as 24 Hours, so confirm with the counter",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Consolidated Car Rental Facility lobby, reached from the Mezzanine Level in Terminal B across the Sky Bridge (per SAT rental cars page)"
+        },
+        {
+          "label": "Pickup directions",
+          "value": "Take the elevator or escalator to the Mezzanine Level in Terminal B and cross the Sky Bridge to the Consolidated Car Rental Facility (per SAT rental cars page)"
+        },
+        {
+          "label": "Arrival directions",
+          "value": "From inside the airport, follow the Rental Car Signs across the Sky Bridge to the Enterprise Rental Counter (per Enterprise page)"
+        },
+        {
+          "label": "After-hours returns",
+          "value": "After-Hours Returns Available; Pick-Up Service Unavailable (per Enterprise page)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "San Antonio International Airport rental cars page",
+          "url": "https://flysanantonio.com/ground-transportation/rental-cars/"
+        },
+        {
+          "label": "Enterprise San Antonio International Airport (SAT) location page",
+          "url": "https://www.enterprise.com/en/car-rental-locations/us/tx/san-antonio-international-airport-52a1.html"
+        }
+      ],
+      "notes": "Enterprise's page says rentals are returned to the same address, 9559 Airport Blvd.",
+      "address": {
+        "street": "9559 Airport Blvd",
+        "locality": "San Antonio",
+        "region": "TX",
+        "postalCode": "78216"
+      },
+      "lastChecked": "2026-12-21"
+    },
+    {
+      "name": "National — SAT Consolidated Car Rental Facility",
+      "website": "https://www.nationalcar.com/en/car-rental-locations/us/tx/san-antonio-international-airport-52a2.html",
+      "phone": "1.800.CAR.RENT (per SAT page); location +1 833-336-0431 (per National page)",
+      "hours": "24 Hours (per SAT rental cars page); National's own location page does not show hours in readable text",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Consolidated Car Rental Facility lobby, reached from the Mezzanine Level in Terminal B across the Sky Bridge (per SAT rental cars page)"
+        },
+        {
+          "label": "Pickup directions",
+          "value": "Take the elevator or escalator to the Mezzanine Level in Terminal B and cross the Sky Bridge to the Consolidated Car Rental Facility (per SAT rental cars page)"
+        },
+        {
+          "label": "Arrival directions",
+          "value": "From inside the airport, follow the Rental Car Signs across the Sky Bridge to the National Rental Counter; Emerald Club members proceed through the double sliding doors and down the escalator into the National Emerald Aisle (per National page)"
+        },
+        {
+          "label": "After-hours returns",
+          "value": "After Hours Return: Available; Drop & Go and Emerald Aisle: Available (per National page)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "San Antonio International Airport rental cars page",
+          "url": "https://flysanantonio.com/ground-transportation/rental-cars/"
+        },
+        {
+          "label": "National San Antonio International Airport (SAT) location page",
+          "url": "https://www.nationalcar.com/en/car-rental-locations/us/tx/san-antonio-international-airport-52a2.html"
+        }
+      ],
+      "address": {
+        "street": "9559 Airport Blvd",
+        "locality": "San Antonio",
+        "region": "TX",
+        "postalCode": "78216"
+      },
+      "lastChecked": "2026-12-21"
+    },
+    {
+      "name": "Avis — SAT Consolidated Car Rental Facility",
+      "website": "https://www.avis.com/en/locations/nam/us/tx/san-antonio/sat",
+      "phone": "1.800.331.1212 (per SAT page); location (1) 210-822-1134 (per Avis page)",
+      "hours": "Sun–Fri 07:00 AM - 01:30 AM; Sat 07:30 AM - 01:15 AM; 24 hour drop off (per Avis location page)",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Consolidated Car Rental Facility lobby, reached from the Mezzanine Level in Terminal B across the Sky Bridge (per SAT rental cars page)"
+        },
+        {
+          "label": "Pickup directions",
+          "value": "Take the elevator or escalator to the Mezzanine Level in Terminal B and cross the Sky Bridge to the Consolidated Car Rental Facility (per SAT rental cars page)"
+        },
+        {
+          "label": "Preferred service",
+          "value": "Take the Sky Bridge over from the terminal and then take the elevator or the escalator to the 5th floor to receive your preprinted rental contract and keys (per Avis page)"
+        },
+        {
+          "label": "After-hours returns",
+          "value": "24 hour drop off; lock the vehicle and place the keys in the key drop box for after-hours returns in the return area (per Avis page)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "San Antonio International Airport rental cars page",
+          "url": "https://flysanantonio.com/ground-transportation/rental-cars/"
+        },
+        {
+          "label": "Avis San Antonio Airport (SAT) location page",
+          "url": "https://www.avis.com/en/locations/nam/us/tx/san-antonio/sat"
+        }
+      ],
+      "notes": "SAT's rental cars page lists different Avis hours (Sunday – Friday 8 am – 12 pm, Saturday 8 am – 11 pm); the hours above are from Avis's own page, checked 2026-12-21.",
+      "address": {
+        "street": "9559 Airport Blvd",
+        "locality": "San Antonio",
+        "region": "TX",
+        "postalCode": "78216"
+      },
+      "lastChecked": "2026-12-21"
+    },
+    {
+      "name": "Budget — SAT Consolidated Car Rental Facility",
+      "website": "https://www.budget.com/en/locations/us/tx/san-antonio/sat",
+      "phone": "1.800.527.0700 (per SAT page); location 2108051628 (per Budget page)",
+      "hours": "Sun - Fri 7:00 AM - 1:30 AM; Sat 7:30 AM - 1:15 AM (per Budget location page)",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Consolidated Car Rental Facility lobby, reached from the Mezzanine Level in Terminal B across the Sky Bridge (per SAT rental cars page)"
+        },
+        {
+          "label": "Pickup directions",
+          "value": "Take the elevator or escalator to the Mezzanine Level in Terminal B and cross the Sky Bridge to the Consolidated Car Rental Facility (per SAT rental cars page)"
+        },
+        {
+          "label": "Key drop",
+          "value": "Budget lists the location as a Keydrop Location (per Budget page)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "San Antonio International Airport rental cars page",
+          "url": "https://flysanantonio.com/ground-transportation/rental-cars/"
+        },
+        {
+          "label": "Budget San Antonio Airport (SAT) location page",
+          "url": "https://www.budget.com/en/locations/us/tx/san-antonio/sat"
+        }
+      ],
+      "notes": "Budget's page says that if you are flying in, the rental counter is within the terminal with a short walk to the car lot. SAT's rental cars page lists different Budget hours (Sunday – Friday 7:30 am – 11 pm, Saturday 7:30 am – 9 pm).",
+      "address": {
+        "street": "9559 Airport Blvd",
+        "locality": "San Antonio",
+        "region": "TX",
+        "postalCode": "78216"
+      },
+      "lastChecked": "2026-12-21"
+    },
+    {
+      "name": "Payless — SAT Consolidated Car Rental Facility",
+      "website": "https://www.paylesscar.com/en/locations/us/tx/san-antonio/sat",
+      "phone": "210.822.2863 (per SAT page)",
+      "hours": "Sun - Fri 7:00 AM - 1:30 AM; Sat 7:30 AM - 1:15 AM (per Payless location page)",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Consolidated Car Rental Facility lobby, reached from the Mezzanine Level in Terminal B across the Sky Bridge (per SAT rental cars page)"
+        },
+        {
+          "label": "Pickup directions",
+          "value": "Take the elevator or escalator to the Mezzanine Level in Terminal B and cross the Sky Bridge to the Consolidated Car Rental Facility (per SAT rental cars page)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "San Antonio International Airport rental cars page",
+          "url": "https://flysanantonio.com/ground-transportation/rental-cars/"
+        },
+        {
+          "label": "Payless San Antonio Intl Airport location page",
+          "url": "https://www.paylesscar.com/en/locations/us/tx/san-antonio/sat"
+        }
+      ],
+      "notes": "SAT's rental cars page lists different Payless hours (Sunday – Friday 8 am – 12 pm, Saturday 8 am – 11 pm).",
+      "address": {
+        "street": "9559 Airport Blvd",
+        "locality": "San Antonio",
+        "region": "TX",
+        "postalCode": "78216"
+      },
+      "lastChecked": "2026-12-21"
+    },
+    {
+      "name": "Hertz — SAT Consolidated Car Rental Facility",
+      "website": "https://www.hertz.com/us/en/location/unitedstates/texas/sanantonio/satt11",
+      "phone": "1.800.654.3131 (per SAT page); location +1 210-714-9923 (per Hertz page)",
+      "hours": "Monday–Sunday, 06:00 am - 11:59 pm (per Hertz location page)",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Consolidated Car Rental Facility lobby, reached from the Mezzanine Level in Terminal B across the Sky Bridge (per SAT rental cars page)"
+        },
+        {
+          "label": "Pickup directions",
+          "value": "Take the elevator or escalator to the Mezzanine Level in Terminal B and cross the Sky Bridge to the Consolidated Car Rental Facility (per SAT rental cars page)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "San Antonio International Airport rental cars page",
+          "url": "https://flysanantonio.com/ground-transportation/rental-cars/"
+        },
+        {
+          "label": "Hertz San Antonio International Airport (SAT) location page",
+          "url": "https://www.hertz.com/us/en/location/unitedstates/texas/sanantonio/satt11"
+        }
+      ],
+      "notes": "SAT's rental cars page lists different Hertz hours (Sunday – Friday 8 am – 11 pm, Saturday 8 am – 8 pm).",
+      "address": {
+        "street": "9559 Airport Blvd",
+        "locality": "San Antonio",
+        "region": "TX",
+        "postalCode": "78216"
+      },
+      "lastChecked": "2026-12-21"
+    },
+    {
+      "name": "Dollar — SAT Consolidated Car Rental Facility",
+      "website": "https://www.dollar.com/us/en/location/unitedstates/texas/sanantonio/sat",
+      "phone": "1.800.800.3665 (per SAT page); location +1 866-434-2226 (per Dollar page)",
+      "hours": "Monday–Sunday, 08:00 am - 11:00 pm (per Dollar location page)",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Consolidated Car Rental Facility lobby, reached from the Mezzanine Level in Terminal B across the Sky Bridge (per SAT rental cars page)"
+        },
+        {
+          "label": "Pickup directions",
+          "value": "Take the elevator or escalator to the Mezzanine Level in Terminal B and cross the Sky Bridge to the Consolidated Car Rental Facility (per SAT rental cars page)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "San Antonio International Airport rental cars page",
+          "url": "https://flysanantonio.com/ground-transportation/rental-cars/"
+        },
+        {
+          "label": "Dollar San Antonio International Airport location page",
+          "url": "https://www.dollar.com/us/en/location/unitedstates/texas/sanantonio/sat"
+        }
+      ],
+      "notes": "SAT's rental cars page lists Dollar as Sunday – Friday 8 am – 11 pm, Saturday 8 am – 8 pm.",
+      "address": {
+        "street": "9559 Airport Blvd",
+        "locality": "San Antonio",
+        "region": "TX",
+        "postalCode": "78216"
+      },
+      "lastChecked": "2026-12-21"
+    },
+    {
+      "name": "Thrifty — SAT Consolidated Car Rental Facility",
+      "website": "https://www.thrifty.com/us/en/location/unitedstates/texas/sanantonio/sat",
+      "phone": "1.800.THRIFTY (per SAT page); location +1 877-283-0898 (per Thrifty page)",
+      "hours": "Monday–Sunday, 08:00 am - 11:00 pm (per Thrifty location page)",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Consolidated Car Rental Facility lobby, reached from the Mezzanine Level in Terminal B across the Sky Bridge (per SAT rental cars page)"
+        },
+        {
+          "label": "Pickup directions",
+          "value": "Take the elevator or escalator to the Mezzanine Level in Terminal B and cross the Sky Bridge to the Consolidated Car Rental Facility (per SAT rental cars page)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "San Antonio International Airport rental cars page",
+          "url": "https://flysanantonio.com/ground-transportation/rental-cars/"
+        },
+        {
+          "label": "Thrifty San Antonio International Airport location page",
+          "url": "https://www.thrifty.com/us/en/location/unitedstates/texas/sanantonio/sat"
+        }
+      ],
+      "notes": "SAT's rental cars page lists Thrifty as Sunday – Friday 8 am – 11 pm, Saturday 8 am – 8 pm.",
+      "address": {
+        "street": "9559 Airport Blvd",
+        "locality": "San Antonio",
+        "region": "TX",
+        "postalCode": "78216"
+      },
+      "lastChecked": "2026-12-21"
+    },
+    {
+      "name": "SIXT — SAT Rental Car Center",
+      "website": "https://www.sixt.com/car-rental/usa/san-antonio/san-antonio-int-ap/",
+      "phone": "1.888.747.7498 (per SAT page)",
+      "hours": "Business hours Mon - Sun 05:30 - 00:00; Public Holidays 05:30 - 00:00; 24h Return (per SIXT branch page)",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Consolidated Car Rental Facility lobby, reached from the Mezzanine Level in Terminal B across the Sky Bridge (per SAT rental cars page)"
+        },
+        {
+          "label": "Pickup directions",
+          "value": "Take the elevator or escalator to the Mezzanine Level in Terminal B and cross the Sky Bridge to the Consolidated Car Rental Facility (per SAT rental cars page)"
+        },
+        {
+          "label": "Arrival directions",
+          "value": "From the arrival terminal, take the elevator/escalator to the 3rd level following the signs for the Rental Car Center, cross the skybridge walkway, and proceed to the main hall where SIXT is on the left end (per SIXT page)"
+        },
+        {
+          "label": "Returns",
+          "value": "Follow signs to Rental Car Return, take the ramp to the 5th floor, and follow signs to the SIXT car return area (per SIXT page)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "San Antonio International Airport rental cars page",
+          "url": "https://flysanantonio.com/ground-transportation/rental-cars/"
+        },
+        {
+          "label": "SIXT San Antonio Airport (SAT) branch page",
+          "url": "https://www.sixt.com/car-rental/usa/san-antonio/san-antonio-int-ap/"
+        }
+      ],
+      "notes": "SAT's rental cars page lists SIXT as Sunday – Saturday 6 am – 10 pm.",
+      "address": {
+        "street": "9559 South Terminal Drive",
+        "locality": "San Antonio",
+        "region": "TX",
+        "postalCode": "78216-4832"
+      },
+      "lastChecked": "2026-12-21"
+    },
+    {
+      "name": "Fox Rent A Car — SAT Consolidated Car Rental Facility",
+      "website": "https://www.foxrentacar.com/en/locations/united-states/texas/san-antonio-airport.html",
+      "phone": "210.625.6600 (per SAT page); location +1 (210) 253-1909 (per Fox page)",
+      "hours": "Daily 8:00 AM–12:00 AM (per Fox location page)",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Consolidated Car Rental Facility lobby, reached from the Mezzanine Level in Terminal B across the Sky Bridge (per SAT rental cars page)"
+        },
+        {
+          "label": "Pickup directions",
+          "value": "Take the elevator or escalator to the Mezzanine Level in Terminal B and cross the Sky Bridge to the Consolidated Car Rental Facility (per SAT rental cars page)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "San Antonio International Airport rental cars page",
+          "url": "https://flysanantonio.com/ground-transportation/rental-cars/"
+        },
+        {
+          "label": "Fox Rent A Car San Antonio Airport (SAT) location page",
+          "url": "https://www.foxrentacar.com/en/locations/united-states/texas/san-antonio-airport.html"
+        }
+      ],
+      "notes": "Fox's page says to pick up at San Antonio's consolidated rental car facility. SAT's rental cars page lists Fox as Sunday – Saturday 8 am – 12 am.",
+      "address": {
+        "street": "9559 Airport Boulevard, Suite R-352",
+        "locality": "San Antonio",
+        "region": "TX",
+        "postalCode": "78216"
+      },
+      "lastChecked": "2026-12-21"
+    }
+  ],
+  "tips": [
+    "All 11 companies SAT lists are in the Consolidated Car Rental Facility across the Sky Bridge from Terminal B's Mezzanine Level, so if your company is sold out you can walk to the other counters.",
+    "Early arrivals: SIXT lists hours starting at 5:30 AM, and Avis, Budget, and Payless list 7:00 AM Sunday–Friday (7:30 AM Saturday), per their location pages checked on 2026-12-21.",
+    "Late pickups: Avis, Budget, and Payless list closing at 1:30 AM Sunday–Friday and 1:15 AM Saturday; Enterprise and Hertz list 11:59 PM; Fox lists midnight, per their location pages checked on 2026-12-21.",
+    "Returns: Avis lists 24 hour drop off, SIXT lists 24h Return, Enterprise lists after-hours returns, and National lists After Hours Return as available (checked on 2026-12-21).",
+    "SAT's rental cars page lists hours that differ from several companies' own pages (for example Avis, Budget, Enterprise, and SIXT), so confirm with the counter if timing matters."
+  ],
+  "faqs": [
+    {
+      "q": "Where are the rental car counters at San Antonio airport (SAT)?",
+      "a": "SAT's rental cars page says car rental counters are located in the lobby of the Consolidated Car Rental Facility. Take the elevator or escalator to the Mezzanine Level in Terminal B and cross the Sky Bridge."
+    },
+    {
+      "q": "Which rental car companies are at SAT?",
+      "a": "SAT's rental cars page lists Alamo, Avis, Budget, Dollar, Enterprise, Fox, Hertz, National, Payless, Sixt, and Thrifty (checked December 21, 2026)."
+    },
+    {
+      "q": "What are the rental counter hours at SAT?",
+      "a": "Per each company's own location page checked December 21, 2026: Enterprise 5:00 AM - 11:59 PM daily, Hertz 6:00 am - 11:59 pm daily, SIXT 5:30 AM - midnight daily, Avis, Budget, and Payless 7:00 AM - 1:30 AM Sunday–Friday and 7:30 AM - 1:15 AM Saturday, Dollar and Thrifty 8:00 am - 11:00 pm daily, and Fox 8:00 AM - midnight daily. Alamo and National do not show hours on their own pages; SAT's page lists both as 24 Hours."
+    },
+    {
+      "q": "What if rental cars at SAT are sold out?",
+      "a": "Check the other counters in the same Consolidated Car Rental Facility; SAT lists 11 companies there. Call the counter or check the company's own site for availability."
+    }
+  ]
+}
