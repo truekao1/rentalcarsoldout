@@ -1,0 +1,413 @@
+{
+ "city": "Baltimore",
+ "state": "MD",
+ "stateName": "Maryland",
+ "citySlug": "baltimore",
+ "lastUpdated": "2026-12-22",
+ "metaDescription": "Baltimore/Washington International (BWI) rental cars: the 10 companies on BWI's rental cars page in the Car Rental Facility on New Ridge Road, counter hours from each company's own page, phone numbers, and the free Rental Car shuttle from Arrivals.",
+ "intro": "This page covers Baltimore/Washington International Thurgood Marshall Airport (BWI), which serves Baltimore. BWI's rental cars page lists 10 rental car companies — Alamo, Avis, Budget, Dollar, Enterprise, Hertz, National, NextCar, SIXT and Thrifty — at its Car Rental Facility at Stoney Run Road and New Ridge Road in Hanover, reached by the free Rental Car courtesy shuttle from the inner curb of the Arrivals/Lower Level at Doors 1, 11 and 16. Hours below come from each company's own location page where readable, checked on December 22, 2026. BWI's page warns that airport shuttle bus delays are possible during peak periods. They are not live availability.",
+ "listings": [
+  {
+   "name": "Alamo — BWI Car Rental Facility",
+   "website": "https://www.alamo.com/en/car-rental-locations/us/md/baltimore-washington-intl-airport-184c.html",
+   "phone": "1-410-859-8092 (per BWI page); location +1 833-856-0898 (per Alamo page)",
+   "facts": [
+    {
+     "label": "Location",
+     "value": "BWI Car Rental Facility at Stoney Run Road and New Ridge Road (GPS: 7432 New Ridge Rd., Hanover, MD 21076), per BWI rental cars page"
+    },
+    {
+     "label": "Pickup directions",
+     "value": "Free airport courtesy shuttle between the terminal and the Car Rental Facility; arriving passengers board the Rental Car shuttle from the inner curb of the Arrivals/Lower Level at Doors 1, 11 and 16 (per BWI rental cars page)"
+    },
+    {
+     "label": "Arrival directions",
+     "value": "Follow the signs to baggage claim. Exit baggage claim and proceed to the shuttle bus pick-up area. Please proceed to the Alamo counter to obtain your rental agreement and vehicle keys (per Alamo page)"
+    }
+   ],
+   "sources": [
+    {
+     "label": "BWI Thurgood Marshall Airport rental cars page",
+     "url": "https://bwiairport.com/to-from-bwi/rental-cars/"
+    },
+    {
+     "label": "Alamo Baltimore-Washington Intl. Airport (BWI) location page",
+     "url": "https://www.alamo.com/en/car-rental-locations/us/md/baltimore-washington-intl-airport-184c.html"
+    }
+   ],
+   "notes": "Alamo's location page does not show counter hours in readable text. It lists a self-service kiosk, Skip the Counter and Accelerated Check-in, but its rental policies say \"After hours returns service is not available at this location.\"",
+   "address": {
+    "street": "7434 New Ridge Rd",
+    "locality": "Hanover",
+    "region": "MD",
+    "postalCode": "21076"
+   },
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "Avis — BWI Car Rental Facility",
+   "website": "https://www.avis.com/en/locations/nam/us/md/baltimore/bwi",
+   "phone": "1-410-859-1680 (per BWI page); (1) 410-859-1680 (per Avis page)",
+   "hours": "Sun-Sat 06:00 AM - 11:00 PM (per Avis location page); 24 hour drop off",
+   "facts": [
+    {
+     "label": "Location",
+     "value": "BWI Car Rental Facility at Stoney Run Road and New Ridge Road (GPS: 7432 New Ridge Rd., Hanover, MD 21076), per BWI rental cars page"
+    },
+    {
+     "label": "Pickup directions",
+     "value": "Free airport courtesy shuttle between the terminal and the Car Rental Facility; arriving passengers board the Rental Car shuttle from the inner curb of the Arrivals/Lower Level at Doors 1, 11 and 16 (per BWI rental cars page)"
+    },
+    {
+     "label": "Arrival directions",
+     "value": "Follow the signs to the Baggage Claim area in the lower level to collect baggage. Proceed through exit doors in area B of the lower level for the Rental Car Shuttle bus, which is used by all Rental Car companies. The courtesy bus will take you to the Consolidated Rental Car Facility. Proceed inside to the rental counter. (per Avis page)"
+    },
+    {
+     "label": "After-hours returns",
+     "value": "Avis lists 24 hour drop off; customers will be shuttled back to the airport, leave the keys in the car with the doors unlocked (per Avis page)"
+    }
+   ],
+   "sources": [
+    {
+     "label": "BWI Thurgood Marshall Airport rental cars page",
+     "url": "https://bwiairport.com/to-from-bwi/rental-cars/"
+    },
+    {
+     "label": "Avis Baltimore/Washington Intl Airport (BWI) location page",
+     "url": "https://www.avis.com/en/locations/nam/us/md/baltimore/bwi"
+    }
+   ],
+   "notes": "Avis's page says it is located in the airport's Car Rental Facility.",
+   "address": {
+    "street": "7432 New Ridge Rd",
+    "locality": "Hanover",
+    "region": "MD",
+    "postalCode": "21076"
+   },
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "Budget — BWI Car Rental Facility",
+   "website": "https://www.budget.com/en/locations/us/md/hanover/bwi",
+   "phone": "1-410-691-2913 (per BWI page); 4106912913 (per Budget page)",
+   "hours": "Sun - Sat 6:00 AM - 11:00 PM (per Budget location page)",
+   "facts": [
+    {
+     "label": "Location",
+     "value": "BWI Car Rental Facility at Stoney Run Road and New Ridge Road (GPS: 7432 New Ridge Rd., Hanover, MD 21076), per BWI rental cars page"
+    },
+    {
+     "label": "Pickup directions",
+     "value": "Free airport courtesy shuttle between the terminal and the Car Rental Facility; arriving passengers board the Rental Car shuttle from the inner curb of the Arrivals/Lower Level at Doors 1, 11 and 16 (per BWI rental cars page)"
+    },
+    {
+     "label": "Arrival directions",
+     "value": "Follow the signs to the Baggage Claim area in the lower level to collect baggage. Proceed through exit doors in area B of the lower level for the Rental Car Shuttle bus, which is used by all Rental Car companies. The courtesy bus will take you to the Consolidated Rental Car Facility. Proceed inside to the Budget counter. (per Budget page)"
+    },
+    {
+     "label": "Key drop",
+     "value": "Keydrop Location (per Budget page). The Budget return area is closed from 11:00 pm to 6:00 am; Budget says customers returning after that time can return their vehicle to the Avis facility at 7432 New Ridge Road (per Budget page)"
+    }
+   ],
+   "sources": [
+    {
+     "label": "BWI Thurgood Marshall Airport rental cars page",
+     "url": "https://bwiairport.com/to-from-bwi/rental-cars/"
+    },
+    {
+     "label": "Budget BWI Thurgood Marshall Airport location page",
+     "url": "https://www.budget.com/en/locations/us/md/hanover/bwi"
+    }
+   ],
+   "notes": "Budget's page lists pick-up service available, and says the common bus runs every 5 - 7 minutes.",
+   "address": {
+    "street": "7426 New Ridge Rd",
+    "locality": "Hanover",
+    "region": "MD",
+    "postalCode": "21076"
+   },
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "Dollar — BWI Car Rental Facility",
+   "website": "https://www.dollar.com/us/en/location/unitedstates/maryland/hanover/bwi",
+   "phone": "1-410-850-7112 (per BWI page); location +1 866-434-2226 (per Dollar page)",
+   "hours": "Monday–Sunday 07:00 am - 10:00 pm (per Dollar location page)",
+   "facts": [
+    {
+     "label": "Location",
+     "value": "BWI Car Rental Facility at Stoney Run Road and New Ridge Road (GPS: 7432 New Ridge Rd., Hanover, MD 21076), per BWI rental cars page"
+    },
+    {
+     "label": "Pickup directions",
+     "value": "Free airport courtesy shuttle between the terminal and the Car Rental Facility; arriving passengers board the Rental Car shuttle from the inner curb of the Arrivals/Lower Level at Doors 1, 11 and 16 (per BWI rental cars page)"
+    }
+   ],
+   "sources": [
+    {
+     "label": "BWI Thurgood Marshall Airport rental cars page",
+     "url": "https://bwiairport.com/to-from-bwi/rental-cars/"
+    },
+    {
+     "label": "Dollar Baltimore International Airport location page",
+     "url": "https://www.dollar.com/us/en/location/unitedstates/maryland/hanover/bwi"
+    }
+   ],
+   "address": {
+    "street": "7410 New Ridge Road",
+    "locality": "Hanover",
+    "region": "MD",
+    "postalCode": "21076"
+   },
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "Enterprise — BWI Car Rental Facility",
+   "website": "https://www.enterprise.com/en/car-rental-locations/us/md/baltimore-washington-intl-airport-184a.html",
+   "phone": "1-800-325-8007 (per BWI page); location +1 833-856-0899 (per Enterprise page)",
+   "facts": [
+    {
+     "label": "Location",
+     "value": "BWI Car Rental Facility at Stoney Run Road and New Ridge Road (GPS: 7432 New Ridge Rd., Hanover, MD 21076), per BWI rental cars page"
+    },
+    {
+     "label": "Pickup directions",
+     "value": "Free airport courtesy shuttle between the terminal and the Car Rental Facility; arriving passengers board the Rental Car shuttle from the inner curb of the Arrivals/Lower Level at Doors 1, 11 and 16 (per BWI rental cars page)"
+    },
+    {
+     "label": "Arrival directions",
+     "value": "Please proceed outside from the lower-level baggage claim and take the airport shuttle to the consolidated car rental facility (per Enterprise page)"
+    },
+    {
+     "label": "After-hours returns",
+     "value": "After-Hours Returns Available; Pick-Up Service Unavailable. Take the vehicle to the Enterprise return area at the consolidated facility and place keys in the drop box at the Enterprise kiosk in the return garage (per Enterprise page)"
+    }
+   ],
+   "sources": [
+    {
+     "label": "BWI Thurgood Marshall Airport rental cars page",
+     "url": "https://bwiairport.com/to-from-bwi/rental-cars/"
+    },
+    {
+     "label": "Enterprise Baltimore-Washington Intl. Airport (BWI) location page",
+     "url": "https://www.enterprise.com/en/car-rental-locations/us/md/baltimore-washington-intl-airport-184a.html"
+    }
+   ],
+   "notes": "Enterprise's location page shows \"-\" for hours on every day, so hours are not published there. Same street address as Budget, 7426 New Ridge Rd.",
+   "address": {
+    "street": "7426 New Ridge Rd",
+    "locality": "Hanover",
+    "region": "MD",
+    "postalCode": "21076"
+   },
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "Hertz — BWI Car Rental Facility",
+   "website": "https://www.hertz.com/us/en/location/unitedstates/maryland/baltimore/bwit11",
+   "phone": "1-410-850-7400 (per BWI page); location +1 410-684-7900 (per Hertz page)",
+   "hours": "Monday–Saturday 06:00 am - 11:59 pm (per Hertz location page); Sunday hours are not shown on the page",
+   "facts": [
+    {
+     "label": "Location",
+     "value": "BWI Car Rental Facility at Stoney Run Road and New Ridge Road (GPS: 7432 New Ridge Rd., Hanover, MD 21076), per BWI rental cars page"
+    },
+    {
+     "label": "Pickup directions",
+     "value": "Free airport courtesy shuttle between the terminal and the Car Rental Facility; arriving passengers board the Rental Car shuttle from the inner curb of the Arrivals/Lower Level at Doors 1, 11 and 16 (per BWI rental cars page)"
+    },
+    {
+     "label": "Arrival directions",
+     "value": "The Rental Car Shuttle stops at two places outside the lower level baggage claim area; the common rental facility is approximately 5 miles away from the airport terminal (per Hertz page)"
+    }
+   ],
+   "sources": [
+    {
+     "label": "BWI Thurgood Marshall Airport rental cars page",
+     "url": "https://bwiairport.com/to-from-bwi/rental-cars/"
+    },
+    {
+     "label": "Hertz Baltimore-Washington Intl. Airport (BWI) location page",
+     "url": "https://www.hertz.com/us/en/location/unitedstates/maryland/baltimore/bwit11"
+    }
+   ],
+   "address": {
+    "street": "7416 New Ridge Rd",
+    "locality": "Hanover",
+    "region": "MD",
+    "postalCode": "21076"
+   },
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "National — BWI Car Rental Facility",
+   "website": "https://www.nationalcar.com/en/car-rental-locations/us/md/baltimore-washington-intl-airport-184e.html",
+   "phone": "1-410-859-8092 (per BWI page); location +1 833-856-0897 (per National page)",
+   "facts": [
+    {
+     "label": "Location",
+     "value": "BWI Car Rental Facility at Stoney Run Road and New Ridge Road (GPS: 7432 New Ridge Rd., Hanover, MD 21076), per BWI rental cars page"
+    },
+    {
+     "label": "Pickup directions",
+     "value": "Free airport courtesy shuttle between the terminal and the Car Rental Facility; arriving passengers board the Rental Car shuttle from the inner curb of the Arrivals/Lower Level at Doors 1, 11 and 16 (per BWI rental cars page)"
+    },
+    {
+     "label": "Arrival directions",
+     "value": "The rental car shuttle is located by exiting the baggage claim area. Please proceed to the counter inside to obtain your rental agreement (per National page)"
+    },
+    {
+     "label": "After-hours returns",
+     "value": "After hours returns service is not available at this location (per National page)"
+    }
+   ],
+   "sources": [
+    {
+     "label": "BWI Thurgood Marshall Airport rental cars page",
+     "url": "https://bwiairport.com/to-from-bwi/rental-cars/"
+    },
+    {
+     "label": "National Baltimore-Washington Intl. Airport (BWI) location page",
+     "url": "https://www.nationalcar.com/en/car-rental-locations/us/md/baltimore-washington-intl-airport-184e.html"
+    }
+   ],
+   "notes": "National's location page does not show counter hours in readable text. It lists Drop & Go and Emerald Aisle as available.",
+   "address": {
+    "street": "7434 New Ridge Rd",
+    "locality": "Hanover",
+    "region": "MD",
+    "postalCode": "21076"
+   },
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "NextCar — BWI Car Rental Facility",
+   "website": "https://www.nextcarrental.com/locations/bwi-md.htm",
+   "phone": "1-410-461-1500 (per BWI page); (410) 461-1500 (per NextCar page)",
+   "hours": "Monday–Sunday 6:00 AM - 11:00 PM (per NextCar location page)",
+   "facts": [
+    {
+     "label": "Location",
+     "value": "BWI Car Rental Facility at Stoney Run Road and New Ridge Road (GPS: 7432 New Ridge Rd., Hanover, MD 21076), per BWI rental cars page"
+    },
+    {
+     "label": "Pickup directions",
+     "value": "Free airport courtesy shuttle between the terminal and the Car Rental Facility; arriving passengers board the Rental Car shuttle from the inner curb of the Arrivals/Lower Level at Doors 1, 11 and 16 (per BWI rental cars page)"
+    }
+   ],
+   "sources": [
+    {
+     "label": "BWI Thurgood Marshall Airport rental cars page",
+     "url": "https://bwiairport.com/to-from-bwi/rental-cars/"
+    },
+    {
+     "label": "NextCar BWI Airport (BWI) location page",
+     "url": "https://www.nextcarrental.com/locations/bwi-md.htm"
+    }
+   ],
+   "address": {
+    "street": "7440 New Ridge Road",
+    "locality": "Hanover",
+    "region": "MD",
+    "postalCode": "21076"
+   },
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "SIXT — BWI Car Rental Center",
+   "website": "https://www.sixt.com/car-rental/usa/baltimore/bwi-baltimore-airport/",
+   "phone": "Not listed on BWI's rental cars page or SIXT's branch page",
+   "hours": "Business hours Mon - Sun 07:00 - 00:00; Public Holidays 07:00 - 00:00 (per SIXT branch page); SIXT lists 24hr returns",
+   "facts": [
+    {
+     "label": "Location",
+     "value": "BWI Car Rental Facility at Stoney Run Road and New Ridge Road (GPS: 7432 New Ridge Rd., Hanover, MD 21076), per BWI rental cars page"
+    },
+    {
+     "label": "Pickup directions",
+     "value": "Free airport courtesy shuttle between the terminal and the Car Rental Facility; arriving passengers board the Rental Car shuttle from the inner curb of the Arrivals/Lower Level at Doors 1, 11 and 16 (per BWI rental cars page)"
+    },
+    {
+     "label": "Returns",
+     "value": "Returning outside business hours: lock the vehicle and drop the key in the orange key return drop box at the SIXT booth; take the airport shuttle back to the terminal from the stop in front of the building (per SIXT page)"
+    }
+   ],
+   "sources": [
+    {
+     "label": "BWI Thurgood Marshall Airport rental cars page",
+     "url": "https://bwiairport.com/to-from-bwi/rental-cars/"
+    },
+    {
+     "label": "SIXT Baltimore/Washington International (BWI) branch page",
+     "url": "https://www.sixt.com/car-rental/usa/baltimore/bwi-baltimore-airport/"
+    }
+   ],
+   "address": {
+    "street": "BWI Car Rental Center, 7434 New Ridge Road",
+    "locality": "Hanover",
+    "region": "MD",
+    "postalCode": "21076-3101"
+   },
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "Thrifty — BWI Car Rental Facility",
+   "website": "https://www.thrifty.com/us/en/location/unitedstates/maryland/hanover/bwi",
+   "phone": "1-410-850-7112 (per BWI page); location +1 877-283-0898 (per Thrifty page)",
+   "hours": "Monday–Sunday 07:00 am - 10:00 pm (per Thrifty location page)",
+   "facts": [
+    {
+     "label": "Location",
+     "value": "BWI Car Rental Facility at Stoney Run Road and New Ridge Road (GPS: 7432 New Ridge Rd., Hanover, MD 21076), per BWI rental cars page"
+    },
+    {
+     "label": "Pickup directions",
+     "value": "Free airport courtesy shuttle between the terminal and the Car Rental Facility; arriving passengers board the Rental Car shuttle from the inner curb of the Arrivals/Lower Level at Doors 1, 11 and 16 (per BWI rental cars page)"
+    }
+   ],
+   "sources": [
+    {
+     "label": "BWI Thurgood Marshall Airport rental cars page",
+     "url": "https://bwiairport.com/to-from-bwi/rental-cars/"
+    },
+    {
+     "label": "Thrifty Baltimore International Airport location page",
+     "url": "https://www.thrifty.com/us/en/location/unitedstates/maryland/hanover/bwi"
+    }
+   ],
+   "notes": "Thrifty's page gives the ZIP as 21240, while BWI's GPS address for the facility uses 21076.",
+   "address": {
+    "street": "7410 New Ridge Road",
+    "locality": "Hanover",
+    "region": "MD",
+    "postalCode": "21240"
+   },
+   "lastChecked": "2026-12-22"
+  }
+ ],
+ "tips": [
+  "All 10 companies BWI lists are at the same Car Rental Facility on New Ridge Road, so if your company is sold out you can check the other counters there after taking the shuttle.",
+  "Early arrivals: Avis, Budget and NextCar list opening at 6:00 AM, and SIXT lists 07:00, per their location pages checked on 2026-12-22.",
+  "Late pickups: SIXT lists closing at midnight (00:00), Hertz lists 11:59 pm Monday–Saturday, and Avis, Budget and NextCar list 11:00 PM; Dollar and Thrifty list 10:00 pm, per their location pages checked on 2026-12-22.",
+  "Returns: Avis lists 24 hour drop off, SIXT lists 24hr returns, and Enterprise lists After-Hours Returns Available. Budget says its return area is closed 11:00 pm to 6:00 am and points late returns to the Avis facility. National and Alamo say after hours returns service is not available at this location (checked on 2026-12-22).",
+  "Allow extra time for the shuttle: BWI says shuttle bus delays are possible during peak periods, and Hertz's page says the rental facility is approximately 5 miles from the terminal."
+ ],
+ "faqs": [
+  {
+   "q": "Where are the rental car counters at BWI airport?",
+   "a": "BWI's rental cars page says the Car Rental Facility is located at Stoney Run Road and New Ridge Road (GPS: 7432 New Ridge Rd., Hanover, MD 21076). Free courtesy shuttle service transports rental car customers between the airport terminal and the facility; arriving passengers board from the inner curb of the Arrivals/Lower Level at Doors 1, 11 and 16."
+  },
+  {
+   "q": "Which rental car companies are at BWI?",
+   "a": "BWI's rental cars page lists Alamo, Avis, Budget, Dollar, Enterprise, Hertz, National, NextCar, SIXT and Thrifty (checked December 22, 2026)."
+  },
+  {
+   "q": "What are the rental counter hours at BWI?",
+   "a": "Per each company's own location page checked December 22, 2026: Avis and Budget 6:00 AM - 11:00 PM daily, NextCar 6:00 AM - 11:00 PM daily, SIXT 07:00 - 00:00 daily, Hertz 06:00 am - 11:59 pm Monday–Saturday (Sunday not shown), and Dollar and Thrifty 07:00 am - 10:00 pm daily. Alamo, Enterprise and National do not show hours on their own pages."
+  },
+  {
+   "q": "What if rental cars at BWI are sold out?",
+   "a": "Check the other counters in the same Car Rental Facility; BWI lists 10 companies there. Call the counter or check the company's own site for availability."
+  }
+ ]
+}
