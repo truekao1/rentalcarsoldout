@@ -1,0 +1,347 @@
+{
+ "city": "St. Louis",
+ "state": "MO",
+ "stateName": "Missouri",
+ "citySlug": "st-louis",
+ "lastUpdated": "2026-12-23",
+ "metaDescription": "St. Louis Lambert International Airport (STL) rental cars: the 8 companies on STL's Parking & Transportation page, all at off-airport facilities reached by company shuttles, with counter hours from each company's own page and phone numbers.",
+ "intro": "This page covers St. Louis Lambert International Airport (STL). STL's Parking & Transportation page lists 8 rental car companies — Alamo, Avis, Budget, Dollar, Enterprise, Hertz, National and Payless — and says free shuttle service is provided by all rental car companies to off-airport facilities, with vehicles returned directly to the off-site locations. Hours below come from each company's own location page where readable, checked on December 23, 2026. They are not live availability.",
+ "listings": [
+  {
+   "name": "Alamo — STL off-airport facility",
+   "website": "https://www.alamo.com/en/car-rental-locations/us/mo/st-louis-lambert-international-airport-01h6.html",
+   "phone": "1-888-426-3296 (per STL page); location +1 844-370-9181 (per Alamo page)",
+   "facts": [
+    {
+     "label": "Location",
+     "value": "Vehicle return location 10124 Natural Bridge Rd, St. Louis, MO 63134 (per STL page); Alamo lists 10124 Natural Bridge Rd, Saint Louis, MO 63134"
+    },
+    {
+     "label": "Pickup directions",
+     "value": "Free shuttle service is provided by all rental car companies to off-airport facilities; return vehicles directly to off-site locations. Pick-up locations: T1 outside exit 17 (west end of the island curb), T1 Brown Level of the T1 Garage (use Door 15), and T2 outside exit 12 (inside curb of Arrivals Blvd) (per STL Parking & Transportation page)"
+    },
+    {
+     "label": "Arrival directions",
+     "value": "Upon arrival, proceed to the Alamo bus pick up area located outside of baggage claim in either terminal. Board the Alamo buses to proceed to the counter and obtain your rental agreement and vehicle keys. There are self-service kiosks at this location (per Alamo page)"
+    },
+    {
+     "label": "After-hours returns",
+     "value": "After Hours Return listed; \"This location accepts returns 24 hours a day. Please follow the car rental return signs.\" (per Alamo page)"
+    }
+   ],
+   "sources": [
+    {
+     "label": "St. Louis Lambert International Airport Parking & Transportation page (Rental Cars section)",
+     "url": "https://www.flystl.com/parking-transportation"
+    },
+    {
+     "label": "Alamo St. Louis Lambert International Airport (STL) location page",
+     "url": "https://www.alamo.com/en/car-rental-locations/us/mo/st-louis-lambert-international-airport-01h6.html"
+    }
+   ],
+   "notes": "Alamo's location page does not show counter hours in readable text. It lists Self Service Kiosk, Skip the Counter and Accelerated Check-in.",
+   "address": {
+    "street": "10124 Natural Bridge Rd",
+    "locality": "Saint Louis",
+    "region": "MO",
+    "postalCode": "63134"
+   },
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "name": "Avis — STL off-airport facility",
+   "website": "https://www.avis.com/en/locations/nam/us/mo/saint-louis/stl",
+   "phone": "1-800-831-2847 (per STL page); (1) 314-426-7766 (per Avis page)",
+   "hours": "Sun-Sat Open 24 hrs (per Avis location page)",
+   "facts": [
+    {
+     "label": "Location",
+     "value": "Vehicle return location 10482 Natural Bridge Rd, Saint Louis, MO 63134 (per STL page); Avis lists 10482 Natural Bridge Rd, (Lambert Field), Saint Louis, MO 63134"
+    },
+    {
+     "label": "Pickup directions",
+     "value": "Free shuttle service is provided by all rental car companies to off-airport facilities; return vehicles directly to off-site locations. Pick-up locations: T1 outside exit 17 (west end of the island curb), T1 Brown Level of the T1 Garage (use Door 15), and T2 outside exit 12 (inside curb of Arrivals Blvd) (per STL Parking & Transportation page)"
+    },
+    {
+     "label": "Arrival directions",
+     "value": "East Terminal (Southwest Airlines): proceed to the baggage claim area on the lower level, locate the telephone board and call Avis for the courtesy bus, then proceed outside to wait. All other terminals: proceed to the Avis counter in the baggage claim area. Courtesy bus service runs between the terminal and the Avis lot, 1 to 1.5 miles (per Avis page)"
+    },
+    {
+     "label": "After-hours returns",
+     "value": "\"The Avis counter is open 24 hours daily.\" (per Avis page)"
+    }
+   ],
+   "sources": [
+    {
+     "label": "St. Louis Lambert International Airport Parking & Transportation page (Rental Cars section)",
+     "url": "https://www.flystl.com/parking-transportation"
+    },
+    {
+     "label": "Avis St. Louis Lambert International Airport (STL) location page",
+     "url": "https://www.avis.com/en/locations/nam/us/mo/saint-louis/stl"
+    }
+   ],
+   "address": {
+    "street": "10482 Natural Bridge Rd",
+    "locality": "Saint Louis",
+    "region": "MO",
+    "postalCode": "63134"
+   },
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "name": "Budget — STL off-airport facility",
+   "website": "https://www.budget.com/en/locations/us/mo/saint-louis/stl",
+   "phone": "314-423-7497 (per STL page); (1) 314-423-7497 (per Budget page)",
+   "hours": "Sun-Sat Open 24 hrs (per Budget location page)",
+   "facts": [
+    {
+     "label": "Location",
+     "value": "Vehicle return location 10482 Natural Bridge Rd, Saint Louis, MO 63134 (per STL page); Budget lists 10482 Natural Bridge Rd, Saint Louis, MO 63134"
+    },
+    {
+     "label": "Pickup directions",
+     "value": "Free shuttle service is provided by all rental car companies to off-airport facilities; return vehicles directly to off-site locations. Pick-up locations: T1 outside exit 17 (west end of the island curb), T1 Brown Level of the T1 Garage (use Door 15), and T2 outside exit 12 (inside curb of Arrivals Blvd) (per STL Parking & Transportation page)"
+    },
+    {
+     "label": "Arrival directions",
+     "value": "Counter located in the baggage claim area, except the Southwest Airlines terminal; Southwest customers must take the Budget shuttle bus from the East terminal. Customers are shuttled to the vehicles (per Budget page)"
+    },
+    {
+     "label": "Late arrivals",
+     "value": "\"The airport counters close at 10PM daily.\" Arrivals after 10PM: proceed to the Avis counter for assistance. For Southwest customers, the Budget shuttle runs until 11PM; after that, look for the Avis shuttle outside the baggage claim area (per Budget page)"
+    },
+    {
+     "label": "After-hours returns",
+     "value": "\"Customer must return keys & contract to the Security booth at the airport.\" (per Budget page)"
+    }
+   ],
+   "sources": [
+    {
+     "label": "St. Louis Lambert International Airport Parking & Transportation page (Rental Cars section)",
+     "url": "https://www.flystl.com/parking-transportation"
+    },
+    {
+     "label": "Budget St. Louis Lambert Intl Airport (STL) location page",
+     "url": "https://www.budget.com/en/locations/us/mo/saint-louis/stl"
+    }
+   ],
+   "notes": "Budget shares the 10482 Natural Bridge Rd address with Avis and Payless on STL's page.",
+   "address": {
+    "street": "10482 Natural Bridge Rd",
+    "locality": "Saint Louis",
+    "region": "MO",
+    "postalCode": "63134"
+   },
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "name": "Dollar — STL off-airport facility",
+   "website": "https://www.dollar.com/us/en/location/unitedstates/missouri/saintann/stl",
+   "phone": "314-423-4004 (per STL page); +1 314-423-4004 (per Dollar page)",
+   "hours": "Monday-Thursday and Sunday 06:00 am - 10:00 pm; Friday and Saturday 06:00 am - 08:00 pm (per Dollar location page)",
+   "facts": [
+    {
+     "label": "Location",
+     "value": "Vehicle return location 4358 Cypress Rd, St. Ann. MO (per STL page; the STL page prints the ZIP as 63704); Dollar lists 4358 Cypress Rd, Saint Ann, MO 63074"
+    },
+    {
+     "label": "Pickup directions",
+     "value": "Free shuttle service is provided by all rental car companies to off-airport facilities; return vehicles directly to off-site locations. Pick-up locations: T1 outside exit 17 (west end of the island curb), T1 Brown Level of the T1 Garage (use Door 15), and T2 outside exit 12 (inside curb of Arrivals Blvd) (per STL Parking & Transportation page)"
+    }
+   ],
+   "sources": [
+    {
+     "label": "St. Louis Lambert International Airport Parking & Transportation page (Rental Cars section)",
+     "url": "https://www.flystl.com/parking-transportation"
+    },
+    {
+     "label": "Dollar Car Rental St Louis - Airport location page",
+     "url": "https://www.dollar.com/us/en/location/unitedstates/missouri/saintann/stl"
+    }
+   ],
+   "address": {
+    "street": "4358 Cypress Rd",
+    "locality": "Saint Ann",
+    "region": "MO",
+    "postalCode": "63074"
+   },
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "name": "Enterprise — STL off-airport facility",
+   "website": "https://www.enterprise.com/en/car-rental-locations/us/mo/st-louis-lambert-international-airport-01h1.html",
+   "phone": "314-427-7757 (per STL page); location +1 844-996-0647 (per Enterprise page)",
+   "hours": "Sunday-Saturday 06:00 AM - 11:45 PM (per Enterprise location page)",
+   "facts": [
+    {
+     "label": "Location",
+     "value": "Vehicle return location 9636 Natural Bridge Rd, St. Louis, MO 63134 (per STL page); Enterprise lists 9636 Natural Bridge Rd, Berkeley, MO 63134"
+    },
+    {
+     "label": "Pickup directions",
+     "value": "Free shuttle service is provided by all rental car companies to off-airport facilities; return vehicles directly to off-site locations. Pick-up locations: T1 outside exit 17 (west end of the island curb), T1 Brown Level of the T1 Garage (use Door 15), and T2 outside exit 12 (inside curb of Arrivals Blvd) (per STL Parking & Transportation page)"
+    },
+    {
+     "label": "Arrival directions",
+     "value": "Proceed to the Enterprise bus pick-up area located outside of baggage claim in either terminal. Terminal 1 arrivals should use the exit marked MT17. Board the Enterprise buses to proceed to the counter (per Enterprise page)"
+    },
+    {
+     "label": "After-hours returns",
+     "value": "After-Hours Returns Available; Pick-Up Service Unavailable. Enterprise accepts returns and provides transportation to/from the airport from 4AM to Midnight; if returning before 4AM, return to the National and Alamo facility located at 4540 Woodson Rd, St. Louis, MO 63134, where a shuttle provides transportation back to the airport (per Enterprise page)"
+    }
+   ],
+   "sources": [
+    {
+     "label": "St. Louis Lambert International Airport Parking & Transportation page (Rental Cars section)",
+     "url": "https://www.flystl.com/parking-transportation"
+    },
+    {
+     "label": "Enterprise St. Louis Lambert International Airport (STL) location page",
+     "url": "https://www.enterprise.com/en/car-rental-locations/us/mo/st-louis-lambert-international-airport-01h1.html"
+    }
+   ],
+   "address": {
+    "street": "9636 Natural Bridge Rd",
+    "locality": "Berkeley",
+    "region": "MO",
+    "postalCode": "63134"
+   },
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "name": "Hertz — STL off-airport facility",
+   "website": "https://www.hertz.ca/p/car-rental/united-states/missouri/st-louis/saint-louis-lambert-international-airport",
+   "phone": "800-654-3131 ext. 7330 (per STL page); (314) 426-7555 (per Hertz page)",
+   "hours": "Mon-Sun 6:00AM-11:30PM (per Hertz location page)",
+   "facts": [
+    {
+     "label": "Location",
+     "value": "10278 Natural Bridge Road (per Hertz page)"
+    },
+    {
+     "label": "Pickup directions",
+     "value": "STL lists Hertz offsite car rental pick-up locations at T1 outside exit 15 (Brown Level of T1 Garage) and T2 outside exit 16 (outside International Arrival Center). Note: due to construction in the T1 Garage, starting Wednesday, May 20, Hertz shuttles will be relocated to the east end of T1’s Arriving Flights Drive across from Door 12 on the lower level (per STL Parking & Transportation page)"
+    }
+   ],
+   "sources": [
+    {
+     "label": "St. Louis Lambert International Airport Parking & Transportation page (Rental Cars section)",
+     "url": "https://www.flystl.com/parking-transportation"
+    },
+    {
+     "label": "Hertz Saint Louis Lambert International Airport location page (hertz.ca)",
+     "url": "https://www.hertz.ca/p/car-rental/united-states/missouri/st-louis/saint-louis-lambert-international-airport"
+    }
+   ],
+   "notes": "STL's page lists Hertz separately from the other rental companies, with its own offsite pick-up locations. Hertz's location page gives the street address but not the city or ZIP, so those are left blank.",
+   "address": {
+    "street": "10278 Natural Bridge Road",
+    "region": "MO"
+   },
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "name": "National — STL off-airport facility",
+   "website": "https://www.nationalcar.com/en/car-rental-locations/us/mo/st-louis-lambert-international-airport-01h4.html",
+   "phone": "314-428-1405 (per STL page); location +1 844-370-9180 (per National page)",
+   "facts": [
+    {
+     "label": "Location",
+     "value": "Vehicle return location 10124 Natural Bridge Rd, St. Louis, MO 63134 (per STL page); National lists 10124 Natural Bridge Rd, Saint Louis, MO 63134"
+    },
+    {
+     "label": "Pickup directions",
+     "value": "Free shuttle service is provided by all rental car companies to off-airport facilities; return vehicles directly to off-site locations. Pick-up locations: T1 outside exit 17 (west end of the island curb), T1 Brown Level of the T1 Garage (use Door 15), and T2 outside exit 12 (inside curb of Arrivals Blvd) (per STL Parking & Transportation page)"
+    },
+    {
+     "label": "Arrival directions",
+     "value": "Proceed to the National bus pick up area located outside of baggage claim in either terminal. Terminal 1 arrivals should use the exit marked MT17. Board the National buses to proceed to the counter (per National page)"
+    },
+    {
+     "label": "After-hours returns",
+     "value": "After Hours Return listed; \"This location accepts returns 24 hours a day. Please follow the car rental return signs.\" (per National page)"
+    }
+   ],
+   "sources": [
+    {
+     "label": "St. Louis Lambert International Airport Parking & Transportation page (Rental Cars section)",
+     "url": "https://www.flystl.com/parking-transportation"
+    },
+    {
+     "label": "National St. Louis Lambert International Airport (STL) location page",
+     "url": "https://www.nationalcar.com/en/car-rental-locations/us/mo/st-louis-lambert-international-airport-01h4.html"
+    }
+   ],
+   "notes": "National's location page does not show counter hours in readable text. It lists Emerald Aisle and Drop & Go.",
+   "address": {
+    "street": "10124 Natural Bridge Rd",
+    "locality": "Saint Louis",
+    "region": "MO",
+    "postalCode": "63134"
+   },
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "name": "Payless — STL off-airport facility",
+   "website": "https://www.paylesscar.com/en/locations/us/mo/saint-louis/stl",
+   "phone": "314-426-7766 (per STL page); 3144267766 (per Payless page)",
+   "hours": "Sun - Sat open 24 hrs (per Payless location page)",
+   "facts": [
+    {
+     "label": "Location",
+     "value": "Vehicle return location 10482 Natural Bridge Rd, St. Louis, MO 63134 (per STL page); Payless lists 10482 Natural Bridge Rd (Lambert Field), Saint Louis, MO 63134"
+    },
+    {
+     "label": "Pickup directions",
+     "value": "Free shuttle service is provided by all rental car companies to off-airport facilities; return vehicles directly to off-site locations. Pick-up locations: T1 outside exit 17 (west end of the island curb), T1 Brown Level of the T1 Garage (use Door 15), and T2 outside exit 12 (inside curb of Arrivals Blvd) (per STL Parking & Transportation page)"
+    },
+    {
+     "label": "Arrival directions",
+     "value": "East Terminal (Southwest Airlines): proceed to the baggage claim area on the lower level, locate the telephone board and call Payless for the courtesy bus. All other terminals: proceed to the Payless counter in the baggage claim area. Courtesy bus service runs between the terminal and the Payless lot, 1 to 1.5 miles (per Payless page)"
+    }
+   ],
+   "sources": [
+    {
+     "label": "St. Louis Lambert International Airport Parking & Transportation page (Rental Cars section)",
+     "url": "https://www.flystl.com/parking-transportation"
+    },
+    {
+     "label": "Payless St. Louis Intl Airport location page",
+     "url": "https://www.paylesscar.com/en/locations/us/mo/saint-louis/stl"
+    }
+   ],
+   "address": {
+    "street": "10482 Natural Bridge Rd",
+    "locality": "Saint Louis",
+    "region": "MO",
+    "postalCode": "63134"
+   },
+   "lastChecked": "2026-12-23"
+  }
+ ],
+ "tips": [
+  "All 8 companies STL lists are off-airport, so plan for a company shuttle from the terminal; pickup points differ by terminal and, for Hertz, by company.",
+  "Early or late flights: Avis, Budget and Payless list \"Open 24 hrs\" Sunday-Saturday, Enterprise lists 06:00 AM - 11:45 PM daily, Hertz lists 6:00AM-11:30PM daily, and Dollar lists 06:00 am - 10:00 pm Sunday-Thursday and 06:00 am - 08:00 pm Friday-Saturday, per their location pages checked on 2026-12-23.",
+  "Late arrivals on Budget: Budget says its airport counters close at 10PM daily and points later arrivals to the Avis counter; for Southwest customers the Budget shuttle runs until 11PM, then look for the Avis shuttle (per Budget page).",
+  "Returns: Alamo and National say the location accepts returns 24 hours a day. Enterprise accepts returns with transportation to the airport from 4AM to Midnight and points earlier returns to the National and Alamo facility at 4540 Woodson Rd. Budget says to return keys and contract to the Security booth at the airport (checked on 2026-12-23)."
+ ],
+ "faqs": [
+  {
+   "q": "Where are the rental car counters at St. Louis Lambert Airport?",
+   "a": "STL's Parking & Transportation page says free shuttle service is provided by all rental car companies to off-airport facilities, and to return vehicles directly to the off-site locations. Pick-up locations are T1 outside exit 17 (west end of the island curb), T1 Brown Level of the T1 Garage (use Door 15), and T2 outside exit 12 (inside curb of Arrivals Blvd). Hertz pick-up locations are listed separately: T1 outside exit 15 (Brown Level of T1 Garage) and T2 outside exit 16 (outside International Arrival Center), with a note that Hertz shuttles at T1 move to the east end of Arriving Flights Drive across from Door 12 during T1 Garage construction."
+  },
+  {
+   "q": "Which rental car companies are at STL?",
+   "a": "STL's Parking & Transportation page lists Alamo, Avis, Budget, Dollar, Enterprise, National, Payless and Hertz (checked December 23, 2026)."
+  },
+  {
+   "q": "What are the rental counter hours at STL?",
+   "a": "Per each company's own location page checked December 23, 2026: Avis, Budget and Payless open 24 hrs Sunday-Saturday; Enterprise 06:00 AM - 11:45 PM daily; Hertz 6:00AM-11:30PM Monday-Sunday; Dollar 06:00 am - 10:00 pm Monday-Thursday and Sunday, and 06:00 am - 08:00 pm Friday and Saturday. Alamo and National do not show counter hours on their own pages."
+  },
+  {
+   "q": "What if rental cars at STL are sold out?",
+   "a": "Check the other companies STL lists; all are off-airport and reached by each company's shuttle. Call the company or check its own site for availability."
+  }
+ ]
+}
