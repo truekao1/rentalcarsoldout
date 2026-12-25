@@ -1,0 +1,422 @@
+{
+ "city": "Portland",
+ "state": "OR",
+ "stateName": "Oregon",
+ "citySlug": "portland",
+ "lastUpdated": "2026-12-24",
+ "metaDescription": "Portland International Airport (PDX) rental cars: the companies on PDX's Rental Cars page, all in the walkable Rental Car Center at 7240 NE Airport Way, with counter hours from each company's own page where published.",
+ "intro": "This page covers Portland International Airport (PDX). PDX's Rental Cars page lists Alamo, Avis, Budget, Dollar, Enterprise, Hertz, National, Payless, Sixt, Thrifty and Zipcar, and says to follow signs to the Rental Car Center from baggage claim to pick up a car. The airport's directions link points to 7240 NE Airport Way, Portland, OR 97218. PDX says the Rental Car Center, opened in November 2021, brings the rental companies under one roof and means no more shuttles. Hours below come from each company's own location page where readable, checked on December 24, 2026. They are not live availability.",
+ "listings": [
+  {
+   "name": "Alamo — PDX Rental Car Center",
+   "website": "https://www.alamo.com/",
+   "address": {
+    "street": "7240 NE Airport Way",
+    "locality": "Portland",
+    "region": "OR",
+    "postalCode": "97218"
+   },
+   "phone": "844-366-0497 (per PDX page)",
+   "facts": [
+    {
+     "label": "Location",
+     "value": "Listed by PDX among the rental car companies. PDX's directions link points to 7240 NE Airport Way, Portland, OR 97218"
+    },
+    {
+     "label": "Pickup directions",
+     "value": "To pick up your car, follow signs to Rental Car Center from baggage claim. To drop-off your car, follow signs on the lower roadway for Rental Car Return (per PDX Rental Cars page). PDX's 2021 story says that to get to the center, follow the signs from the baggage claim area to the South Tunnel, then head up the escalator into the facility, and that the center means no more shuttles."
+    }
+   ],
+   "notes": "Alamo's own location page could not be read (the site returned an access error or a generic locations page), so counter hours are not listed. The address is the Rental Car Center address from PDX's directions link, not a separate Alamo street address.",
+   "sources": [
+    {
+     "label": "PDX Rental Cars page (companies, pickup and drop-off directions)",
+     "url": "https://www.flypdx.com/GroundTransportation/RentalCars"
+    },
+    {
+     "label": "PDX story: rental car center, South Tunnel walk, no more shuttles",
+     "url": "https://www.flypdx.com/Stories/rental-car-center-opens"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "Avis — PDX Rental Car Center",
+   "website": "https://www.avis.com/en/locations/nam/us/or/portland/pdx",
+   "address": {
+    "street": "7240 NE Airport Way",
+    "locality": "Portland",
+    "region": "OR",
+    "postalCode": "97218"
+   },
+   "phone": "503-249-4950 (per PDX page); (1) 971-254-1643 (per Avis page)",
+   "hours": "Sun-Sat 05:00 AM - 01:00 AM (per Avis location page)",
+   "facts": [
+    {
+     "label": "Location",
+     "value": "Avis lists 7240 NE Airport Way, Portland, OR, 97218, US. Avis says the Avis rental counter is on the first level of the parking garage in the Consolidated Rental Car Facility"
+    },
+    {
+     "label": "Pickup directions",
+     "value": "To pick up your car, follow signs to Rental Car Center from baggage claim. To drop-off your car, follow signs on the lower roadway for Rental Car Return (per PDX Rental Cars page). PDX's 2021 story says that to get to the center, follow the signs from the baggage claim area to the South Tunnel, then head up the escalator into the facility, and that the center means no more shuttles. Avis: follow signs to the baggage claim area, exit outside and cross the street to the Consolidated Rental Car Facility; the Avis rental counter is on the first level of the parking garage."
+    },
+    {
+     "label": "After-hours returns",
+     "value": "\"The rental counter is open 5 AM to 1 AM, but the return area is only staffed from 4 AM to 11 PM.\" When unattended, Avis says to park the car, note the date and time on the rental agreement and leave it with the keys in the cupholder (per Avis page). Avis also lists \"24 hour drop off\"."
+    }
+   ],
+   "sources": [
+    {
+     "label": "PDX Rental Cars page (companies, pickup and drop-off directions)",
+     "url": "https://www.flypdx.com/GroundTransportation/RentalCars"
+    },
+    {
+     "label": "Avis Portland International Airport (PDX) location page",
+     "url": "https://www.avis.com/en/locations/nam/us/or/portland/pdx"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "Budget — PDX Rental Car Center",
+   "website": "https://www.budget.com/en/locations/us/or/portland/pdx",
+   "address": {
+    "street": "7240 NE Airport Way",
+    "locality": "Portland",
+    "region": "OR",
+    "postalCode": "97218"
+   },
+   "phone": "971-319-3041 (per PDX page); 9713193041 (per Budget page)",
+   "hours": "Sun - Sat 5:00 AM - 1:00 AM (per Budget location page)",
+   "facts": [
+    {
+     "label": "Location",
+     "value": "Budget lists 7240 NE Airport Way, Portland, OR 97218. Budget says the Budget rental counter is on the first level of the parking garage in the Consolidated Rental Car Facility"
+    },
+    {
+     "label": "Pickup directions",
+     "value": "Budget: follow signs to the baggage claim area, exit outside and cross the street to the Consolidated Rental Car Facility; the Budget rental counter is on the first level of the parking garage (per Budget page). PDX says to follow signs to the Rental Car Center from baggage claim."
+    },
+    {
+     "label": "After-hours returns",
+     "value": "\"The rental counter is open 5 AM to 1 AM, but the return area is only staffed from 4 AM to 11 PM.\" When unattended, Budget says to park the car, note the date and time on the rental agreement and leave it with the keys in the cupholder (per Budget page)."
+    }
+   ],
+   "notes": "Budget's page also says \"If flying in, the rental counter is within the terminal with a short walk to the car lot,\" which differs from its own directions to cross the street to the Consolidated Rental Car Facility. Follow the airport's Rental Car Center signs.",
+   "sources": [
+    {
+     "label": "PDX Rental Cars page (companies, pickup and drop-off directions)",
+     "url": "https://www.flypdx.com/GroundTransportation/RentalCars"
+    },
+    {
+     "label": "Budget Portland Intl Airport (PDX) location page",
+     "url": "https://www.budget.com/en/locations/us/or/portland/pdx"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "Dollar — PDX Rental Car Center",
+   "website": "https://www.dollar.com/us/en/location/unitedstates/oregon/portland/pdx",
+   "address": {
+    "street": "7000 Ne Airport Way",
+    "locality": "Portland",
+    "region": "OR",
+    "postalCode": "97220"
+   },
+   "phone": "503-249-4792 (per PDX page); +1 503-249-4792 (per Dollar page)",
+   "hours": "Monday–Sunday 12:00 am - 01:00 am and 06:00 am - 11:59 pm (per Dollar location page)",
+   "facts": [
+    {
+     "label": "Location",
+     "value": "Dollar lists 7000 Ne Airport Way, Portland, OR, 97220. PDX's directions link points to 7240 NE Airport Way, Portland, OR 97218"
+    },
+    {
+     "label": "Pickup directions",
+     "value": "To pick up your car, follow signs to Rental Car Center from baggage claim. To drop-off your car, follow signs on the lower roadway for Rental Car Return (per PDX Rental Cars page). PDX's 2021 story says that to get to the center, follow the signs from the baggage claim area to the South Tunnel, then head up the escalator into the facility, and that the center means no more shuttles."
+    }
+   ],
+   "notes": "Dollar's listed street address and ZIP differ from the Rental Car Center address on PDX's directions link. The hours are two spans each day, 12:00 am - 01:00 am and 06:00 am - 11:59 pm, as shown on Dollar's page.",
+   "sources": [
+    {
+     "label": "PDX Rental Cars page (companies, pickup and drop-off directions)",
+     "url": "https://www.flypdx.com/GroundTransportation/RentalCars"
+    },
+    {
+     "label": "Dollar Portland International Airport location page",
+     "url": "https://www.dollar.com/us/en/location/unitedstates/oregon/portland/pdx"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "Enterprise — PDX Rental Car Center",
+   "website": "https://www.enterprise.com/",
+   "address": {
+    "street": "7240 NE Airport Way",
+    "locality": "Portland",
+    "region": "OR",
+    "postalCode": "97218"
+   },
+   "phone": "844-366-0498 (per PDX page)",
+   "facts": [
+    {
+     "label": "Location",
+     "value": "Listed by PDX among the rental car companies. Enterprise's Oregon locations page lists Portland International Airport (PDX). PDX's directions link points to 7240 NE Airport Way, Portland, OR 97218"
+    },
+    {
+     "label": "Pickup directions",
+     "value": "To pick up your car, follow signs to Rental Car Center from baggage claim. To drop-off your car, follow signs on the lower roadway for Rental Car Return (per PDX Rental Cars page). PDX's 2021 story says that to get to the center, follow the signs from the baggage claim area to the South Tunnel, then head up the escalator into the facility, and that the center means no more shuttles."
+    }
+   ],
+   "notes": "Enterprise's own PDX location page could not be read, so counter hours are not listed. The address is the Rental Car Center address from PDX's directions link.",
+   "sources": [
+    {
+     "label": "PDX Rental Cars page (companies, pickup and drop-off directions)",
+     "url": "https://www.flypdx.com/GroundTransportation/RentalCars"
+    },
+    {
+     "label": "PDX story: rental car center, South Tunnel walk, no more shuttles",
+     "url": "https://www.flypdx.com/Stories/rental-car-center-opens"
+    },
+    {
+     "label": "Enterprise Oregon car rental locations (lists Portland International Airport)",
+     "url": "https://www.enterprise.com/en/car-rental-locations/us/or.html"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "Hertz — PDX Rental Car Center",
+   "website": "https://www.hertz.com/us/en/location/unitedstates/oregon/portland/pdxt11",
+   "address": {
+    "street": "7240 Ne Airport Way",
+    "locality": "Portland",
+    "region": "OR",
+    "postalCode": "97220"
+   },
+   "phone": "503-528-7900 (per PDX page); +1 503-528-7900 (per Hertz page)",
+   "hours": "Monday–Saturday 12:00 am - 01:00 am and 06:00 am - 11:59 pm (per Hertz location page); the page shows no hours for Sunday",
+   "facts": [
+    {
+     "label": "Location",
+     "value": "Hertz lists 7240 Ne Airport Way, Portland, OR, 97220"
+    },
+    {
+     "label": "Pickup directions",
+     "value": "To pick up your car, follow signs to Rental Car Center from baggage claim. To drop-off your car, follow signs on the lower roadway for Rental Car Return (per PDX Rental Cars page). PDX's 2021 story says that to get to the center, follow the signs from the baggage claim area to the South Tunnel, then head up the escalator into the facility, and that the center means no more shuttles."
+    }
+   ],
+   "sources": [
+    {
+     "label": "PDX Rental Cars page (companies, pickup and drop-off directions)",
+     "url": "https://www.flypdx.com/GroundTransportation/RentalCars"
+    },
+    {
+     "label": "Hertz Portland International Airport (PDX) location page",
+     "url": "https://www.hertz.com/us/en/location/unitedstates/oregon/portland/pdxt11"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "National — PDX Rental Car Center",
+   "website": "https://www.nationalcar.com/en/car-rental-locations/us/or/portland-international-airport-46n1.html",
+   "address": {
+    "street": "7240 Ne Airport Way",
+    "locality": "Portland",
+    "region": "OR",
+    "postalCode": "97218"
+   },
+   "phone": "800-227-7368 (per PDX page); +1 844-366-0499 (per National page)",
+   "facts": [
+    {
+     "label": "Location",
+     "value": "National lists 7240 Ne Airport Way, Portland, OR 97218, US"
+    },
+    {
+     "label": "Arrival directions",
+     "value": "Upon arrival, please proceed to Baggage Claim. Then, take the South Tunnel and follow signs to the Rental Car Center. Once at the new Rental Center, proceed to the National Car Rental counter inside the Rental Car Center (per National page)"
+    },
+    {
+     "label": "After-hours returns",
+     "value": "After Hours Return listed as available. \"Follow signage to Rental Car Center. Pull into the return lane on the first floor and leave the keys on the dashboard.\" (per National page)"
+    }
+   ],
+   "notes": "National's location page does not show counter hours in readable text.",
+   "sources": [
+    {
+     "label": "PDX Rental Cars page (companies, pickup and drop-off directions)",
+     "url": "https://www.flypdx.com/GroundTransportation/RentalCars"
+    },
+    {
+     "label": "National Portland International Airport (PDX) location page",
+     "url": "https://www.nationalcar.com/en/car-rental-locations/us/or/portland-international-airport-46n1.html"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "Payless — PDX Rental Car Center",
+   "website": "https://www.paylesscar.com/en/locations/us/or/portland/pdx",
+   "address": {
+    "street": "7240 NE Airport Way",
+    "locality": "Portland",
+    "region": "OR",
+    "postalCode": "97218"
+   },
+   "phone": "971-323-1327 (per PDX page); 9713231327 (per Payless page)",
+   "hours": "Sun - Sat 5:00 AM - 1:00 AM (per Payless location page)",
+   "facts": [
+    {
+     "label": "Location",
+     "value": "Payless lists 7240 NE Airport Way, Portland, OR 97218. Payless says the Payless rental counter is on the first level of the parking garage in the Consolidated Rental Car Facility"
+    },
+    {
+     "label": "Pickup directions",
+     "value": "Payless: follow signs to the baggage claim area, exit outside and cross the street to the Consolidated Rental Car Facility; the Payless rental counter is on the first level of the parking garage (per Payless page). PDX says to follow signs to the Rental Car Center from baggage claim."
+    }
+   ],
+   "sources": [
+    {
+     "label": "PDX Rental Cars page (companies, pickup and drop-off directions)",
+     "url": "https://www.flypdx.com/GroundTransportation/RentalCars"
+    },
+    {
+     "label": "Payless Portland Intl Airport (PDX) location page",
+     "url": "https://www.paylesscar.com/en/locations/us/or/portland/pdx"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "SIXT — PDX Rental Car Center",
+   "website": "https://www.sixt.com/car-rental/usa/portland/portland-airport/",
+   "address": {
+    "street": "7240 NE Airport Way",
+    "locality": "Portland",
+    "region": "OR",
+    "postalCode": "97218"
+   },
+   "phone": "503-498-6455 (per PDX page)",
+   "hours": "Mon - Sun 00:00 - 01:00 and 07:00 - 00:00; public holidays the same (per SIXT location page)",
+   "facts": [
+    {
+     "label": "Location",
+     "value": "SIXT lists 7240 NE Airport Way, Portland, OR 97218. SIXT says its rental counter is on the first floor of the Rental Car Center lobby, in the far right corner of the rental counters, and vehicles are on the 2nd level of the garage"
+    },
+    {
+     "label": "Pickup directions",
+     "value": "SIXT: follow the escalator from baggage claim down to the south tunnel and look for the Rental Car Center signage, then follow the escalator up to the Rental Car Center (per SIXT page)"
+    },
+    {
+     "label": "Returns",
+     "value": "SIXT lists 24h Return. For returns, follow the signage to the right for the Rental Car Center and the SIXT return spaces on the 2nd level of the garage (per SIXT page)"
+    }
+   ],
+   "sources": [
+    {
+     "label": "PDX Rental Cars page (companies, pickup and drop-off directions)",
+     "url": "https://www.flypdx.com/GroundTransportation/RentalCars"
+    },
+    {
+     "label": "SIXT Portland Airport (PDX) location page",
+     "url": "https://www.sixt.com/car-rental/usa/portland/portland-airport/"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "Thrifty — PDX Rental Car Center",
+   "website": "https://www.thrifty.com/us/en/location/unitedstates/oregon/portland/pdx",
+   "address": {
+    "street": "7240 Ne Airport Way",
+    "locality": "Portland",
+    "region": "OR",
+    "postalCode": "97218"
+   },
+   "phone": "503-528-7900 (per PDX page); +1 503-528-7900 (per Thrifty page)",
+   "hours": "Monday–Sunday 12:00 am - 01:00 am and 06:00 am - 11:59 pm (per Thrifty location page)",
+   "facts": [
+    {
+     "label": "Location",
+     "value": "Thrifty lists 7240 Ne Airport Way, Portland, OR, 97218"
+    },
+    {
+     "label": "Pickup directions",
+     "value": "To pick up your car, follow signs to Rental Car Center from baggage claim. To drop-off your car, follow signs on the lower roadway for Rental Car Return (per PDX Rental Cars page). PDX's 2021 story says that to get to the center, follow the signs from the baggage claim area to the South Tunnel, then head up the escalator into the facility, and that the center means no more shuttles."
+    }
+   ],
+   "notes": "The hours are two spans each day, 12:00 am - 01:00 am and 06:00 am - 11:59 pm, as shown on Thrifty's page.",
+   "sources": [
+    {
+     "label": "PDX Rental Cars page (companies, pickup and drop-off directions)",
+     "url": "https://www.flypdx.com/GroundTransportation/RentalCars"
+    },
+    {
+     "label": "Thrifty Portland International Airport location page",
+     "url": "https://www.thrifty.com/us/en/location/unitedstates/oregon/portland/pdx"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "Zipcar — PDX Rental Car Center",
+   "website": "https://www.zipcar.com/portland",
+   "address": {
+    "street": "7240 NE Airport Way",
+    "locality": "Portland",
+    "region": "OR",
+    "postalCode": "97218"
+   },
+   "phone": "866-494-7227 (per PDX page)",
+   "facts": [
+    {
+     "label": "Location",
+     "value": "Listed by PDX among the rental car companies at the Pickup & Dropoff Location. PDX's directions link points to 7240 NE Airport Way, Portland, OR 97218"
+    },
+    {
+     "label": "Pickup directions",
+     "value": "To pick up your car, follow signs to Rental Car Center from baggage claim. To drop-off your car, follow signs on the lower roadway for Rental Car Return (per PDX Rental Cars page). PDX's 2021 story says that to get to the center, follow the signs from the baggage claim area to the South Tunnel, then head up the escalator into the facility, and that the center means no more shuttles."
+    }
+   ],
+   "notes": "Zipcar is a car-sharing service. Its Portland page does not show PDX counter hours, so hours are not listed. The address is the Rental Car Center address from PDX's directions link.",
+   "sources": [
+    {
+     "label": "PDX Rental Cars page (companies, pickup and drop-off directions)",
+     "url": "https://www.flypdx.com/GroundTransportation/RentalCars"
+    },
+    {
+     "label": "Zipcar Portland page",
+     "url": "https://www.zipcar.com/portland"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  }
+ ],
+ "tips": [
+  "PDX's Rental Cars page says: \"To pick up your car, follow signs to Rental Car Center from baggage claim. To drop-off your car, follow signs on the lower roadway for Rental Car Return.\" The Get directions link on that page points to 7240 NE Airport Way, Portland, OR 97218.",
+  "Avis, Budget and Payless list counter hours of 5:00 AM - 1:00 AM Sunday-Saturday. SIXT lists Monday-Sunday 00:00 - 01:00 and 07:00 - 00:00. Hertz lists Monday-Saturday 12:00 am - 01:00 am and 06:00 am - 11:59 pm, and the retrieved Hertz page shows no Sunday hours. Thrifty and Dollar list Monday-Sunday 12:00 am - 01:00 am and 06:00 am - 11:59 pm (checked December 24, 2026).",
+  "Avis and Budget say the rental counter is open 5 AM to 1 AM, but the return area is only staffed from 4 AM to 11 PM, and give key-drop instructions for when the return area is unattended.",
+  "Dollar's location page lists 7000 Ne Airport Way, Portland, OR 97220, while PDX's directions link and the other company pages checked list 7240 NE Airport Way. Hertz lists 7240 Ne Airport Way with ZIP 97220.",
+  "If your company is sold out, check the other companies PDX lists in the same Rental Car Center, and call the company or check its own site for availability."
+ ],
+ "faqs": [
+  {
+   "q": "Where are the rental car counters at Portland International Airport?",
+   "a": "PDX's Rental Cars page says to follow signs to the Rental Car Center from baggage claim to pick up a car, and to follow signs on the lower roadway for Rental Car Return to drop off. The directions link points to 7240 NE Airport Way, Portland, OR 97218. PDX's story on the center says to follow the signs from baggage claim to the South Tunnel, then take the escalator up into the facility, and that there are no more shuttles."
+  },
+  {
+   "q": "Which rental car companies are at PDX?",
+   "a": "PDX's Rental Cars page lists Alamo, Avis, Budget, Dollar, Enterprise, Hertz, National, Payless, Sixt, Thrifty and Zipcar (checked December 24, 2026)."
+  },
+  {
+   "q": "What are the rental counter hours at PDX?",
+   "a": "Per each company's own location page checked December 24, 2026: Avis, Budget and Payless 5:00 AM - 1:00 AM Sunday-Saturday; SIXT Monday-Sunday 00:00 - 01:00 and 07:00 - 00:00; Hertz Monday-Saturday 12:00 am - 01:00 am and 06:00 am - 11:59 pm (Sunday hours not shown on the retrieved page); Thrifty and Dollar Monday-Sunday 12:00 am - 01:00 am and 06:00 am - 11:59 pm. Alamo, Enterprise, National and Zipcar hours were not readable on an official location page."
+  },
+  {
+   "q": "What if rental cars at PDX are sold out?",
+   "a": "Check the other companies PDX lists in the Rental Car Center. Call the company or check its own site for availability."
+  }
+ ]
+}
