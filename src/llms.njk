@@ -1,0 +1,29 @@
+---
+permalink: /llms.txt
+eleventyExcludeFromCollections: true
+---
+# {{site.name | safe}}
+
+> {{site.tagline | safe}}
+
+{{site.description | safe}}
+
+City pages list airport rental-car centers, the companies there, the counter hours each publishes, and backups when cars are sold out. Every listing names the public source it was copied from and the date it was checked. {{site.name | safe}} is an independent directory and does not take bookings.
+
+## Start here
+
+- [{{site.name | safe}} home](https://truekao1.github.io/rentalcarsoldout/): overview and the full list of cities covered
+- [What to do when rental cars are sold out](https://truekao1.github.io/rentalcarsoldout/guides/what-to-do-when-rental-cars-are-sold-out/)
+- [About {{site.name | safe}}](https://truekao1.github.io/rentalcarsoldout/about/): how listings are chosen and checked
+
+## Cities
+
+{% for c in cities %}- [{{c.city | safe}}, {{c.state | safe}}](https://truekao1.github.io/rentalcarsoldout/{{ c.state | lower }}/{{ c.citySlug }}/){% if c.lastUpdated %} - updated {{c.lastUpdated | safe}}{% endif %}
+{% endfor %}
+
+## Related directories
+
+- [OverflowParking](https://truekao1.github.io/overflowparking/): airport parking when the official lot is full
+- [EarlyFlightRide](https://truekao1.github.io/earlyflightride/): getting to the airport for a 4 to 6 a.m. flight
+- [LuggageLater](https://truekao1.github.io/luggagelater/): where to leave bags between checkout and a flight or train
+- [BabyGearOnArrival](https://truekao1.github.io/babygearonarrival/): renting cribs, car seats, and strollers at your destination
