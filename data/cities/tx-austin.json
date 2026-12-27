@@ -1,0 +1,398 @@
+{
+  "city": "Austin",
+  "state": "TX",
+  "stateName": "Texas",
+  "citySlug": "austin",
+  "lastUpdated": "2026-12-26",
+  "metaDescription": "Austin-Bergstrom International Airport (AUS) rental cars: the 10 companies listed on AUS's ground transportation page, with directions to the rental car facility and counter hours from each company's own page where published.",
+  "intro": "This page covers Austin-Bergstrom International Airport (AUS). The airport's ground transportation page for the Barbara Jordan Terminal lists 10 rental car companies: Alamo, Avis, Budget, Dollar, Enterprise, FOX Rent A Car, Hertz, National, Payless and Thrifty. Each company's own page places it at 3819 Presidential Blvd, and AUS runs a Mobility Tram from the third floor of the Red Garage to the Rental Car Facility. Hours below come from each company's own location page where readable, checked on December 26, 2026. They are not live availability.",
+  "listings": [
+    {
+      "name": "Alamo — AUS rental car facility",
+      "website": "https://www.alamo.com/en/car-rental-locations/us/tx/austin-bergstrom-international-airport-65x3.html",
+      "address": {
+        "street": "3819 Presidential Blvd",
+        "locality": "Austin",
+        "region": "TX",
+        "postalCode": "78719"
+      },
+      "phone": "737-484-3886 (per AUS page); +1 844-366-2656 (per Alamo page)",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by AUS among its rental car companies. Alamo lists 3819 Presidential Blvd, Austin, TX 78719"
+        },
+        {
+          "label": "Shuttle",
+          "value": "AUS's Mobility Tram starts on the third floor of the Red Garage, across the pedestrian walkway from the departures/upper level of the terminal, and goes across the Red Garage to the Rental Car Facility entrance. Hours (subject to change): every day 8:00 am–8:00 pm (CST) (per AUS ground transportation page)."
+        },
+        {
+          "label": "Arrival directions",
+          "value": "Exit the Barbara-Jordan Terminal and take one of the marked pedestrian crosswalks across the garage to the Rental Car Facility (per Alamo location page)."
+        }
+      ],
+      "notes": "Alamo's location page does not show counter hours in readable text, so hours are not listed. Alamo lists after-hours returns: park in a designated return lane and place keys in the drop box next to the kiosk.",
+      "sources": [
+        {
+          "label": "AUS ground transportation page (rental car companies and tram)",
+          "url": "https://www.flyaustin.com/ground-transportation-barbara-jordan-terminal"
+        },
+        {
+          "label": "Alamo Austin-Bergstrom International Airport (AUS) location page",
+          "url": "https://www.alamo.com/en/car-rental-locations/us/tx/austin-bergstrom-international-airport-65x3.html"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "name": "Avis — AUS rental car facility",
+      "website": "https://www.avis.com/en/locations/nam/us/tx/austin/aus",
+      "address": {
+        "street": "3819 Presidential Blvd",
+        "locality": "Austin",
+        "region": "TX",
+        "postalCode": "78719"
+      },
+      "phone": "512-356-3510 (per AUS and Avis pages)",
+      "hours": "Sun-Fri 07:00 AM - 01:00 AM; Sat 07:00 AM - 12:00 AM; 24 hour drop off (per Avis location page)",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by AUS among its rental car companies. Avis lists 3819 Presidential Blvd, Austin, TX 78719"
+        },
+        {
+          "label": "Shuttle",
+          "value": "AUS's Mobility Tram starts on the third floor of the Red Garage, across the pedestrian walkway from the departures/upper level of the terminal, and goes across the Red Garage to the Rental Car Facility entrance. Hours (subject to change): every day 8:00 am–8:00 pm (CST) (per AUS ground transportation page)."
+        },
+        {
+          "label": "Arrival directions",
+          "value": "Avis's FAQ says to go to the third floor of the parking garage, across the street from the Barbara Jordan Terminal, for the Avis rental counter; the crosswalk is found near the baggage claim. The same page's general directions also mention an Avis counter in the baggage claim area (per Avis location page)."
+        }
+      ],
+      "notes": "Avis lists after-hours returns by locking the vehicle and placing the keys in the key drop box in the return area. The customer is responsible for the vehicle until it is checked in the next business day.",
+      "sources": [
+        {
+          "label": "AUS ground transportation page (rental car companies and tram)",
+          "url": "https://www.flyaustin.com/ground-transportation-barbara-jordan-terminal"
+        },
+        {
+          "label": "Avis Austin-Bergstrom International Airport (AUS) location page",
+          "url": "https://www.avis.com/en/locations/nam/us/tx/austin/aus"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "name": "Budget — AUS rental car facility",
+      "website": "https://www.budget.com/en/locations/us/tx/austin/aus",
+      "address": {
+        "street": "3819 Presidential Blvd",
+        "locality": "Austin",
+        "region": "TX",
+        "postalCode": "78719"
+      },
+      "phone": "512-356-3519 (per AUS and Budget pages)",
+      "hours": "Sun - Fri 7:00 AM - 1:00 AM; Sat 7:00 AM - 12:00 AM (per Budget location page)",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by AUS among its rental car companies. Budget lists 3819 Presidential Blvd, Austin, TX 78719"
+        },
+        {
+          "label": "Shuttle",
+          "value": "AUS's Mobility Tram starts on the third floor of the Red Garage, across the pedestrian walkway from the departures/upper level of the terminal, and goes across the Red Garage to the Rental Car Facility entrance. Hours (subject to change): every day 8:00 am–8:00 pm (CST) (per AUS ground transportation page)."
+        },
+        {
+          "label": "Arrival directions",
+          "value": "If flying in, the rental counter is within the terminal with a short walk to the car lot (per Budget location page)."
+        }
+      ],
+      "sources": [
+        {
+          "label": "AUS ground transportation page (rental car companies and tram)",
+          "url": "https://www.flyaustin.com/ground-transportation-barbara-jordan-terminal"
+        },
+        {
+          "label": "Budget Austin-Bergstrom International Airport (AUS) location page",
+          "url": "https://www.budget.com/en/locations/us/tx/austin/aus"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "name": "Dollar — AUS rental car facility",
+      "website": "https://www.dollar.com/us/en/location/unitedstates/texas/austin/aus",
+      "address": {
+        "street": "3819 Presidential Blvd",
+        "locality": "Austin",
+        "region": "TX",
+        "postalCode": "78719"
+      },
+      "phone": "512-530-2277 (per AUS page); +1 512-225-2815 (per Dollar page)",
+      "hours": "Monday–Saturday 07:00 am - 11:59 pm; Sunday 07:00 am - 11:00 pm (per Dollar location page)",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by AUS among its rental car companies. Dollar lists 3819 Presidential Blvd, Austin, TX 78719"
+        },
+        {
+          "label": "Shuttle",
+          "value": "AUS's Mobility Tram starts on the third floor of the Red Garage, across the pedestrian walkway from the departures/upper level of the terminal, and goes across the Red Garage to the Rental Car Facility entrance. Hours (subject to change): every day 8:00 am–8:00 pm (CST) (per AUS ground transportation page)."
+        }
+      ],
+      "sources": [
+        {
+          "label": "AUS ground transportation page (rental car companies and tram)",
+          "url": "https://www.flyaustin.com/ground-transportation-barbara-jordan-terminal"
+        },
+        {
+          "label": "Dollar Austin-Bergstrom International Airport (AUS) location page",
+          "url": "https://www.dollar.com/us/en/location/unitedstates/texas/austin/aus"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "name": "Enterprise — AUS rental car facility",
+      "website": "https://www.enterprise.com/en/car-rental-locations/us/tx/austin-bergstrom-intl-airport-65v4.html",
+      "address": {
+        "street": "3819 Presidential Blvd",
+        "locality": "Austin",
+        "region": "TX",
+        "postalCode": "78719"
+      },
+      "phone": "737-484-3902 (per AUS page); +1 833-516-1182 (per Enterprise page)",
+      "hours": "Sunday–Saturday 06:30 AM - 11:59 PM (per Enterprise location page)",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by AUS among its rental car companies. Enterprise lists 3819 Presidential Blvd, Austin, TX 78719"
+        },
+        {
+          "label": "Shuttle",
+          "value": "AUS's Mobility Tram starts on the third floor of the Red Garage, across the pedestrian walkway from the departures/upper level of the terminal, and goes across the Red Garage to the Rental Car Facility entrance. Hours (subject to change): every day 8:00 am–8:00 pm (CST) (per AUS ground transportation page)."
+        },
+        {
+          "label": "Arrival directions",
+          "value": "Exit the Barbara-Jordan Terminal and take one of the marked pedestrian crosswalks across the garage to the Rental Car Facility (per Enterprise location page)."
+        }
+      ],
+      "notes": "Enterprise says it is inside the Consolidated Rental Car Facility (ConRAC), a short walk from the Barbara Jordan Terminal. After-hours returns are available; drop keys in the secure drop box.",
+      "sources": [
+        {
+          "label": "AUS ground transportation page (rental car companies and tram)",
+          "url": "https://www.flyaustin.com/ground-transportation-barbara-jordan-terminal"
+        },
+        {
+          "label": "Enterprise Austin-Bergstrom International Airport (AUS) location page",
+          "url": "https://www.enterprise.com/en/car-rental-locations/us/tx/austin-bergstrom-intl-airport-65v4.html"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "name": "Fox Rent A Car — AUS rental car facility",
+      "website": "https://www.foxrentacar.com/en/locations/united-states/texas/austin-airport.html",
+      "address": {
+        "street": "3819 Presidential Boulevard",
+        "locality": "Austin",
+        "region": "TX",
+        "postalCode": "78719"
+      },
+      "phone": "855-571-8410 (per AUS page); +1 (512) 256-8460 (per Fox Rent A Car page)",
+      "hours": "Daily 7:00 AM–12:00 AM (per Fox location page)",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by AUS among its rental car companies. Fox Rent A Car lists 3819 Presidential Boulevard, Austin, TX 78719"
+        },
+        {
+          "label": "Shuttle",
+          "value": "AUS's Mobility Tram starts on the third floor of the Red Garage, across the pedestrian walkway from the departures/upper level of the terminal, and goes across the Red Garage to the Rental Car Facility entrance. Hours (subject to change): every day 8:00 am–8:00 pm (CST) (per AUS ground transportation page)."
+        },
+        {
+          "label": "Arrival directions",
+          "value": "After landing at AUS, follow airport signage for the Rental Car Center; once inside, follow posted signs for Fox Rent A Car (per Fox Rent A Car location page)."
+        }
+      ],
+      "sources": [
+        {
+          "label": "AUS ground transportation page (rental car companies and tram)",
+          "url": "https://www.flyaustin.com/ground-transportation-barbara-jordan-terminal"
+        },
+        {
+          "label": "Fox Rent A Car Austin-Bergstrom International Airport (AUS) location page",
+          "url": "https://www.foxrentacar.com/en/locations/united-states/texas/austin-airport.html"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "name": "Hertz — AUS rental car facility",
+      "website": "https://www.hertz.com/us/en/location/unitedstates/texas/austin/aust15",
+      "address": {
+        "street": "3819 Presidential Blvd",
+        "locality": "Austin",
+        "region": "TX",
+        "postalCode": "78719"
+      },
+      "phone": "512-247-7250 (per AUS page); +1 737-825-0506 (per Hertz page)",
+      "hours": "Monday–Saturday 12:00 am - 01:00 am and 07:00 am - 11:59 pm; Sunday hours not shown (per Hertz location page)",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by AUS among its rental car companies. Hertz lists 3819 Presidential Blvd, Austin, TX 78719"
+        },
+        {
+          "label": "Shuttle",
+          "value": "AUS's Mobility Tram starts on the third floor of the Red Garage, across the pedestrian walkway from the departures/upper level of the terminal, and goes across the Red Garage to the Rental Car Facility entrance. Hours (subject to change): every day 8:00 am–8:00 pm (CST) (per AUS ground transportation page)."
+        }
+      ],
+      "notes": "Hertz's location page lists a Sunday row but shows no hours for it; call Hertz to confirm Sunday hours.",
+      "sources": [
+        {
+          "label": "AUS ground transportation page (rental car companies and tram)",
+          "url": "https://www.flyaustin.com/ground-transportation-barbara-jordan-terminal"
+        },
+        {
+          "label": "Hertz Austin-Bergstrom International Airport (AUS) location page",
+          "url": "https://www.hertz.com/us/en/location/unitedstates/texas/austin/aust15"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "name": "National — AUS rental car facility",
+      "website": "https://www.nationalcar.com/en/car-rental-locations/us/tx/austin-bergstrom-international-airport-65x2.html",
+      "address": {
+        "street": "3819 Presidential Blvd",
+        "locality": "Austin",
+        "region": "TX",
+        "postalCode": "78719"
+      },
+      "phone": "737-484-3885 (per AUS page); +1 844-366-2655 (per National page)",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by AUS among its rental car companies. National lists 3819 Presidential Blvd, Austin, TX 78719"
+        },
+        {
+          "label": "Shuttle",
+          "value": "AUS's Mobility Tram starts on the third floor of the Red Garage, across the pedestrian walkway from the departures/upper level of the terminal, and goes across the Red Garage to the Rental Car Facility entrance. Hours (subject to change): every day 8:00 am–8:00 pm (CST) (per AUS ground transportation page)."
+        },
+        {
+          "label": "Arrival directions",
+          "value": "Exit the Barbara-Jordan Terminal and take one of the marked pedestrian crosswalks across the garage to the Rental Car Facility (per National location page)."
+        }
+      ],
+      "notes": "National's location page does not show counter hours in readable text, so hours are not listed. National lists after-hours returns: park in a designated return lane and place keys in the drop box next to the kiosk.",
+      "sources": [
+        {
+          "label": "AUS ground transportation page (rental car companies and tram)",
+          "url": "https://www.flyaustin.com/ground-transportation-barbara-jordan-terminal"
+        },
+        {
+          "label": "National Austin-Bergstrom International Airport (AUS) location page",
+          "url": "https://www.nationalcar.com/en/car-rental-locations/us/tx/austin-bergstrom-international-airport-65x2.html"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "name": "Payless — AUS rental car facility",
+      "website": "https://www.paylesscar.com/en/locations/us/tx/austin/aus",
+      "address": {
+        "street": "3819 Presidential Blvd",
+        "locality": "Austin",
+        "region": "TX",
+        "postalCode": "78719"
+      },
+      "phone": "512-356-5295 (per AUS page); 512-961-5295 (per Payless page)",
+      "hours": "Sun 8:00 AM - 9:00 PM; Mon - Fri 8:00 AM - 11:00 PM; Sat 8:00 AM - 9:00 PM (per Payless location page)",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by AUS among its rental car companies. Payless lists 3819 Presidential Blvd, Austin, TX 78719"
+        },
+        {
+          "label": "Shuttle",
+          "value": "AUS's Mobility Tram starts on the third floor of the Red Garage, across the pedestrian walkway from the departures/upper level of the terminal, and goes across the Red Garage to the Rental Car Facility entrance. Hours (subject to change): every day 8:00 am–8:00 pm (CST) (per AUS ground transportation page)."
+        },
+        {
+          "label": "Arrival directions",
+          "value": "Payless is next to the parking garage, across the street from the airport's entrance; check-ins and drop-offs are handled on the second floor at the Payless rental counter (per Payless location page)."
+        }
+      ],
+      "notes": "Payless says there is no shuttle for rental cars at Austin-Bergstrom International Airport and that its on-site rental car facility is a short walk away.",
+      "sources": [
+        {
+          "label": "AUS ground transportation page (rental car companies and tram)",
+          "url": "https://www.flyaustin.com/ground-transportation-barbara-jordan-terminal"
+        },
+        {
+          "label": "Payless Austin-Bergstrom International Airport (AUS) location page",
+          "url": "https://www.paylesscar.com/en/locations/us/tx/austin/aus"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "name": "Thrifty — AUS rental car facility",
+      "website": "https://www.thrifty.com/us/en/location/unitedstates/texas/austin/aus",
+      "address": {
+        "street": "3819 Presidential Blvd",
+        "locality": "Austin",
+        "region": "TX",
+        "postalCode": "78719"
+      },
+      "phone": "512-530-6811 (per AUS page); +1 512-225-2815 (per Thrifty page)",
+      "hours": "Monday–Saturday 07:00 am - 11:59 pm; Sunday 07:00 am - 11:00 pm (per Thrifty location page)",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by AUS among its rental car companies. Thrifty lists 3819 Presidential Blvd, Austin, TX 78719"
+        },
+        {
+          "label": "Shuttle",
+          "value": "AUS's Mobility Tram starts on the third floor of the Red Garage, across the pedestrian walkway from the departures/upper level of the terminal, and goes across the Red Garage to the Rental Car Facility entrance. Hours (subject to change): every day 8:00 am–8:00 pm (CST) (per AUS ground transportation page)."
+        }
+      ],
+      "sources": [
+        {
+          "label": "AUS ground transportation page (rental car companies and tram)",
+          "url": "https://www.flyaustin.com/ground-transportation-barbara-jordan-terminal"
+        },
+        {
+          "label": "Thrifty Austin-Bergstrom International Airport (AUS) location page",
+          "url": "https://www.thrifty.com/us/en/location/unitedstates/texas/austin/aus"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    }
+  ],
+  "tips": [
+    "AUS's Mobility Tram starts on the third floor of the Red Garage, across the pedestrian walkway from the departures/upper level of the terminal, and goes across the Red Garage to the Rental Car Facility entrance. Hours (subject to change): every day 8:00 am–8:00 pm (CST) (per AUS ground transportation page).",
+    "Alamo, Enterprise and National tell arriving customers to exit the Barbara-Jordan Terminal and take one of the marked pedestrian crosswalks across the garage to the Rental Car Facility.",
+    "AUS says the South Terminal closed on April 1, 2026, and Allegiant and Frontier flights operate from the Barbara Jordan Terminal. Enterprise's page still mentions a shuttle at the South Terminal.",
+    "Counter hours read on company pages checked December 26, 2026: Avis Sun-Fri 07:00 AM - 01:00 AM, Sat 07:00 AM - 12:00 AM; Budget Sun - Fri 7:00 AM - 1:00 AM, Sat 7:00 AM - 12:00 AM; Enterprise daily 06:30 AM - 11:59 PM; Fox daily 7:00 AM–12:00 AM; Hertz Monday–Saturday 12:00 am - 01:00 am and 07:00 am - 11:59 pm (Sunday not shown); Dollar and Thrifty Monday–Saturday 07:00 am - 11:59 pm, Sunday 07:00 am - 11:00 pm; Payless Sun 8:00 AM - 9:00 PM, Mon - Fri 8:00 AM - 11:00 PM, Sat 8:00 AM - 9:00 PM.",
+    "If your company is sold out, check the other companies AUS lists and call the company or check its own site for availability. AUS lists Capital Metro's high-frequency Route 20, rideshare pickup under the Consolidated Rental Car Facility, and taxis as other ways to leave the airport."
+  ],
+  "faqs": [
+    {
+      "q": "Where are the rental car counters at Austin-Bergstrom International Airport?",
+      "a": "All 10 companies listed by AUS give 3819 Presidential Blvd, Austin, TX 78719 on their own location pages. Alamo, Enterprise and National direct customers out of the Barbara-Jordan Terminal and across marked pedestrian crosswalks to the Rental Car Facility. AUS's Mobility Tram starts on the third floor of the Red Garage, across the pedestrian walkway from the departures/upper level of the terminal, and goes across the Red Garage to the Rental Car Facility entrance. Hours (subject to change): every day 8:00 am–8:00 pm (CST) (per AUS ground transportation page)."
+    },
+    {
+      "q": "Which rental car companies are at AUS?",
+      "a": "AUS's ground transportation page lists Alamo, Avis Car Rental, Budget Rent A Car, Dollar Car Rental, Enterprise Rent-A-Car, FOX Rent A Car, Hertz Car Rental, National, Payless Car Rental of Austin and Thrifty Car Rental (checked December 26, 2026)."
+    },
+    {
+      "q": "What are the rental counter hours at AUS?",
+      "a": "Per each company's own location page checked December 26, 2026: Avis Sun-Fri 07:00 AM - 01:00 AM, Sat 07:00 AM - 12:00 AM; Budget Sun - Fri 7:00 AM - 1:00 AM, Sat 7:00 AM - 12:00 AM; Enterprise daily 06:30 AM - 11:59 PM; Fox daily 7:00 AM–12:00 AM; Hertz Monday–Saturday 12:00 am - 01:00 am and 07:00 am - 11:59 pm (Sunday not shown); Dollar and Thrifty Monday–Saturday 07:00 am - 11:59 pm, Sunday 07:00 am - 11:00 pm; Payless Sun 8:00 AM - 9:00 PM, Mon - Fri 8:00 AM - 11:00 PM, Sat 8:00 AM - 9:00 PM. Alamo and National hours were not readable on an official location page."
+    },
+    {
+      "q": "What if rental cars at AUS are sold out?",
+      "a": "Check the other companies AUS lists. Call the company or check its own site for availability. AUS also lists Capital Metro Route 20, rideshares and taxis."
+    }
+  ]
+}
