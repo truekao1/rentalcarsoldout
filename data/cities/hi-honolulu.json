@@ -1,0 +1,323 @@
+{
+  "city": "Honolulu",
+  "state": "HI",
+  "stateName": "Hawaii",
+  "citySlug": "honolulu",
+  "lastUpdated": "2026-12-27",
+  "metaDescription": "Honolulu Daniel K. Inouye International Airport (HNL) rental cars: the 10 on-airport companies, with walking and shuttle directions to the CONRAC and counter hours where published.",
+  "intro": "This page covers Daniel K. Inouye International Airport (HNL) in Honolulu. The airport's car rentals page lists 10 on-airport rental car companies on Level 2 of its Consolidated Rent-A-Car facility (CONRAC): Alamo, Avis, Budget, Dollar, Enterprise, Hertz, National, Payless, Thrifty and SIXT. Hours below come from each company's own location page where readable, checked on December 27, 2026. They are not live availability.",
+  "listings": [
+    {
+      "name": "Alamo — HNL rental car facility",
+      "website": "https://www.alamo.com/",
+      "locationNote": "Level 2, Consolidated Rent-A-Car (CONRAC), Daniel K. Inouye International Airport (HNL)",
+      "phone": "844-913-0736 (per HNL page)",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by HNL among the ten on-airport companies on Level 2 of the CONRAC."
+        },
+        {
+          "label": "Shuttle",
+          "value": "HNL says the Consolidated Rent-A-Car (CONRAC) entrances are directly across from Terminal 2, outside Baggage Claims 26 and 31. Passengers arriving at Terminal 1 Baggage Claims 6–11, Terminal 2 International Arrivals, Baggage Claims 16–18, and Terminal 3 can take the rental car shuttle. HNL lists shuttle service during the facility’s daily operational hours, 0400–Midnight."
+        }
+      ],
+      "notes": "Counter hours were not readable on an official location page, so hours are not listed. HNL says business hours may vary by rental car company.",
+      "sources": [
+        {
+          "label": "HNL car rentals page (on-airport companies and directions)",
+          "url": "https://airports.hawaii.gov/hnl/getting-to-from/ground-transportation/car-rentals/"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "Avis — HNL rental car facility",
+      "website": "https://www.avis.com/en/locations/nam/us/hi/honolulu-oahu/hnl",
+      "address": {
+        "street": "300 Rodgers Blvd",
+        "locality": "Honolulu",
+        "region": "HI",
+        "postalCode": "96819"
+      },
+      "phone": "808-834-5536 (per HNL page)",
+      "hours": "Sun-Sat 05:00 AM - 01:00 AM (per Avis location page)",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by HNL among the ten on-airport companies on Level 2 of the CONRAC. Avis lists 300 Rodgers Blvd, Honolulu, HI 96819."
+        },
+        {
+          "label": "Shuttle",
+          "value": "HNL says the Consolidated Rent-A-Car (CONRAC) entrances are directly across from Terminal 2, outside Baggage Claims 26 and 31. Passengers arriving at Terminal 1 Baggage Claims 6–11, Terminal 2 International Arrivals, Baggage Claims 16–18, and Terminal 3 can take the rental car shuttle. HNL lists shuttle service during the facility’s daily operational hours, 0400–Midnight."
+        }
+      ],
+      "sources": [
+        {
+          "label": "HNL car rentals page (on-airport companies and directions)",
+          "url": "https://airports.hawaii.gov/hnl/getting-to-from/ground-transportation/car-rentals/"
+        },
+        {
+          "label": "Avis Honolulu airport (HNL) location page",
+          "url": "https://www.avis.com/en/locations/nam/us/hi/honolulu-oahu/hnl"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "Budget — HNL rental car facility",
+      "website": "https://www.budget.com/en/locations/us/hi/honolulu-oahu-island/hnl",
+      "address": {
+        "street": "300 Rodgers Blvd",
+        "locality": "Honolulu",
+        "region": "HI",
+        "postalCode": "96819"
+      },
+      "phone": "808-836-1700 (per HNL page)",
+      "hours": "Sun - Sat 5:00 AM - 1:00 AM (per Budget location page)",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by HNL among the ten on-airport companies on Level 2 of the CONRAC. Budget lists 300 Rodgers Blvd, Honolulu, HI 96819."
+        },
+        {
+          "label": "Shuttle",
+          "value": "HNL says the Consolidated Rent-A-Car (CONRAC) entrances are directly across from Terminal 2, outside Baggage Claims 26 and 31. Passengers arriving at Terminal 1 Baggage Claims 6–11, Terminal 2 International Arrivals, Baggage Claims 16–18, and Terminal 3 can take the rental car shuttle. HNL lists shuttle service during the facility’s daily operational hours, 0400–Midnight."
+        }
+      ],
+      "sources": [
+        {
+          "label": "HNL car rentals page (on-airport companies and directions)",
+          "url": "https://airports.hawaii.gov/hnl/getting-to-from/ground-transportation/car-rentals/"
+        },
+        {
+          "label": "Budget Honolulu airport (HNL) location page",
+          "url": "https://www.budget.com/en/locations/us/hi/honolulu-oahu-island/hnl"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "Dollar — HNL rental car facility",
+      "website": "https://www.dollar.com/",
+      "locationNote": "Level 2, Consolidated Rent-A-Car (CONRAC), Daniel K. Inouye International Airport (HNL)",
+      "phone": "866-434-2226 (per HNL page)",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by HNL among the ten on-airport companies on Level 2 of the CONRAC."
+        },
+        {
+          "label": "Shuttle",
+          "value": "HNL says the Consolidated Rent-A-Car (CONRAC) entrances are directly across from Terminal 2, outside Baggage Claims 26 and 31. Passengers arriving at Terminal 1 Baggage Claims 6–11, Terminal 2 International Arrivals, Baggage Claims 16–18, and Terminal 3 can take the rental car shuttle. HNL lists shuttle service during the facility’s daily operational hours, 0400–Midnight."
+        }
+      ],
+      "notes": "Counter hours were not readable on an official location page, so hours are not listed. HNL says business hours may vary by rental car company.",
+      "sources": [
+        {
+          "label": "HNL car rentals page (on-airport companies and directions)",
+          "url": "https://airports.hawaii.gov/hnl/getting-to-from/ground-transportation/car-rentals/"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "Enterprise — HNL rental car facility",
+      "website": "https://www.enterprise.com/en/car-rental-locations/us/hi/honolulu-international-airport-36e1.html",
+      "address": {
+        "street": "300 Rodgers Blvd",
+        "locality": "Honolulu",
+        "region": "HI",
+        "postalCode": "96819"
+      },
+      "phone": "844-913-0737 (per HNL page)",
+      "hours": "Sunday–Saturday 05:00 AM - 11:00 PM (per Enterprise location page)",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by HNL among the ten on-airport companies on Level 2 of the CONRAC. Enterprise lists 300 Rodgers Blvd, Honolulu, HI 96819."
+        },
+        {
+          "label": "Shuttle",
+          "value": "HNL says the Consolidated Rent-A-Car (CONRAC) entrances are directly across from Terminal 2, outside Baggage Claims 26 and 31. Passengers arriving at Terminal 1 Baggage Claims 6–11, Terminal 2 International Arrivals, Baggage Claims 16–18, and Terminal 3 can take the rental car shuttle. HNL lists shuttle service during the facility’s daily operational hours, 0400–Midnight."
+        }
+      ],
+      "notes": "Enterprise lists after-hours returns as available.",
+      "sources": [
+        {
+          "label": "HNL car rentals page (on-airport companies and directions)",
+          "url": "https://airports.hawaii.gov/hnl/getting-to-from/ground-transportation/car-rentals/"
+        },
+        {
+          "label": "Enterprise Honolulu airport (HNL) location page",
+          "url": "https://www.enterprise.com/en/car-rental-locations/us/hi/honolulu-international-airport-36e1.html"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "Hertz — HNL rental car facility",
+      "website": "https://www.hertz.com/",
+      "locationNote": "Level 2, Consolidated Rent-A-Car (CONRAC), Daniel K. Inouye International Airport (HNL)",
+      "phone": "808-837-7100 (per HNL page)",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by HNL among the ten on-airport companies on Level 2 of the CONRAC."
+        },
+        {
+          "label": "Shuttle",
+          "value": "HNL says the Consolidated Rent-A-Car (CONRAC) entrances are directly across from Terminal 2, outside Baggage Claims 26 and 31. Passengers arriving at Terminal 1 Baggage Claims 6–11, Terminal 2 International Arrivals, Baggage Claims 16–18, and Terminal 3 can take the rental car shuttle. HNL lists shuttle service during the facility’s daily operational hours, 0400–Midnight."
+        }
+      ],
+      "notes": "Counter hours were not readable on an official location page, so hours are not listed. HNL says business hours may vary by rental car company.",
+      "sources": [
+        {
+          "label": "HNL car rentals page (on-airport companies and directions)",
+          "url": "https://airports.hawaii.gov/hnl/getting-to-from/ground-transportation/car-rentals/"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "National — HNL rental car facility",
+      "website": "https://www.nationalcar.com/",
+      "locationNote": "Level 2, Consolidated Rent-A-Car (CONRAC), Daniel K. Inouye International Airport (HNL)",
+      "phone": "844-913-0738 (per HNL page)",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by HNL among the ten on-airport companies on Level 2 of the CONRAC."
+        },
+        {
+          "label": "Shuttle",
+          "value": "HNL says the Consolidated Rent-A-Car (CONRAC) entrances are directly across from Terminal 2, outside Baggage Claims 26 and 31. Passengers arriving at Terminal 1 Baggage Claims 6–11, Terminal 2 International Arrivals, Baggage Claims 16–18, and Terminal 3 can take the rental car shuttle. HNL lists shuttle service during the facility’s daily operational hours, 0400–Midnight."
+        }
+      ],
+      "notes": "Counter hours were not readable on an official location page, so hours are not listed. HNL says business hours may vary by rental car company.",
+      "sources": [
+        {
+          "label": "HNL car rentals page (on-airport companies and directions)",
+          "url": "https://airports.hawaii.gov/hnl/getting-to-from/ground-transportation/car-rentals/"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "Payless — HNL rental car facility",
+      "website": "https://www.paylesscar.com/en/locations/us/hi/honolulu/hnl",
+      "address": {
+        "street": "300 Rodgers Blvd",
+        "locality": "Honolulu",
+        "region": "HI",
+        "postalCode": "96819"
+      },
+      "phone": "808-210-0060 (per Payless location page)",
+      "hours": "Sun - Sat 5:00 AM - 1:00 AM (per Payless location page)",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by HNL among the ten on-airport companies on Level 2 of the CONRAC. Payless lists 300 Rodgers Blvd, Honolulu, HI 96819."
+        },
+        {
+          "label": "Shuttle",
+          "value": "HNL says the Consolidated Rent-A-Car (CONRAC) entrances are directly across from Terminal 2, outside Baggage Claims 26 and 31. Passengers arriving at Terminal 1 Baggage Claims 6–11, Terminal 2 International Arrivals, Baggage Claims 16–18, and Terminal 3 can take the rental car shuttle. HNL lists shuttle service during the facility’s daily operational hours, 0400–Midnight."
+        }
+      ],
+      "sources": [
+        {
+          "label": "HNL car rentals page (on-airport companies and directions)",
+          "url": "https://airports.hawaii.gov/hnl/getting-to-from/ground-transportation/car-rentals/"
+        },
+        {
+          "label": "Payless Honolulu airport (HNL) location page",
+          "url": "https://www.paylesscar.com/en/locations/us/hi/honolulu/hnl"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "Thrifty — HNL rental car facility",
+      "website": "https://www.thrifty.com/",
+      "locationNote": "Level 2, Consolidated Rent-A-Car (CONRAC), Daniel K. Inouye International Airport (HNL)",
+      "phone": "877-283-0898 (per HNL page)",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by HNL among the ten on-airport companies on Level 2 of the CONRAC."
+        },
+        {
+          "label": "Shuttle",
+          "value": "HNL says the Consolidated Rent-A-Car (CONRAC) entrances are directly across from Terminal 2, outside Baggage Claims 26 and 31. Passengers arriving at Terminal 1 Baggage Claims 6–11, Terminal 2 International Arrivals, Baggage Claims 16–18, and Terminal 3 can take the rental car shuttle. HNL lists shuttle service during the facility’s daily operational hours, 0400–Midnight."
+        }
+      ],
+      "notes": "HNL’s page spells this company “Thirfty.” Counter hours were not readable on an official location page, so hours are not listed. HNL says business hours may vary by rental car company.",
+      "sources": [
+        {
+          "label": "HNL car rentals page (on-airport companies and directions)",
+          "url": "https://airports.hawaii.gov/hnl/getting-to-from/ground-transportation/car-rentals/"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "SIXT — HNL rental car facility",
+      "website": "https://www.sixt.com/car-rental/usa/honolulu/hnl-honolulu-airport/",
+      "address": {
+        "street": "300 Rodgers Blvd",
+        "locality": "Honolulu",
+        "region": "HI",
+        "postalCode": "96819"
+      },
+      "phone": "808-650-2007 (per HNL page)",
+      "hours": "Mon - Sun 06:00 - 23:00; public holidays 06:00 - 23:00 (per SIXT location page)",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by HNL among the ten on-airport companies on Level 2 of the CONRAC. SIXT lists 300 Rodgers Blvd, Honolulu, HI 96819."
+        },
+        {
+          "label": "Shuttle",
+          "value": "HNL says the Consolidated Rent-A-Car (CONRAC) entrances are directly across from Terminal 2, outside Baggage Claims 26 and 31. Passengers arriving at Terminal 1 Baggage Claims 6–11, Terminal 2 International Arrivals, Baggage Claims 16–18, and Terminal 3 can take the rental car shuttle. HNL lists shuttle service during the facility’s daily operational hours, 0400–Midnight."
+        }
+      ],
+      "notes": "SIXT lists 24-hour returns and says to proceed to level 4 of the rental car area to return the vehicle.",
+      "sources": [
+        {
+          "label": "HNL car rentals page (on-airport companies and directions)",
+          "url": "https://airports.hawaii.gov/hnl/getting-to-from/ground-transportation/car-rentals/"
+        },
+        {
+          "label": "SIXT Honolulu airport (HNL) location page",
+          "url": "https://www.sixt.com/car-rental/usa/honolulu/hnl-honolulu-airport/"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    }
+  ],
+  "tips": [
+    "HNL says the Consolidated Rent-A-Car (CONRAC) entrances are directly across from Terminal 2, outside Baggage Claims 26 and 31. Passengers arriving at Terminal 1 Baggage Claims 6–11, Terminal 2 International Arrivals, Baggage Claims 16–18, and Terminal 3 can take the rental car shuttle. HNL lists shuttle service during the facility’s daily operational hours, 0400–Midnight.",
+    "Rental car shuttle pick-ups: Terminal 1, ground level median (blue and white curb) between Baggage Claim 8 and Baggage Claim 9; Terminal 2, ground level median (blue and white curb) across Baggage Claim 18; Terminal 3, outside the terminal building. Returning passengers take the shuttle from the CONRAC ground floor near the central elevator.",
+    "Counter hours read on company pages checked December 27, 2026: Avis, Budget and Payless daily 5:00 AM–1:00 AM; Enterprise daily 5:00 AM–11:00 PM; SIXT daily 06:00–23:00.",
+    "Off-airport rental customers must arrange pickup in advance; HNL places those pickups at PRE-ARRANGED 4 on the ground level, west end of the CONRAC.",
+    "If your company is sold out, check the other companies HNL lists and call the company or check its own site for availability."
+  ],
+  "faqs": [
+    {
+      "q": "Where are the rental car counters at Honolulu airport?",
+      "a": "HNL says all ten on-airport companies are on Level 2 of the Consolidated Rent-A-Car facility (CONRAC), across from Terminal 2."
+    },
+    {
+      "q": "Which rental car companies are at HNL?",
+      "a": "HNL's car rentals page lists Alamo, Avis, Budget, Dollar, Enterprise, Hertz, National, Payless, Thrifty and SIXT as on-airport companies (checked December 27, 2026)."
+    },
+    {
+      "q": "What are the rental counter hours at HNL?",
+      "a": "Per each company's own location page checked December 27, 2026: Avis, Budget and Payless daily 5:00 AM–1:00 AM; Enterprise daily 5:00 AM–11:00 PM; SIXT daily 06:00–23:00. Hours for Alamo, Dollar, Hertz, National and Thrifty were not readable on an official location page."
+    },
+    {
+      "q": "What if rental cars at HNL are sold out?",
+      "a": "Check the other companies HNL lists. Call the company or check its own site for availability. HNL also describes off-airport car rentals, which require prior pickup arrangements."
+    }
+  ]
+}
