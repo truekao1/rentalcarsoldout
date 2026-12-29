@@ -1,0 +1,365 @@
+{
+  "city": "Salt Lake City",
+  "state": "UT",
+  "stateName": "Utah",
+  "citySlug": "salt-lake-city",
+  "lastUpdated": "2026-12-28",
+  "metaDescription": "Salt Lake City International Airport (SLC) rental cars: the 10 on-airport companies in the Gateway Center, walking directions and published counter hours.",
+  "intro": "This page covers Salt Lake City International Airport (SLC). The airport's rental cars page lists 10 on-airport rental car companies in the Gateway Center: Alamo, Avis, Budget, Dollar, Enterprise, Hertz, National, Payless, SIXT and Thrifty. Hours were checked on December 28, 2026 on the airport page and on company location pages where readable. Some sources publish different hours; these differences are noted on the listings. This page does not show live availability.",
+  "tips": [
+    "SLC says rental car counters are in the Gateway Center, adjacent to the parking garage and accessible from the terminal by using the two bridges in the baggage claim area.",
+    "Budget's airport location page says it is open 24 hours.",
+    "Enterprise and Payless publish different hours on their own location pages than the ones shown by SLC; confirm with the company if you arrive early or late.",
+    "SLC also lists five off-airport agencies with shuttle service: Affordable, Easirent, Fox Rent-a-Car, Go Rentals and NU Car Rentals. The pick-up/drop-off location for off-site rental car shuttles is to the west of the Parking Garage.",
+    "If your company is sold out, check the other companies SLC lists and call the company or check its own site for availability."
+  ],
+  "faqs": [
+    {
+      "q": "Where are the rental car counters at Salt Lake City airport?",
+      "a": "SLC says rental car counters are in the Gateway Center, adjacent to the parking garage and accessible from the terminal by using the two bridges in the baggage claim area."
+    },
+    {
+      "q": "Which rental car companies are at SLC?",
+      "a": "SLC lists Alamo, Avis, Budget, Dollar, Enterprise, Hertz, National, Payless, SIXT and Thrifty as on-airport companies (checked December 28, 2026)."
+    },
+    {
+      "q": "Which SLC rental car company is open 24 hours?",
+      "a": "Budget is listed as open 24 hours on both the SLC page and Budget's own location page, checked December 28, 2026. Avis's page gives conflicting information about its hours."
+    },
+    {
+      "q": "What if rental cars at SLC are sold out?",
+      "a": "Check the other companies SLC lists. SLC also lists five off-airport agencies with shuttle service: Affordable, Easirent, Fox Rent-a-Car, Go Rentals and NU Car Rentals. The pick-up/drop-off location for off-site rental car shuttles is to the west of the Parking Garage."
+    }
+  ],
+  "listings": [
+    {
+      "name": "Alamo — SLC rental car facility",
+      "website": "https://www.alamo.com/",
+      "locationNote": "Gateway Center, Salt Lake City International Airport (SLC)",
+      "phone": "844-942-0335 (per SLC page)",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by SLC among the ten on-airport companies in the Gateway Center."
+        },
+        {
+          "label": "Access to rental counters",
+          "value": "SLC says rental car counters are in the Gateway Center, adjacent to the parking garage and accessible from the terminal by using the two bridges in the baggage claim area."
+        },
+        {
+          "label": "Hours published by SLC",
+          "value": "Open 7 a.m. to midnight"
+        }
+      ],
+      "notes": "The company's own location page hours were not readable. The hours shown under “Hours published by SLC” come from the airport's rental cars page.",
+      "sources": [
+        {
+          "label": "SLC rental cars page (on-airport companies and directions)",
+          "url": "https://slcairport.com/parking-and-transportation/rental-cars-2"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "Avis — SLC rental car facility",
+      "website": "https://www.avis.com/en/locations/nam/us/ut/salt-lake-city/slc",
+      "address": {
+        "street": "3921 West Terminal Dr",
+        "locality": "Salt Lake City",
+        "region": "UT",
+        "postalCode": "84116"
+      },
+      "phone": "801-258-5237 (per SLC page)",
+      "hours": "Sun-Sat 05:00 AM - 02:00 AM (per Avis location page)",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by SLC among the ten on-airport companies in the Gateway Center. Avis lists 3921 West Terminal Dr, Salt Lake City, UT 84116."
+        },
+        {
+          "label": "Access to rental counters",
+          "value": "SLC says rental car counters are in the Gateway Center, adjacent to the parking garage and accessible from the terminal by using the two bridges in the baggage claim area."
+        },
+        {
+          "label": "Hours published by SLC",
+          "value": "Open 5 a.m. to 2 a.m."
+        }
+      ],
+      "notes": "Avis lists a different phone number, 801-258-5238. Its after-hours returns section also says the airport location is open 24 hours, which differs from the operating hours table shown on the same page; confirm hours before arriving.",
+      "sources": [
+        {
+          "label": "SLC rental cars page (on-airport companies and directions)",
+          "url": "https://slcairport.com/parking-and-transportation/rental-cars-2"
+        },
+        {
+          "label": "Avis Salt Lake City airport (SLC) location page",
+          "url": "https://www.avis.com/en/locations/nam/us/ut/salt-lake-city/slc"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "Budget — SLC rental car facility",
+      "website": "https://www.budget.com/en/locations/us/ut/salt-lake-city/slc",
+      "address": {
+        "street": "3974 W 500 N",
+        "locality": "Salt Lake City",
+        "region": "UT",
+        "postalCode": "84116"
+      },
+      "phone": "801-736-0890 (per SLC page)",
+      "hours": "Sun - Sat open 24 hrs (per Budget location page)",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by SLC among the ten on-airport companies in the Gateway Center. Budget lists 3974 W 500 N, Salt Lake City, UT 84116."
+        },
+        {
+          "label": "Access to rental counters",
+          "value": "SLC says rental car counters are in the Gateway Center, adjacent to the parking garage and accessible from the terminal by using the two bridges in the baggage claim area."
+        },
+        {
+          "label": "Hours published by SLC",
+          "value": "Open 24 hours"
+        }
+      ],
+      "notes": "Budget lists phone 801-575-2500 for this location.",
+      "sources": [
+        {
+          "label": "SLC rental cars page (on-airport companies and directions)",
+          "url": "https://slcairport.com/parking-and-transportation/rental-cars-2"
+        },
+        {
+          "label": "Budget Salt Lake City airport (SLC) location page",
+          "url": "https://www.budget.com/en/locations/us/ut/salt-lake-city/slc"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "Dollar — SLC rental car facility",
+      "website": "https://www.dollar.com/",
+      "locationNote": "Gateway Center, Salt Lake City International Airport (SLC)",
+      "phone": "800-800-5252 (per SLC page)",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by SLC among the ten on-airport companies in the Gateway Center."
+        },
+        {
+          "label": "Access to rental counters",
+          "value": "SLC says rental car counters are in the Gateway Center, adjacent to the parking garage and accessible from the terminal by using the two bridges in the baggage claim area."
+        },
+        {
+          "label": "Hours published by SLC",
+          "value": "Open 7 a.m. to 11 p.m."
+        }
+      ],
+      "notes": "The company's own location page hours were not readable. The hours shown under “Hours published by SLC” come from the airport's rental cars page.",
+      "sources": [
+        {
+          "label": "SLC rental cars page (on-airport companies and directions)",
+          "url": "https://slcairport.com/parking-and-transportation/rental-cars-2"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "Enterprise — SLC rental car facility",
+      "website": "https://www.enterprise.com/en/car-rental-locations/us/ut/salt-lake-city-international-airport-47a1.html",
+      "address": {
+        "street": "3920 W Terminal Dr",
+        "locality": "Salt Lake City",
+        "region": "UT",
+        "postalCode": "84122"
+      },
+      "phone": "844-942-0337 (per SLC page)",
+      "hours": "Sunday–Saturday 06:00 AM - 11:59 PM (per Enterprise location page)",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by SLC among the ten on-airport companies in the Gateway Center. Enterprise lists 3920 W Terminal Dr, Salt Lake City, UT 84122."
+        },
+        {
+          "label": "Access to rental counters",
+          "value": "SLC says rental car counters are in the Gateway Center, adjacent to the parking garage and accessible from the terminal by using the two bridges in the baggage claim area."
+        },
+        {
+          "label": "Hours published by SLC",
+          "value": "Open 7 a.m. to midnight"
+        }
+      ],
+      "notes": "Enterprise's location page and the SLC page publish different hours. Confirm hours with the company before arriving.",
+      "sources": [
+        {
+          "label": "SLC rental cars page (on-airport companies and directions)",
+          "url": "https://slcairport.com/parking-and-transportation/rental-cars-2"
+        },
+        {
+          "label": "Enterprise Salt Lake City airport (SLC) location page",
+          "url": "https://www.enterprise.com/en/car-rental-locations/us/ut/salt-lake-city-international-airport-47a1.html"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "Hertz — SLC rental car facility",
+      "website": "https://www.hertz.com/",
+      "locationNote": "Gateway Center, Salt Lake City International Airport (SLC)",
+      "phone": "800-654-4173 (per SLC page)",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by SLC among the ten on-airport companies in the Gateway Center."
+        },
+        {
+          "label": "Access to rental counters",
+          "value": "SLC says rental car counters are in the Gateway Center, adjacent to the parking garage and accessible from the terminal by using the two bridges in the baggage claim area."
+        },
+        {
+          "label": "Hours published by SLC",
+          "value": "Open 7 a.m. to 11 p.m."
+        }
+      ],
+      "notes": "The company's own location page hours were not readable. The hours shown under “Hours published by SLC” come from the airport's rental cars page.",
+      "sources": [
+        {
+          "label": "SLC rental cars page (on-airport companies and directions)",
+          "url": "https://slcairport.com/parking-and-transportation/rental-cars-2"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "National — SLC rental car facility",
+      "website": "https://www.nationalcar.com/",
+      "locationNote": "Gateway Center, Salt Lake City International Airport (SLC)",
+      "phone": "844-942-0336 (per SLC page)",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by SLC among the ten on-airport companies in the Gateway Center."
+        },
+        {
+          "label": "Access to rental counters",
+          "value": "SLC says rental car counters are in the Gateway Center, adjacent to the parking garage and accessible from the terminal by using the two bridges in the baggage claim area."
+        },
+        {
+          "label": "Hours published by SLC",
+          "value": "Open 7 a.m. to midnight"
+        }
+      ],
+      "notes": "The company's own location page hours were not readable. The hours shown under “Hours published by SLC” come from the airport's rental cars page.",
+      "sources": [
+        {
+          "label": "SLC rental cars page (on-airport companies and directions)",
+          "url": "https://slcairport.com/parking-and-transportation/rental-cars-2"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "Payless — SLC rental car facility",
+      "website": "https://www.paylesscar.com/en/locations/us/ut/salt-lake-city/slc",
+      "address": {
+        "street": "3921 West Terminal Drive",
+        "locality": "Salt Lake City",
+        "region": "UT",
+        "postalCode": "84122"
+      },
+      "phone": "801-258-5239 (per SLC page)",
+      "hours": "Sun - Sat 7:00 AM - 10:00 PM (per Payless location page)",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by SLC among the ten on-airport companies in the Gateway Center. Payless lists 3921 West Terminal Drive, Salt Lake City, UT 84122."
+        },
+        {
+          "label": "Access to rental counters",
+          "value": "SLC says rental car counters are in the Gateway Center, adjacent to the parking garage and accessible from the terminal by using the two bridges in the baggage claim area."
+        },
+        {
+          "label": "Hours published by SLC",
+          "value": "Open 5 a.m. to 2 a.m."
+        }
+      ],
+      "notes": "Payless's location page and the SLC page publish different hours. Confirm hours with the company before arriving.",
+      "sources": [
+        {
+          "label": "SLC rental cars page (on-airport companies and directions)",
+          "url": "https://slcairport.com/parking-and-transportation/rental-cars-2"
+        },
+        {
+          "label": "Payless Salt Lake City airport (SLC) location page",
+          "url": "https://www.paylesscar.com/en/locations/us/ut/salt-lake-city/slc"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "SIXT — SLC rental car facility",
+      "website": "https://www.sixt.com/car-rental/usa/salt-lake-city/salt-lake-city-airport/",
+      "address": {
+        "street": "3921 W Terminal Dr",
+        "locality": "Salt Lake City",
+        "region": "UT",
+        "postalCode": "84122-2842"
+      },
+      "phone": "385-360-5557 (per SLC page)",
+      "hours": "Mon - Sun 07:00 - 00:00 (per SIXT location page)",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by SLC among the ten on-airport companies in the Gateway Center. SIXT lists 3921 W Terminal Dr, Salt Lake City, UT 84122-2842."
+        },
+        {
+          "label": "Access to rental counters",
+          "value": "SLC says rental car counters are in the Gateway Center, adjacent to the parking garage and accessible from the terminal by using the two bridges in the baggage claim area."
+        },
+        {
+          "label": "Hours published by SLC",
+          "value": "Open 7 a.m. to midnight"
+        }
+      ],
+      "sources": [
+        {
+          "label": "SLC rental cars page (on-airport companies and directions)",
+          "url": "https://slcairport.com/parking-and-transportation/rental-cars-2"
+        },
+        {
+          "label": "SIXT Salt Lake City airport (SLC) location page",
+          "url": "https://www.sixt.com/car-rental/usa/salt-lake-city/salt-lake-city-airport/"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "Thrifty — SLC rental car facility",
+      "website": "https://www.thrifty.com/",
+      "locationNote": "Gateway Center, Salt Lake City International Airport (SLC)",
+      "phone": "800-334-1705 (per SLC page)",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by SLC among the ten on-airport companies in the Gateway Center."
+        },
+        {
+          "label": "Access to rental counters",
+          "value": "SLC says rental car counters are in the Gateway Center, adjacent to the parking garage and accessible from the terminal by using the two bridges in the baggage claim area."
+        },
+        {
+          "label": "Hours published by SLC",
+          "value": "Open 7 a.m. to 11 p.m."
+        }
+      ],
+      "notes": "The company's own location page hours were not readable. The hours shown under “Hours published by SLC” come from the airport's rental cars page.",
+      "sources": [
+        {
+          "label": "SLC rental cars page (on-airport companies and directions)",
+          "url": "https://slcairport.com/parking-and-transportation/rental-cars-2"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    }
+  ]
+}
