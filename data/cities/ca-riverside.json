@@ -1,0 +1,421 @@
+{
+  "city": "Riverside",
+  "state": "CA",
+  "stateName": "California",
+  "citySlug": "riverside",
+  "lastUpdated": "2026-12-29",
+  "metaDescription": "Ontario International Airport (ONT) rental cars for Riverside–San Bernardino: the 10 on-airport companies, free shuttle service and published counter hours.",
+  "intro": "This page covers Ontario International Airport (ONT), which serves the Riverside–San Bernardino area. The airport's rental cars page lists 10 rental car companies at the ONT Rental Car Center: Alamo, Avis, Budget, Dollar, Enterprise, Fox, Hertz, National, Payless and Thrifty. Hours were checked on December 29, 2026 on the airport page and on the location pages of Avis, Budget and Payless. This page does not show live availability.",
+  "tips": [
+    "ONT provides free airport shuttle service between the passenger terminals and the ONT Rental Car Center at 3450 East Airport Drive, Ontario, CA 91761, near Haven Avenue.",
+    "Budget's location page says to take the escalator or elevator to the lower level from the arrival gate, proceed outside to the island, and take the car rental shuttle bus to the Ground Transportation Center.",
+    "Fox has the latest closing time published by ONT: 12:30 am daily, as checked December 29, 2026.",
+    "ONT also lists Turo separately under peer-to-peer services, and says off-airport rental car firms provide transportation between the Rental Car Center and their offices.",
+    "If your company is sold out, check the other companies ONT lists and call the company or check its own site for availability. ONT says hours are subject to change without notice."
+  ],
+  "faqs": [
+    {
+      "q": "Where are the rental car counters at Ontario airport?",
+      "a": "ONT provides free airport shuttle service between the passenger terminals and the ONT Rental Car Center at 3450 East Airport Drive, Ontario, CA 91761, near Haven Avenue."
+    },
+    {
+      "q": "Which rental car companies are at ONT?",
+      "a": "ONT lists Alamo, Avis, Budget, Dollar, Enterprise, Fox, Hertz, National, Payless and Thrifty (checked December 29, 2026)."
+    },
+    {
+      "q": "Can I return a rental car after hours at ONT?",
+      "a": "According to ONT, Avis, Budget, Payless, Enterprise, Alamo and National accept returns 24 hours a day. Hertz, Dollar and Thrifty accept returns between 3:30 AM and 11:30 PM; otherwise, ONT directs customers to the 20 minute parking and the Hertz drop box. ONT refers Fox customers to Fox for details."
+    },
+    {
+      "q": "What if rental cars at ONT are sold out?",
+      "a": "Check the other companies ONT lists at its Rental Car Center. ONT also lists Turo under peer-to-peer services and says off-airport rental car firms provide transportation between the center and their offices."
+    }
+  ],
+  "listings": [
+    {
+      "name": "Alamo — ONT rental car center",
+      "website": "https://www.alamo.com/",
+      "address": {
+        "street": "3450 East Airport Drive",
+        "locality": "Ontario",
+        "region": "CA",
+        "postalCode": "91761"
+      },
+      "phone": "(833) 679-2052 (per ONT page)",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by ONT among its rental car companies; ONT says its on-airport rental car counters are at the Rental Car Center."
+        },
+        {
+          "label": "Access to rental counters",
+          "value": "ONT provides free airport shuttle service between the passenger terminals and the ONT Rental Car Center at 3450 East Airport Drive, Ontario, CA 91761, near Haven Avenue."
+        },
+        {
+          "label": "Hours published by ONT",
+          "value": "Sun-Sat 6:00 am-11:59 pm"
+        },
+        {
+          "label": "After-hours services (per ONT)",
+          "value": "If airline and flight information are included in the reservation, the company monitors flight arrivals and remains available for up to one hour after arrival for delayed flights. The Rental Car Center closes at midnight; after the building closes, a representative waits in the rental lot behind the Rental Car Center. Vehicles may be returned 24 hours a day; outside operating hours, follow signs to the return lot behind the building."
+        }
+      ],
+      "notes": "The hours shown under “Hours published by ONT” come from the airport’s rental cars page.",
+      "sources": [
+        {
+          "label": "ONT rental cars page (companies, hours and shuttle service)",
+          "url": "https://www.flyontario.com/to-from-airport/parking-transport/rental-cars"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Avis — ONT rental car center",
+      "website": "https://www.avis.com/en/locations/nam/us/ca/ontario/ont",
+      "address": {
+        "street": "3450 E Airport Dr - Ste 500",
+        "locality": "Ontario",
+        "region": "CA",
+        "postalCode": "91761"
+      },
+      "phone": "1-800-831-2847 (per ONT page)",
+      "hours": "Sun-Sat 06:00 AM - 11:30 PM (per Avis location page)",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by ONT among its rental car companies; ONT says its on-airport rental car counters are at the Rental Car Center."
+        },
+        {
+          "label": "Access to rental counters",
+          "value": "ONT provides free airport shuttle service between the passenger terminals and the ONT Rental Car Center at 3450 East Airport Drive, Ontario, CA 91761, near Haven Avenue."
+        },
+        {
+          "label": "Hours published by ONT",
+          "value": "Sun-Sat 6:00 am-11:30 pm"
+        },
+        {
+          "label": "After-hours services (per ONT)",
+          "value": "If airline and flight details are included in the reservation, the company tracks the flight and remains available for up to 30 minutes after arrival if delayed. Vehicles can be returned at any time, 24 hours a day; outside regular hours, follow posted signs to the vehicle return area next to the building."
+        }
+      ],
+      "notes": "Avis lists a different phone number, 909-460-8786. Avis's own page gives after-hours return instructions: from 4:30 AM to midnight, if an agent is not available, place the completed contract and keys in the key drop box; from midnight to 4:30 AM, Avis is closed and customers should take the keys to the security guard.",
+      "sources": [
+        {
+          "label": "ONT rental cars page (companies, hours and shuttle service)",
+          "url": "https://www.flyontario.com/to-from-airport/parking-transport/rental-cars"
+        },
+        {
+          "label": "Avis Ontario International Airport (ONT) location page",
+          "url": "https://www.avis.com/en/locations/nam/us/ca/ontario/ont"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Budget — ONT rental car center",
+      "website": "https://www.budget.com/en/locations/us/ca/ontario/ont",
+      "address": {
+        "street": "3450 E Airport Dr - Ste 200",
+        "locality": "Ontario",
+        "region": "CA",
+        "postalCode": "91761"
+      },
+      "phone": "1-800-527-7000 (per ONT page)",
+      "hours": "Sun - Sat 6:00 AM - 11:30 PM (per Budget location page)",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by ONT among its rental car companies; ONT says its on-airport rental car counters are at the Rental Car Center."
+        },
+        {
+          "label": "Access to rental counters",
+          "value": "ONT provides free airport shuttle service between the passenger terminals and the ONT Rental Car Center at 3450 East Airport Drive, Ontario, CA 91761, near Haven Avenue."
+        },
+        {
+          "label": "Hours published by ONT",
+          "value": "Sun-Sat 6:00 am-11:30 pm"
+        },
+        {
+          "label": "After-hours services (per ONT)",
+          "value": "If airline and flight details are included in the reservation, the company tracks the flight and remains available for up to 30 minutes after arrival if delayed. Vehicles can be returned at any time, 24 hours a day; outside regular hours, follow posted signs to the vehicle return area next to the building."
+        }
+      ],
+      "notes": "Budget lists a different phone number, 909-460-8658. Budget's own page says to use the car rental shuttle bus to the Ground Transportation Center. From midnight to 4:30 AM, Budget is closed and customers should take the keys to the security guard.",
+      "sources": [
+        {
+          "label": "ONT rental cars page (companies, hours and shuttle service)",
+          "url": "https://www.flyontario.com/to-from-airport/parking-transport/rental-cars"
+        },
+        {
+          "label": "Budget Ontario International Airport (ONT) location page",
+          "url": "https://www.budget.com/en/locations/us/ca/ontario/ont"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Dollar — ONT rental car center",
+      "website": "https://www.dollar.com/",
+      "address": {
+        "street": "3450 East Airport Drive",
+        "locality": "Ontario",
+        "region": "CA",
+        "postalCode": "91761"
+      },
+      "phone": "1-866-434-2226 (per ONT page)",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by ONT among its rental car companies; ONT says its on-airport rental car counters are at the Rental Car Center."
+        },
+        {
+          "label": "Access to rental counters",
+          "value": "ONT provides free airport shuttle service between the passenger terminals and the ONT Rental Car Center at 3450 East Airport Drive, Ontario, CA 91761, near Haven Avenue."
+        },
+        {
+          "label": "Hours published by ONT",
+          "value": "Sun-Sat 6:30 am-11:30 pm"
+        },
+        {
+          "label": "After-hours services (per ONT)",
+          "value": "If airline and flight information are included in the reservation, the company monitors flight arrivals and remains available for up to 30 minutes after arrival for delayed flights up to 12:00 AM. The Rental Car Center closes at midnight. Vehicles may be returned between 3:30 AM and 11:30 PM; otherwise, the airport says to park in the 20 minute parking and drop the keys inside the drop box at the Hertz gate by the Gold booth."
+        }
+      ],
+      "notes": "The hours shown under “Hours published by ONT” come from the airport’s rental cars page.",
+      "sources": [
+        {
+          "label": "ONT rental cars page (companies, hours and shuttle service)",
+          "url": "https://www.flyontario.com/to-from-airport/parking-transport/rental-cars"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Enterprise — ONT rental car center",
+      "website": "https://www.enterprise.com/",
+      "address": {
+        "street": "3450 East Airport Drive",
+        "locality": "Ontario",
+        "region": "CA",
+        "postalCode": "91761"
+      },
+      "phone": "(833) 679-2050 (per ONT page)",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by ONT among its rental car companies; ONT says its on-airport rental car counters are at the Rental Car Center."
+        },
+        {
+          "label": "Access to rental counters",
+          "value": "ONT provides free airport shuttle service between the passenger terminals and the ONT Rental Car Center at 3450 East Airport Drive, Ontario, CA 91761, near Haven Avenue."
+        },
+        {
+          "label": "Hours published by ONT",
+          "value": "Sun-Sat 6:00 am-11:59 pm"
+        },
+        {
+          "label": "After-hours services (per ONT)",
+          "value": "If airline and flight information are included in the reservation, the company monitors flight arrivals and remains available for up to one hour after arrival for delayed flights. The Rental Car Center closes at midnight; after the building closes, a representative waits in the rental lot behind the Rental Car Center. Vehicles may be returned 24 hours a day; outside operating hours, follow signs to the return lot behind the building."
+        }
+      ],
+      "notes": "The hours shown under “Hours published by ONT” come from the airport’s rental cars page.",
+      "sources": [
+        {
+          "label": "ONT rental cars page (companies, hours and shuttle service)",
+          "url": "https://www.flyontario.com/to-from-airport/parking-transport/rental-cars"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Fox — ONT rental car center",
+      "website": "https://www.foxrentacar.com/",
+      "address": {
+        "street": "3450 East Airport Drive",
+        "locality": "Ontario",
+        "region": "CA",
+        "postalCode": "91761"
+      },
+      "phone": "1-909-635-6390 (per ONT page)",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by ONT among its rental car companies; ONT says its on-airport rental car counters are at the Rental Car Center."
+        },
+        {
+          "label": "Access to rental counters",
+          "value": "ONT provides free airport shuttle service between the passenger terminals and the ONT Rental Car Center at 3450 East Airport Drive, Ontario, CA 91761, near Haven Avenue."
+        },
+        {
+          "label": "Hours published by ONT",
+          "value": "Sun-Sat 6:00 am-12:30 am"
+        },
+        {
+          "label": "After-hours services (per ONT)",
+          "value": "ONT refers customers to Fox Rent A Car for after-hours details."
+        }
+      ],
+      "notes": "The hours shown under “Hours published by ONT” come from the airport’s rental cars page.",
+      "sources": [
+        {
+          "label": "ONT rental cars page (companies, hours and shuttle service)",
+          "url": "https://www.flyontario.com/to-from-airport/parking-transport/rental-cars"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Hertz — ONT rental car center",
+      "website": "https://www.hertz.com/",
+      "address": {
+        "street": "3450 East Airport Drive",
+        "locality": "Ontario",
+        "region": "CA",
+        "postalCode": "91761"
+      },
+      "phone": "1-800-937-8877 (per ONT page)",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by ONT among its rental car companies; ONT says its on-airport rental car counters are at the Rental Car Center."
+        },
+        {
+          "label": "Access to rental counters",
+          "value": "ONT provides free airport shuttle service between the passenger terminals and the ONT Rental Car Center at 3450 East Airport Drive, Ontario, CA 91761, near Haven Avenue."
+        },
+        {
+          "label": "Hours published by ONT",
+          "value": "Sun-Sat 6:30 am-11:30 pm"
+        },
+        {
+          "label": "After-hours services (per ONT)",
+          "value": "If airline and flight information are included in the reservation, the company monitors flight arrivals and remains available for up to 30 minutes after arrival for delayed flights up to 12:00 AM. The Rental Car Center closes at midnight. Vehicles may be returned between 3:30 AM and 11:30 PM; otherwise, the airport says to park in the 20 minute parking and drop the keys inside the drop box at the Hertz gate by the Gold booth."
+        }
+      ],
+      "notes": "The hours shown under “Hours published by ONT” come from the airport’s rental cars page.",
+      "sources": [
+        {
+          "label": "ONT rental cars page (companies, hours and shuttle service)",
+          "url": "https://www.flyontario.com/to-from-airport/parking-transport/rental-cars"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "National — ONT rental car center",
+      "website": "https://www.nationalcar.com/",
+      "address": {
+        "street": "3450 East Airport Drive",
+        "locality": "Ontario",
+        "region": "CA",
+        "postalCode": "91761"
+      },
+      "phone": "(833) 679-2051 (per ONT page)",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by ONT among its rental car companies; ONT says its on-airport rental car counters are at the Rental Car Center."
+        },
+        {
+          "label": "Access to rental counters",
+          "value": "ONT provides free airport shuttle service between the passenger terminals and the ONT Rental Car Center at 3450 East Airport Drive, Ontario, CA 91761, near Haven Avenue."
+        },
+        {
+          "label": "Hours published by ONT",
+          "value": "Sun-Sat 6:00 am-11:59 pm"
+        },
+        {
+          "label": "After-hours services (per ONT)",
+          "value": "If airline and flight information are included in the reservation, the company monitors flight arrivals and remains available for up to one hour after arrival for delayed flights. The Rental Car Center closes at midnight; after the building closes, a representative waits in the rental lot behind the Rental Car Center. Vehicles may be returned 24 hours a day; outside operating hours, follow signs to the return lot behind the building."
+        }
+      ],
+      "notes": "The hours shown under “Hours published by ONT” come from the airport’s rental cars page.",
+      "sources": [
+        {
+          "label": "ONT rental cars page (companies, hours and shuttle service)",
+          "url": "https://www.flyontario.com/to-from-airport/parking-transport/rental-cars"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Payless — ONT rental car center",
+      "website": "https://www.paylesscar.com/en/locations/us/ca/ontario/ont",
+      "address": {
+        "street": "3450 E Airport Dr",
+        "locality": "Ontario",
+        "region": "CA",
+        "postalCode": "91761"
+      },
+      "phone": "1-800-729-5377 (per ONT page)",
+      "hours": "Sun - Sat 6:00 AM - 11:30 PM (per Payless location page)",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by ONT among its rental car companies; ONT says its on-airport rental car counters are at the Rental Car Center."
+        },
+        {
+          "label": "Access to rental counters",
+          "value": "ONT provides free airport shuttle service between the passenger terminals and the ONT Rental Car Center at 3450 East Airport Drive, Ontario, CA 91761, near Haven Avenue."
+        },
+        {
+          "label": "Hours published by ONT",
+          "value": "Sun-Sat 6:00 am-11:30 pm"
+        },
+        {
+          "label": "After-hours services (per ONT)",
+          "value": "If airline and flight details are included in the reservation, the company tracks the flight and remains available for up to 30 minutes after arrival if delayed. Vehicles can be returned at any time, 24 hours a day; outside regular hours, follow posted signs to the vehicle return area next to the building."
+        }
+      ],
+      "notes": "Payless lists a different phone number, 909-460-8143.",
+      "sources": [
+        {
+          "label": "ONT rental cars page (companies, hours and shuttle service)",
+          "url": "https://www.flyontario.com/to-from-airport/parking-transport/rental-cars"
+        },
+        {
+          "label": "Payless Ontario International Airport (ONT) location page",
+          "url": "https://www.paylesscar.com/en/locations/us/ca/ontario/ont"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Thrifty — ONT rental car center",
+      "website": "https://www.thrifty.com/",
+      "address": {
+        "street": "3450 East Airport Drive",
+        "locality": "Ontario",
+        "region": "CA",
+        "postalCode": "91761"
+      },
+      "phone": "1-877-283-0898 (per ONT page)",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by ONT among its rental car companies; ONT says its on-airport rental car counters are at the Rental Car Center."
+        },
+        {
+          "label": "Access to rental counters",
+          "value": "ONT provides free airport shuttle service between the passenger terminals and the ONT Rental Car Center at 3450 East Airport Drive, Ontario, CA 91761, near Haven Avenue."
+        },
+        {
+          "label": "Hours published by ONT",
+          "value": "Sun-Sat 6:30 am-11:30 pm"
+        },
+        {
+          "label": "After-hours services (per ONT)",
+          "value": "If airline and flight information are included in the reservation, the company monitors flight arrivals and remains available for up to 30 minutes after arrival for delayed flights up to 12:00 AM. The Rental Car Center closes at midnight. Vehicles may be returned between 3:30 AM and 11:30 PM; otherwise, the airport says to park in the 20 minute parking and drop the keys inside the drop box at the Hertz gate by the Gold booth."
+        }
+      ],
+      "notes": "The hours shown under “Hours published by ONT” come from the airport’s rental cars page.",
+      "sources": [
+        {
+          "label": "ONT rental cars page (companies, hours and shuttle service)",
+          "url": "https://www.flyontario.com/to-from-airport/parking-transport/rental-cars"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    }
+  ]
+}
