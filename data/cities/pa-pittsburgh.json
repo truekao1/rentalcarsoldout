@@ -1,0 +1,305 @@
+{
+  "city": "Pittsburgh",
+  "state": "PA",
+  "stateName": "Pennsylvania",
+  "citySlug": "pittsburgh",
+  "lastUpdated": "2026-12-30",
+  "metaDescription": "Pittsburgh International Airport (PIT) rental cars: the 8 companies listed by the airport, counter locations and published hours.",
+  "intro": "Pittsburgh International Airport (PIT) lists eight car rental companies: Alamo, Avis, Budget, Dollar, Enterprise, Hertz, National and Sixt. The airport says rental counters are in the covered walkway between the Terminal Garage and the pre-security terminal building, a short walk from the rental vehicle pick-up and return areas on the first level of the Terminal Garage. This page records hours and addresses from each company’s own location page, checked on December 30, 2026; it does not show live availability.",
+  "tips": [
+    "The airport says rental counters are in the covered walkway between the Terminal Garage and the pre-security terminal building, a short walk from the rental vehicle pick-up and return areas on the first level of the Terminal Garage.",
+    "Avis, Budget, Hertz, Dollar and SIXT do not all publish the same street address: Avis and Budget list 1000 Airport Blvd, while the others on this page list 671 Airport Blvd. Use the address on your rental company’s location page.",
+    "Budget’s published Saturday hours end at 10:00 PM, earlier than its Sunday–Friday closing time of 11:30 PM.",
+    "If your company is sold out, check the other companies listed by the airport and confirm availability directly. PIT lists the 28X Airport Flyer to Robinson Towne Center, Downtown Pittsburgh and Oakland as a public transportation option."
+  ],
+  "faqs": [
+    {
+      "q": "Where are the rental car counters at Pittsburgh airport?",
+      "a": "The airport says rental counters are in the covered walkway between the Terminal Garage and the pre-security terminal building, a short walk from the rental vehicle pick-up and return areas on the first level of the Terminal Garage."
+    },
+    {
+      "q": "Which rental car companies are at PIT?",
+      "a": "PIT lists Alamo, Avis, Budget, Dollar, Enterprise, Hertz, National and Sixt (checked December 30, 2026)."
+    },
+    {
+      "q": "How can I return a rental car after hours at PIT?",
+      "a": "Avis lists 24 hour drop off, and Enterprise and National list after-hours returns as available. Budget and SIXT publish instructions for after-hours key returns. Check with your company before returning a vehicle outside its counter hours."
+    },
+    {
+      "q": "What if rental cars at PIT are sold out?",
+      "a": "Check the other rental companies PIT lists on its ground transportation page. PIT also lists ride sharing, public transportation including the 28X Airport Flyer, and approved limousine, taxi, shuttle and charter bus services."
+    }
+  ],
+  "listings": [
+    {
+      "name": "Alamo — PIT airport",
+      "website": "https://www.alamo.com/en/car-rental-locations/us/pa/pittsburgh-international-airport-40va.html",
+      "address": {
+        "street": "671 Airport Blvd",
+        "locality": "Pittsburgh",
+        "region": "PA",
+        "postalCode": "15231"
+      },
+      "phone": "844-366-0500",
+      "hours": "Daily 6:00 AM – 11:59 PM",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by Pittsburgh International Airport in the Car Rental section of its ground transportation page."
+        },
+        {
+          "label": "Access to rental counters",
+          "value": "The airport says rental counters are in the covered walkway between the Terminal Garage and the pre-security terminal building, a short walk from the rental vehicle pick-up and return areas on the first level of the Terminal Garage."
+        }
+      ],
+      "notes": "Hours are embedded as structured data on Alamo’s location page.",
+      "sources": [
+        {
+          "label": "Pittsburgh International Airport ground transportation page",
+          "url": "https://flypittsburgh.com/pittsburgh-international-airport/ground-transport/#car-rental"
+        },
+        {
+          "label": "Alamo Pittsburgh airport location page",
+          "url": "https://www.alamo.com/en/car-rental-locations/us/pa/pittsburgh-international-airport-40va.html"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "Avis — PIT airport",
+      "website": "https://www.avis.com/en/locations/nam/us/pa/pittsburgh/pit",
+      "address": {
+        "street": "1000 Airport Blvd",
+        "locality": "Pittsburgh",
+        "region": "PA",
+        "postalCode": "15231"
+      },
+      "phone": "412-472-5200",
+      "hours": "Sun–Sat 7:00 AM – 11:30 PM",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by Pittsburgh International Airport in the Car Rental section of its ground transportation page."
+        },
+        {
+          "label": "Access to rental counters",
+          "value": "The airport says rental counters are in the covered walkway between the Terminal Garage and the pre-security terminal building, a short walk from the rental vehicle pick-up and return areas on the first level of the Terminal Garage."
+        }
+      ],
+      "notes": "Avis lists 24 hour drop off.",
+      "sources": [
+        {
+          "label": "Pittsburgh International Airport ground transportation page",
+          "url": "https://flypittsburgh.com/pittsburgh-international-airport/ground-transport/#car-rental"
+        },
+        {
+          "label": "Avis Pittsburgh airport location page",
+          "url": "https://www.avis.com/en/locations/nam/us/pa/pittsburgh/pit"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "Budget — PIT airport",
+      "website": "https://www.budget.com/en/locations/us/pa/pittsburgh/pit",
+      "address": {
+        "street": "1000 Airport Blvd",
+        "locality": "Pittsburgh",
+        "region": "PA",
+        "postalCode": "15231"
+      },
+      "phone": "412-472-5252",
+      "hours": "Sun–Fri 7:00 AM – 11:30 PM; Sat 7:00 AM – 10:00 PM",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by Pittsburgh International Airport in the Car Rental section of its ground transportation page."
+        },
+        {
+          "label": "Access to rental counters",
+          "value": "The airport says rental counters are in the covered walkway between the Terminal Garage and the pre-security terminal building, a short walk from the rental vehicle pick-up and return areas on the first level of the Terminal Garage."
+        }
+      ],
+      "notes": "Budget says after-hours returns can be parked and locked in the Budget Return location in the parking garage, with keys and the completed contract placed in the drop box there.",
+      "sources": [
+        {
+          "label": "Pittsburgh International Airport ground transportation page",
+          "url": "https://flypittsburgh.com/pittsburgh-international-airport/ground-transport/#car-rental"
+        },
+        {
+          "label": "Budget Pittsburgh airport location page",
+          "url": "https://www.budget.com/en/locations/us/pa/pittsburgh/pit"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "Dollar — PIT airport",
+      "website": "https://www.dollar.com/us/en/location/unitedstates/pennsylvania/pittsburgh/pit",
+      "address": {
+        "street": "671 Airport Blvd Ste G1",
+        "locality": "Pittsburgh",
+        "region": "PA",
+        "postalCode": "15231"
+      },
+      "phone": "866-434-2226",
+      "hours": "Daily 7:00 AM – 11:59 PM",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by Pittsburgh International Airport in the Car Rental section of its ground transportation page."
+        },
+        {
+          "label": "Access to rental counters",
+          "value": "The airport says rental counters are in the covered walkway between the Terminal Garage and the pre-security terminal building, a short walk from the rental vehicle pick-up and return areas on the first level of the Terminal Garage."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Pittsburgh International Airport ground transportation page",
+          "url": "https://flypittsburgh.com/pittsburgh-international-airport/ground-transport/#car-rental"
+        },
+        {
+          "label": "Dollar Pittsburgh airport location page",
+          "url": "https://www.dollar.com/us/en/location/unitedstates/pennsylvania/pittsburgh/pit"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "Enterprise — PIT airport",
+      "website": "https://www.enterprise.com/en/car-rental-locations/us/pa/pittsburgh-international-airport-40v6.html",
+      "address": {
+        "street": "671 Airport Blvd, Ste G1,125",
+        "locality": "Pittsburgh",
+        "region": "PA",
+        "postalCode": "15231"
+      },
+      "phone": "844-366-0501",
+      "hours": "Daily 5:00 AM – 11:59 PM",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by Pittsburgh International Airport in the Car Rental section of its ground transportation page."
+        },
+        {
+          "label": "Access to rental counters",
+          "value": "The airport says rental counters are in the covered walkway between the Terminal Garage and the pre-security terminal building, a short walk from the rental vehicle pick-up and return areas on the first level of the Terminal Garage."
+        }
+      ],
+      "notes": "Enterprise lists after-hours returns as available. The airport page prints a different phone number for this company; the number shown here is from the company’s own location page.",
+      "sources": [
+        {
+          "label": "Pittsburgh International Airport ground transportation page",
+          "url": "https://flypittsburgh.com/pittsburgh-international-airport/ground-transport/#car-rental"
+        },
+        {
+          "label": "Enterprise Pittsburgh airport location page",
+          "url": "https://www.enterprise.com/en/car-rental-locations/us/pa/pittsburgh-international-airport-40v6.html"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "Hertz — PIT airport",
+      "website": "https://www.hertz.com/us/en/location/unitedstates/pennsylvania/pittsburgh/pitt11",
+      "address": {
+        "street": "671 Airport Blvd Ste G1",
+        "locality": "Pittsburgh",
+        "region": "PA",
+        "postalCode": "15231"
+      },
+      "phone": "412-465-1048",
+      "hours": "Daily 7:00 AM – 11:59 PM",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by Pittsburgh International Airport in the Car Rental section of its ground transportation page."
+        },
+        {
+          "label": "Access to rental counters",
+          "value": "The airport says rental counters are in the covered walkway between the Terminal Garage and the pre-security terminal building, a short walk from the rental vehicle pick-up and return areas on the first level of the Terminal Garage."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Pittsburgh International Airport ground transportation page",
+          "url": "https://flypittsburgh.com/pittsburgh-international-airport/ground-transport/#car-rental"
+        },
+        {
+          "label": "Hertz Pittsburgh airport location page",
+          "url": "https://www.hertz.com/us/en/location/unitedstates/pennsylvania/pittsburgh/pitt11"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "National — PIT airport",
+      "website": "https://www.nationalcar.com/en/car-rental-locations/us/pa/pittsburgh-international-airport-40vn.html",
+      "address": {
+        "street": "671 Airport Blvd, Ste G1,125",
+        "locality": "Pittsburgh",
+        "region": "PA",
+        "postalCode": "15231"
+      },
+      "phone": "844-366-0502",
+      "hours": "Daily 5:00 AM – 11:59 PM",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by Pittsburgh International Airport in the Car Rental section of its ground transportation page."
+        },
+        {
+          "label": "Access to rental counters",
+          "value": "The airport says rental counters are in the covered walkway between the Terminal Garage and the pre-security terminal building, a short walk from the rental vehicle pick-up and return areas on the first level of the Terminal Garage."
+        }
+      ],
+      "notes": "Hours are embedded in the data on National’s location page. National lists after-hours returns as available. The airport page prints a different phone number for this company; the number shown here is from the company’s own location page.",
+      "sources": [
+        {
+          "label": "Pittsburgh International Airport ground transportation page",
+          "url": "https://flypittsburgh.com/pittsburgh-international-airport/ground-transport/#car-rental"
+        },
+        {
+          "label": "National Pittsburgh airport location page",
+          "url": "https://www.nationalcar.com/en/car-rental-locations/us/pa/pittsburgh-international-airport-40vn.html"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "SIXT — PIT airport",
+      "website": "https://www.sixt.com/car-rental/usa/pittsburgh/pittsburgh-airport/",
+      "address": {
+        "street": "671 Airport Blvd Ste G1",
+        "locality": "Pittsburgh",
+        "region": "PA",
+        "postalCode": "15231-1001"
+      },
+      "phone": "888.749.8227 (per PIT page)",
+      "hours": "Mon–Sun 12:00 AM – 1:00 AM and 7:00 AM – 12:00 AM",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by Pittsburgh International Airport in the Car Rental section of its ground transportation page."
+        },
+        {
+          "label": "Access to rental counters",
+          "value": "The airport says rental counters are in the covered walkway between the Terminal Garage and the pre-security terminal building, a short walk from the rental vehicle pick-up and return areas on the first level of the Terminal Garage."
+        }
+      ],
+      "notes": "SIXT publishes these business hours as 00:00–01:00 and 07:00–00:00. For after-hours returns, SIXT says to lock the vehicle and place the key in the orange SIXT key return box on the right side of the return lane.",
+      "sources": [
+        {
+          "label": "Pittsburgh International Airport ground transportation page",
+          "url": "https://flypittsburgh.com/pittsburgh-international-airport/ground-transport/#car-rental"
+        },
+        {
+          "label": "SIXT Pittsburgh airport location page",
+          "url": "https://www.sixt.com/car-rental/usa/pittsburgh/pittsburgh-airport/"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    }
+  ]
+}
