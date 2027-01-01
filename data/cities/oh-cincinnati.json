@@ -1,0 +1,370 @@
+{
+  "city": "Cincinnati",
+  "state": "OH",
+  "stateName": "Ohio",
+  "citySlug": "cincinnati",
+  "lastUpdated": "2026-12-31",
+  "metaDescription": "Cincinnati/Northern Kentucky International Airport (CVG) rental cars: the 10 companies listed by the airport, counter locations and published hours.",
+  "intro": "Cincinnati/Northern Kentucky International Airport (CVG), in Hebron, Kentucky, serves the Cincinnati, Ohio area. CVG lists ten car rental companies: Alamo, Avis, Budget, Dollar, Enterprise, Hertz, National, Payless, Sixt and Thrifty. CVG says rental cars are accessible by walking from baggage claim; no shuttles are needed. Follow Terminal signage to Ground Transport West to the Rental Car Center inside the Terminal. This page records hours and addresses from each company’s own location page, checked on December 31, 2026; it does not show live availability.",
+  "tips": [
+    "CVG says rental cars are accessible by walking from baggage claim; no shuttles are needed. Follow Terminal signage to Ground Transport West to the Rental Car Center inside the Terminal.",
+    "CVG gives the Rental Car Center address as 3057 Terminal Drive, Hebron, KY 41048. The airport says there is no parking for personal vehicles at the rental car center.",
+    "Dollar and Thrifty list weekend hours of 9:00 AM – 5:00 PM. SIXT lists Saturday hours of 8:00 AM – 6:00 PM.",
+    "If your company is sold out, check the other companies listed by CVG and confirm availability directly. CVG says reservations are recommended."
+  ],
+  "faqs": [
+    {
+      "q": "Where are the rental car counters at CVG?",
+      "a": "CVG says rental cars are accessible by walking from baggage claim; no shuttles are needed. Follow Terminal signage to Ground Transport West to the Rental Car Center inside the Terminal. CVG says the rental car counters are located on the first floor down from CVG Baggage Claim."
+    },
+    {
+      "q": "Which rental car companies are at CVG?",
+      "a": "CVG lists Alamo, Avis, Budget, Dollar, Enterprise, Hertz, National, Payless, Sixt and Thrifty (checked December 31, 2026)."
+    },
+    {
+      "q": "Is CVG in Ohio or Kentucky?",
+      "a": "CVG is in Hebron, Kentucky. The airport gives the Rental Car Center address as 3057 Terminal Drive, Hebron, KY 41048."
+    },
+    {
+      "q": "What if rental cars at CVG are sold out?",
+      "a": "Check the other rental companies listed on CVG’s Rental Cars page and confirm availability directly with each company."
+    }
+  ],
+  "listings": [
+    {
+      "name": "Alamo — CVG airport",
+      "website": "https://www.alamo.com/en/car-rental-locations/us/ky/cincinnati-northern-kentucky-intl-airport-38v0.html",
+      "address": {
+        "street": "3057 Terminal Dr",
+        "locality": "Hebron",
+        "region": "KY",
+        "postalCode": "41048"
+      },
+      "phone": "844-913-0725",
+      "hours": "Daily 12:00 AM – 1:00 AM and 6:00 AM – 11:59 PM",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by Cincinnati/Northern Kentucky International Airport on its Rental Cars page."
+        },
+        {
+          "label": "Access to rental counters",
+          "value": "CVG says rental cars are accessible by walking from baggage claim; no shuttles are needed. Follow Terminal signage to Ground Transport West to the Rental Car Center inside the Terminal."
+        }
+      ],
+      "notes": "Hours are embedded as structured data on Alamo’s location page: 00:00–01:00 and 06:00–23:59 daily.",
+      "sources": [
+        {
+          "label": "CVG airport rental cars page",
+          "url": "https://www.cvgairport.com/terminal-information/rental-cars/"
+        },
+        {
+          "label": "Alamo CVG airport location page",
+          "url": "https://www.alamo.com/en/car-rental-locations/us/ky/cincinnati-northern-kentucky-intl-airport-38v0.html"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "Avis — CVG airport",
+      "website": "https://www.avis.com/en/locations/nam/us/ky/hebron/cvg",
+      "address": {
+        "street": "3057 Terminal Dr",
+        "locality": "Hebron",
+        "region": "KY",
+        "postalCode": "41048"
+      },
+      "phone": "859-980-0003",
+      "hours": "Sun–Sat 6:00 AM – 12:00 AM",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by Cincinnati/Northern Kentucky International Airport on its Rental Cars page."
+        },
+        {
+          "label": "Access to rental counters",
+          "value": "CVG says rental cars are accessible by walking from baggage claim; no shuttles are needed. Follow Terminal signage to Ground Transport West to the Rental Car Center inside the Terminal."
+        }
+      ],
+      "notes": "Avis says the return lot is available for early returns starting at 3:00 AM Monday–Friday and 4:00 AM on Saturday and Sunday. Its after-hours returns section says the rental vehicle must be returned during office hours.",
+      "sources": [
+        {
+          "label": "CVG airport rental cars page",
+          "url": "https://www.cvgairport.com/terminal-information/rental-cars/"
+        },
+        {
+          "label": "Avis CVG airport location page",
+          "url": "https://www.avis.com/en/locations/nam/us/ky/hebron/cvg"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "Budget — CVG airport",
+      "website": "https://www.budget.com/en/locations/us/ky/hebron/cvg",
+      "address": {
+        "street": "3057 Terminal Dr",
+        "locality": "Hebron",
+        "region": "KY",
+        "postalCode": "41048"
+      },
+      "phone": "859-980-0003",
+      "hours": "Sun–Sat 6:00 AM – 12:00 AM",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by Cincinnati/Northern Kentucky International Airport on its Rental Cars page."
+        },
+        {
+          "label": "Access to rental counters",
+          "value": "CVG says rental cars are accessible by walking from baggage claim; no shuttles are needed. Follow Terminal signage to Ground Transport West to the Rental Car Center inside the Terminal."
+        }
+      ],
+      "notes": "Budget says the return lot is available for early returns starting at 3:00 AM Monday–Friday and 4:00 AM on Saturday and Sunday. Its after-hours returns section says the rental vehicle must be returned during office hours.",
+      "sources": [
+        {
+          "label": "CVG airport rental cars page",
+          "url": "https://www.cvgairport.com/terminal-information/rental-cars/"
+        },
+        {
+          "label": "Budget CVG airport location page",
+          "url": "https://www.budget.com/en/locations/us/ky/hebron/cvg"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "Dollar — CVG airport",
+      "website": "https://www.dollar.com/us/en/location/unitedstates/kentucky/hebron/cvg",
+      "address": {
+        "street": "3057 Terminal Dr",
+        "locality": "Hebron",
+        "region": "KY",
+        "postalCode": "41048"
+      },
+      "phone": "866-434-2226",
+      "hours": "Mon–Fri 6:00 AM – 10:00 PM; Sat–Sun 9:00 AM – 5:00 PM",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by Cincinnati/Northern Kentucky International Airport on its Rental Cars page."
+        },
+        {
+          "label": "Access to rental counters",
+          "value": "CVG says rental cars are accessible by walking from baggage claim; no shuttles are needed. Follow Terminal signage to Ground Transport West to the Rental Car Center inside the Terminal."
+        }
+      ],
+      "sources": [
+        {
+          "label": "CVG airport rental cars page",
+          "url": "https://www.cvgairport.com/terminal-information/rental-cars/"
+        },
+        {
+          "label": "Dollar CVG airport location page",
+          "url": "https://www.dollar.com/us/en/location/unitedstates/kentucky/hebron/cvg"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "Enterprise — CVG airport",
+      "website": "https://www.enterprise.com/en/car-rental-locations/us/ky/cincinnati-northern-kentucky-intl-airport-38e0.html",
+      "address": {
+        "street": "3057 Terminal Dr",
+        "locality": "Hebron",
+        "region": "KY",
+        "postalCode": "41048"
+      },
+      "phone": "844-913-0728",
+      "hours": "Daily 6:00 AM – 11:59 PM",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by Cincinnati/Northern Kentucky International Airport on its Rental Cars page."
+        },
+        {
+          "label": "Access to rental counters",
+          "value": "CVG says rental cars are accessible by walking from baggage claim; no shuttles are needed. Follow Terminal signage to Ground Transport West to the Rental Car Center inside the Terminal."
+        }
+      ],
+      "sources": [
+        {
+          "label": "CVG airport rental cars page",
+          "url": "https://www.cvgairport.com/terminal-information/rental-cars/"
+        },
+        {
+          "label": "Enterprise CVG airport location page",
+          "url": "https://www.enterprise.com/en/car-rental-locations/us/ky/cincinnati-northern-kentucky-intl-airport-38e0.html"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "Hertz — CVG airport",
+      "website": "https://www.hertz.com/us/en/location/unitedstates/kentucky/hebron/cvgt11",
+      "address": {
+        "street": "3057 Terminal Dr",
+        "locality": "Hebron",
+        "region": "KY",
+        "postalCode": "41048"
+      },
+      "phone": "859-767-3535",
+      "hours": "Mon–Fri and Sun 6:00 AM – 11:59 PM; Sat 6:00 AM – 9:00 PM",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by Cincinnati/Northern Kentucky International Airport on its Rental Cars page."
+        },
+        {
+          "label": "Access to rental counters",
+          "value": "CVG says rental cars are accessible by walking from baggage claim; no shuttles are needed. Follow Terminal signage to Ground Transport West to the Rental Car Center inside the Terminal."
+        }
+      ],
+      "sources": [
+        {
+          "label": "CVG airport rental cars page",
+          "url": "https://www.cvgairport.com/terminal-information/rental-cars/"
+        },
+        {
+          "label": "Hertz CVG airport location page",
+          "url": "https://www.hertz.com/us/en/location/unitedstates/kentucky/hebron/cvgt11"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "National — CVG airport",
+      "website": "https://www.nationalcar.com/en/car-rental-locations/us/ky/cincinnati-northern-kentucky-intl-airport-38n0.html",
+      "address": {
+        "street": "3057 Terminal Dr",
+        "locality": "Hebron",
+        "region": "KY",
+        "postalCode": "41048"
+      },
+      "phone": "844-913-0726",
+      "hours": "Daily 6:00 AM – 11:59 PM",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by Cincinnati/Northern Kentucky International Airport on its Rental Cars page."
+        },
+        {
+          "label": "Access to rental counters",
+          "value": "CVG says rental cars are accessible by walking from baggage claim; no shuttles are needed. Follow Terminal signage to Ground Transport West to the Rental Car Center inside the Terminal."
+        }
+      ],
+      "notes": "Hours are embedded in the data on National’s location page. National lists after-hours returns as available.",
+      "sources": [
+        {
+          "label": "CVG airport rental cars page",
+          "url": "https://www.cvgairport.com/terminal-information/rental-cars/"
+        },
+        {
+          "label": "National CVG airport location page",
+          "url": "https://www.nationalcar.com/en/car-rental-locations/us/ky/cincinnati-northern-kentucky-intl-airport-38n0.html"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "Payless — CVG airport",
+      "website": "https://www.paylesscar.com/en/locations/us/ky/hebron/cvg",
+      "address": {
+        "street": "3057 Terminal Dr",
+        "locality": "Hebron",
+        "region": "KY",
+        "postalCode": "41048"
+      },
+      "phone": "859-980-0003",
+      "hours": "Sun–Fri 6:00 AM – 10:00 PM; Sat 6:00 AM – 9:00 PM",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by Cincinnati/Northern Kentucky International Airport on its Rental Cars page."
+        },
+        {
+          "label": "Access to rental counters",
+          "value": "CVG says rental cars are accessible by walking from baggage claim; no shuttles are needed. Follow Terminal signage to Ground Transport West to the Rental Car Center inside the Terminal."
+        }
+      ],
+      "sources": [
+        {
+          "label": "CVG airport rental cars page",
+          "url": "https://www.cvgairport.com/terminal-information/rental-cars/"
+        },
+        {
+          "label": "Payless CVG airport location page",
+          "url": "https://www.paylesscar.com/en/locations/us/ky/hebron/cvg"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "SIXT — CVG airport",
+      "website": "https://www.sixt.com/car-rental/usa/cincinnati/cincinnati-international-airport/",
+      "address": {
+        "street": "3057 Terminal Drive",
+        "locality": "Hebron",
+        "region": "KY",
+        "postalCode": "41048-7583"
+      },
+      "phone": "888-749-8227 (per CVG page)",
+      "hours": "Mon–Thu and Sun 8:00 AM – 12:00 AM; Fri 8:00 AM – 9:00 PM; Sat 8:00 AM – 6:00 PM",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by Cincinnati/Northern Kentucky International Airport on its Rental Cars page."
+        },
+        {
+          "label": "Access to rental counters",
+          "value": "CVG says rental cars are accessible by walking from baggage claim; no shuttles are needed. Follow Terminal signage to Ground Transport West to the Rental Car Center inside the Terminal."
+        }
+      ],
+      "notes": "SIXT lists public holiday hours of 8:00 AM – 6:00 PM.",
+      "sources": [
+        {
+          "label": "CVG airport rental cars page",
+          "url": "https://www.cvgairport.com/terminal-information/rental-cars/"
+        },
+        {
+          "label": "SIXT CVG airport location page",
+          "url": "https://www.sixt.com/car-rental/usa/cincinnati/cincinnati-international-airport/"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "Thrifty — CVG airport",
+      "website": "https://www.thrifty.com/us/en/location/unitedstates/kentucky/hebron/cvg",
+      "address": {
+        "street": "3057 Terminal Dr",
+        "locality": "Hebron",
+        "region": "KY",
+        "postalCode": "41048"
+      },
+      "phone": "877-283-0898",
+      "hours": "Mon–Fri 6:00 AM – 10:00 PM; Sat–Sun 9:00 AM – 5:00 PM",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by Cincinnati/Northern Kentucky International Airport on its Rental Cars page."
+        },
+        {
+          "label": "Access to rental counters",
+          "value": "CVG says rental cars are accessible by walking from baggage claim; no shuttles are needed. Follow Terminal signage to Ground Transport West to the Rental Car Center inside the Terminal."
+        }
+      ],
+      "sources": [
+        {
+          "label": "CVG airport rental cars page",
+          "url": "https://www.cvgairport.com/terminal-information/rental-cars/"
+        },
+        {
+          "label": "Thrifty CVG airport location page",
+          "url": "https://www.thrifty.com/us/en/location/unitedstates/kentucky/hebron/cvg"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    }
+  ]
+}
