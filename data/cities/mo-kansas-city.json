@@ -1,0 +1,366 @@
+{
+  "city": "Kansas City",
+  "state": "MO",
+  "stateName": "Missouri",
+  "citySlug": "kansas-city",
+  "lastUpdated": "2027-01-01",
+  "metaDescription": "Kansas City International Airport (MCI) rental cars: the 10 companies listed by the airport, shuttle directions and published hours.",
+  "intro": "Kansas City International Airport (MCI) lists ten car rental companies: Alamo, Avis, Budget, Dollar, Enterprise, Hertz, National, Payless, Sixt and Thrifty. MCI gives the Rental Car Services address as 1 Nassau Circle, Kansas City, MO 64153; some companies publish a different street address for the rental car facility, noted on their listings. MCI says Gray Buses provide free 24/7 transportation between the Consolidated Rental Car Facility and the terminal, arriving every 5–10 minutes. This page was checked on January 1, 2027 and does not show live availability.",
+  "tips": [
+    "For the Gray Bus to the Rental Car Facility, follow signs for Ground Transportation and take the elevators, escalators, or stairs to the lower Arrivals area. Step outside and use the crosswalk to the Commercial Curb, then look for the Rental Car Bus stop.",
+    "MCI says Gray Buses provide free 24/7 transportation between the Consolidated Rental Car Facility and the terminal, arriving every 5–10 minutes.",
+    "Dollar lists daily hours of 7:00 AM – 6:30 PM, and Hertz lists Saturday hours of 7:00 AM – 6:30 PM. Confirm hours before a late or early pickup.",
+    "If your company is sold out, check the other companies listed by MCI and confirm availability directly."
+  ],
+  "faqs": [
+    {
+      "q": "Where are the rental car counters at MCI?",
+      "a": "MCI gives the Rental Car Services address as 1 Nassau Circle, Kansas City, MO 64153. For the Gray Bus to the Rental Car Facility, follow signs for Ground Transportation and take the elevators, escalators, or stairs to the lower Arrivals area. Step outside and use the crosswalk to the Commercial Curb, then look for the Rental Car Bus stop."
+    },
+    {
+      "q": "Which rental car companies are at MCI?",
+      "a": "MCI lists Alamo, Avis, Budget, Dollar, Enterprise, Hertz, National, Payless, Sixt and Thrifty (checked January 1, 2027)."
+    },
+    {
+      "q": "Does the MCI rental car shuttle run overnight?",
+      "a": "MCI says Gray Buses provide free 24/7 transportation between the Consolidated Rental Car Facility and the terminal, arriving every 5–10 minutes. Individual rental counters have their own hours."
+    },
+    {
+      "q": "What if rental cars at MCI are sold out?",
+      "a": "Check the other rental companies listed by MCI and confirm availability directly with each company."
+    }
+  ],
+  "listings": [
+    {
+      "name": "Alamo — MCI airport",
+      "website": "https://www.alamo.com/en/car-rental-locations/us/mo/kansas-city-international-airport-05c2.html",
+      "address": {
+        "street": "648 Madrid Ave",
+        "locality": "Kansas City",
+        "region": "MO",
+        "postalCode": "64153"
+      },
+      "phone": "844-868-8501",
+      "hours": "Daily 12:00 AM – 1:00 AM and 5:00 AM – 11:59 PM",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by Kansas City International Airport on its Getting To & From page."
+        },
+        {
+          "label": "Access to rental counters",
+          "value": "For the Gray Bus to the Rental Car Facility, follow signs for Ground Transportation and take the elevators, escalators, or stairs to the lower Arrivals area. Step outside and use the crosswalk to the Commercial Curb, then look for the Rental Car Bus stop."
+        }
+      ],
+      "notes": "Alamo says its counter is one floor up by escalator or elevator at the Rental Car Facility. Alamo gives this address as 648 Madrid Ave; MCI’s page gives the Rental Car Services address as 1 Nassau Circle, Kansas City, MO 64153.",
+      "sources": [
+        {
+          "label": "MCI airport Getting To & From page",
+          "url": "https://flykc.com/getting-to-and-from"
+        },
+        {
+          "label": "Alamo MCI airport location page",
+          "url": "https://www.alamo.com/en/car-rental-locations/us/mo/kansas-city-international-airport-05c2.html"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Avis — MCI airport",
+      "website": "https://www.avis.com/en/locations/nam/us/mo/kansas-city/mci",
+      "address": {
+        "street": "1 Nassau Cir",
+        "locality": "Kansas City",
+        "region": "MO",
+        "postalCode": "64153"
+      },
+      "phone": "816-464-6200",
+      "hours": "Sun–Fri 7:30 AM – 1:00 AM; Sat 7:30 AM – 11:00 PM",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by Kansas City International Airport on its Getting To & From page."
+        },
+        {
+          "label": "Access to rental counters",
+          "value": "For the Gray Bus to the Rental Car Facility, follow signs for Ground Transportation and take the elevators, escalators, or stairs to the lower Arrivals area. Step outside and use the crosswalk to the Commercial Curb, then look for the Rental Car Bus stop."
+        }
+      ],
+      "notes": "Avis lists 24 hour drop off.",
+      "sources": [
+        {
+          "label": "MCI airport Getting To & From page",
+          "url": "https://flykc.com/getting-to-and-from"
+        },
+        {
+          "label": "Avis MCI airport location page",
+          "url": "https://www.avis.com/en/locations/nam/us/mo/kansas-city/mci"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Budget — MCI airport",
+      "website": "https://www.budget.com/en/locations/us/mo/kansas-city/mci",
+      "address": {
+        "street": "1 Nassau Cir",
+        "locality": "Kansas City",
+        "region": "MO",
+        "postalCode": "64153"
+      },
+      "phone": "816-243-5757",
+      "hours": "Sun 8:00 AM – 1:00 AM; Mon–Thu 7:00 AM – 1:00 AM; Fri 7:00 AM – 12:00 AM; Sat 8:00 AM – 10:00 PM",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by Kansas City International Airport on its Getting To & From page."
+        },
+        {
+          "label": "Access to rental counters",
+          "value": "For the Gray Bus to the Rental Car Facility, follow signs for Ground Transportation and take the elevators, escalators, or stairs to the lower Arrivals area. Step outside and use the crosswalk to the Commercial Curb, then look for the Rental Car Bus stop."
+        }
+      ],
+      "sources": [
+        {
+          "label": "MCI airport Getting To & From page",
+          "url": "https://flykc.com/getting-to-and-from"
+        },
+        {
+          "label": "Budget MCI airport location page",
+          "url": "https://www.budget.com/en/locations/us/mo/kansas-city/mci"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Dollar — MCI airport",
+      "website": "https://www.dollar.com/us/en/location/unitedstates/missouri/kansascity/mci",
+      "address": {
+        "street": "1 Nassau Cir",
+        "locality": "Kansas City",
+        "region": "MO",
+        "postalCode": "64153"
+      },
+      "phone": "866-434-2226",
+      "hours": "Daily 7:00 AM – 6:30 PM",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by Kansas City International Airport on its Getting To & From page."
+        },
+        {
+          "label": "Access to rental counters",
+          "value": "For the Gray Bus to the Rental Car Facility, follow signs for Ground Transportation and take the elevators, escalators, or stairs to the lower Arrivals area. Step outside and use the crosswalk to the Commercial Curb, then look for the Rental Car Bus stop."
+        }
+      ],
+      "sources": [
+        {
+          "label": "MCI airport Getting To & From page",
+          "url": "https://flykc.com/getting-to-and-from"
+        },
+        {
+          "label": "Dollar MCI airport location page",
+          "url": "https://www.dollar.com/us/en/location/unitedstates/missouri/kansascity/mci"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Enterprise — MCI airport",
+      "website": "https://www.enterprise.com/en/car-rental-locations/us/mo/kansas-city-international-airport-05c1.html",
+      "address": {
+        "street": "648 Madrid Ave",
+        "locality": "Kansas City",
+        "region": "MO",
+        "postalCode": "64153"
+      },
+      "phone": "833-338-3316",
+      "hours": "Daily 5:00 AM – 11:59 PM",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by Kansas City International Airport on its Getting To & From page."
+        },
+        {
+          "label": "Access to rental counters",
+          "value": "For the Gray Bus to the Rental Car Facility, follow signs for Ground Transportation and take the elevators, escalators, or stairs to the lower Arrivals area. Step outside and use the crosswalk to the Commercial Curb, then look for the Rental Car Bus stop."
+        }
+      ],
+      "notes": "Enterprise lists after-hours returns as available. Enterprise gives this address as 648 Madrid Ave; MCI’s page gives the Rental Car Services address as 1 Nassau Circle, Kansas City, MO 64153.",
+      "sources": [
+        {
+          "label": "MCI airport Getting To & From page",
+          "url": "https://flykc.com/getting-to-and-from"
+        },
+        {
+          "label": "Enterprise MCI airport location page",
+          "url": "https://www.enterprise.com/en/car-rental-locations/us/mo/kansas-city-international-airport-05c1.html"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Hertz — MCI airport",
+      "website": "https://www.hertz.com/us/en/location/unitedstates/missouri/kansascity/mcit11",
+      "address": {
+        "street": "1 Nassau Cir",
+        "locality": "Kansas City",
+        "region": "MO",
+        "postalCode": "64153"
+      },
+      "phone": "816-243-6100",
+      "hours": "Mon–Fri and Sun 6:00 AM – 11:30 PM; Sat 7:00 AM – 6:30 PM",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by Kansas City International Airport on its Getting To & From page."
+        },
+        {
+          "label": "Access to rental counters",
+          "value": "For the Gray Bus to the Rental Car Facility, follow signs for Ground Transportation and take the elevators, escalators, or stairs to the lower Arrivals area. Step outside and use the crosswalk to the Commercial Curb, then look for the Rental Car Bus stop."
+        }
+      ],
+      "sources": [
+        {
+          "label": "MCI airport Getting To & From page",
+          "url": "https://flykc.com/getting-to-and-from"
+        },
+        {
+          "label": "Hertz MCI airport location page",
+          "url": "https://www.hertz.com/us/en/location/unitedstates/missouri/kansascity/mcit11"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "National — MCI airport",
+      "website": "https://www.nationalcar.com/en/car-rental-locations/us/mo/kansas-city-international-airport-05c3.html",
+      "address": {
+        "street": "648 Madrid Ave",
+        "locality": "Kansas City",
+        "region": "MO",
+        "postalCode": "64153"
+      },
+      "phone": "844-868-8502",
+      "hours": "Daily 5:00 AM – 11:59 PM",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by Kansas City International Airport on its Getting To & From page."
+        },
+        {
+          "label": "Access to rental counters",
+          "value": "For the Gray Bus to the Rental Car Facility, follow signs for Ground Transportation and take the elevators, escalators, or stairs to the lower Arrivals area. Step outside and use the crosswalk to the Commercial Curb, then look for the Rental Car Bus stop."
+        }
+      ],
+      "notes": "Hours are embedded in the data on National’s location page. National lists after-hours returns as available. National gives this address as 648 Madrid Ave; MCI’s page gives the Rental Car Services address as 1 Nassau Circle, Kansas City, MO 64153.",
+      "sources": [
+        {
+          "label": "MCI airport Getting To & From page",
+          "url": "https://flykc.com/getting-to-and-from"
+        },
+        {
+          "label": "National MCI airport location page",
+          "url": "https://www.nationalcar.com/en/car-rental-locations/us/mo/kansas-city-international-airport-05c3.html"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Payless — MCI airport",
+      "website": "https://www.paylesscar.com/en/locations/us/mo/kansas-city/mci",
+      "address": {
+        "street": "1 Nassau Circle",
+        "locality": "Kansas City",
+        "region": "MO",
+        "postalCode": "64153"
+      },
+      "phone": "816-464-2100",
+      "hours": "Sun–Fri 7:30 AM – 1:00 AM; Sat 7:30 AM – 11:00 PM",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by Kansas City International Airport on its Getting To & From page."
+        },
+        {
+          "label": "Access to rental counters",
+          "value": "For the Gray Bus to the Rental Car Facility, follow signs for Ground Transportation and take the elevators, escalators, or stairs to the lower Arrivals area. Step outside and use the crosswalk to the Commercial Curb, then look for the Rental Car Bus stop."
+        }
+      ],
+      "sources": [
+        {
+          "label": "MCI airport Getting To & From page",
+          "url": "https://flykc.com/getting-to-and-from"
+        },
+        {
+          "label": "Payless MCI airport location page",
+          "url": "https://www.paylesscar.com/en/locations/us/mo/kansas-city/mci"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "SIXT — MCI airport",
+      "website": "https://www.sixt.com/car-rental/usa/kansas-city-mo/kansas-city-int-airport/",
+      "address": {
+        "street": "575 London Drive",
+        "locality": "Kansas City",
+        "region": "MO",
+        "postalCode": "64153-1106"
+      },
+      "phone": "913-348-7106 (per MCI page)",
+      "hours": "Daily 12:00 AM – 1:00 AM and 7:00 AM – 12:00 AM",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by Kansas City International Airport on its Getting To & From page."
+        },
+        {
+          "label": "Access to rental counters",
+          "value": "For the Gray Bus to the Rental Car Facility, follow signs for Ground Transportation and take the elevators, escalators, or stairs to the lower Arrivals area. Step outside and use the crosswalk to the Commercial Curb, then look for the Rental Car Bus stop."
+        }
+      ],
+      "notes": "SIXT says its branch is on the second floor of the Rental Car Center. It publishes the same hours for public holidays. SIXT gives this address as 575 London Drive; MCI’s page gives the Rental Car Services address as 1 Nassau Circle, Kansas City, MO 64153.",
+      "sources": [
+        {
+          "label": "MCI airport Getting To & From page",
+          "url": "https://flykc.com/getting-to-and-from"
+        },
+        {
+          "label": "SIXT MCI airport location page",
+          "url": "https://www.sixt.com/car-rental/usa/kansas-city-mo/kansas-city-int-airport/"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Thrifty — MCI airport",
+      "website": "https://flykc.com/getting-to-and-from",
+      "address": {
+        "street": "1 Nassau Circle",
+        "locality": "Kansas City",
+        "region": "MO",
+        "postalCode": "64153"
+      },
+      "phone": "877-283-0898 (per MCI page)",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Listed by Kansas City International Airport on its Getting To & From page."
+        },
+        {
+          "label": "Access to rental counters",
+          "value": "For the Gray Bus to the Rental Car Facility, follow signs for Ground Transportation and take the elevators, escalators, or stairs to the lower Arrivals area. Step outside and use the crosswalk to the Commercial Curb, then look for the Rental Car Bus stop."
+        }
+      ],
+      "notes": "Address and phone are those published by MCI. Thrifty’s own location hours were not verified; call first.",
+      "sources": [
+        {
+          "label": "MCI airport Getting To & From page",
+          "url": "https://flykc.com/getting-to-and-from"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    }
+  ]
+}
